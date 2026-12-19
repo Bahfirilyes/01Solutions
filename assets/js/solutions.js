@@ -1,0 +1,297 @@
+/* =========================================================
+ * CATALOGUE DES SOLUTIONS
+ * Pour ajouter une solution : copiez un bloc { ... } et adaptez-le.
+ *  - id      : identifiant unique (utilisé dans l'URL solution.html?id=...)
+ *  - status  : "available" (disponible) ou "soon" (bientôt disponible)
+ *  - icon    : un nom parmi ceux définis dans ICONS (app.js)
+ *  - logo    : (facultatif) { color, white } images du logo, remplacent l'icône
+ *  - mock    : visuel affiché ("menu", "erp", "pos", "card") ; omettre pour aucun
+ *  - color   : couleur d'accent de la solution
+ *  - plans   : offres ; price = nombre (en DA), 0 pour "Gratuit", ou null pour "Sur devis"
+ *              period = "month" | "year" | "once" | "forever" ; tagline (facultatif)
+ *              items : { fr, ar, en, no: true } pour une option non incluse
+ *  - trial   : (facultatif) phrase sur l'essai gratuit, sous les formules
+ *  - compare : (facultatif) tableau comparatif, une valeur par formule
+ * Chaque texte existe en fr / ar / en.
+ * ========================================================= */
+window.SOLUTIONS = [
+  {
+    id: "menuqr",
+    status: "available",
+    icon: "qr",
+    logo: { color: "assets/img/logo-menuqr.png?v=3", white: "assets/img/logo-menuqr-white.png?v=3" },
+    mock: "menu",
+    color: "#e8590c",
+    name: { fr: "MenuQR", ar: "منيو QR", en: "MenuQR" },
+    tagline: {
+      fr: "Le menu digital par QR code pour restaurants et cafés",
+      ar: "قائمة طعام رقمية عبر رمز QR للمطاعم والمقاهي",
+      en: "QR code digital menu for restaurants and cafés"
+    },
+    description: {
+      fr: "Vos clients scannent le QR code posé sur la table et consultent votre carte sur leur téléphone, sans application. Vous modifiez plats, photos et prix en temps réel depuis votre espace en ligne.",
+      ar: "يمسح زبائنك رمز QR الموضوع على الطاولة ويطّلعون على قائمتك من هواتفهم دون أي تطبيق. وتعدّل الأطباق والصور والأسعار فورياً من حسابك على الإنترنت.",
+      en: "Customers scan the QR code on the table and browse your menu on their phone, no app needed. You update dishes, photos and prices in real time from your online account."
+    },
+    audience: {
+      fr: "Restaurants, cafés, fast-foods, pizzerias, salons de thé, hôtels",
+      ar: "المطاعم، المقاهي، الوجبات السريعة، البيتزيريا، قاعات الشاي، الفنادق",
+      en: "Restaurants, cafés, fast food, pizzerias, tea rooms, hotels"
+    },
+    features: [
+      { fr: "Menu en français, arabe et anglais", ar: "قائمة بالعربية والفرنسية والإنجليزية", en: "Menu in French, Arabic and English" },
+      { fr: "Modification des prix et plats en temps réel", ar: "تعديل الأسعار والأطباق في الوقت الحقيقي", en: "Real-time price and dish updates" },
+      { fr: "Photos, catégories et plats du jour", ar: "صور، أصناف وأطباق اليوم", en: "Photos, categories and daily specials" },
+      { fr: "Un QR code par table, chevalets prêts à imprimer", ar: "رمز QR لكل طاولة، حوامل جاهزة للطباعة", en: "One QR code per table, print-ready table tents" },
+      { fr: "Commande envoyée sur votre WhatsApp, avec le numéro de table", ar: "طلبات تصلك على واتساب مع رقم الطاولة", en: "Orders sent to your WhatsApp, with the table number" },
+      { fr: "Numéro de commande qui repart chaque jour", ar: "ترقيم الطلبات يبدأ من جديد كل يوم", en: "Order numbers that restart every day" },
+      { fr: "7 thèmes aux couleurs de votre restaurant", ar: "7 تصاميم بألوان مطعمك", en: "7 themes in your restaurant's colours" },
+      { fr: "Statistiques de visites et plats les plus commandés", ar: "إحصائيات الزيارات والأطباق الأكثر طلباً", en: "Visit statistics and best-selling dishes" }
+    ],
+    trial: {
+      fr: "14 jours d'essai gratuit de la formule Pro, sans engagement et sans carte bancaire.",
+      ar: "14 يوماً تجربة مجانية للصيغة الاحترافية، دون التزام ودون بطاقة بنكية.",
+      en: "14-day free trial of the Pro plan, no commitment and no bank card."
+    },
+    plans: [
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "month",
+        tagline: { fr: "Le menu papier, en mieux.", ar: "قائمة الورق، بشكل أفضل.", en: "Your paper menu, only better." },
+        items: [
+          { fr: "Menu digital jusqu'à 40 plats", ar: "قائمة رقمية حتى 40 طبقاً", en: "Digital menu up to 40 dishes" },
+          { fr: "Jusqu'à 10 tables avec QR code", ar: "حتى 10 طاولات برمز QR", en: "Up to 10 tables with QR codes" },
+          { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
+          { fr: "Photos et plats du jour", ar: "صور وأطباق اليوم", en: "Photos and daily specials" },
+          { fr: "2 thèmes", ar: "تصميمان", en: "2 themes" },
+          { fr: "Commande WhatsApp", ar: "الطلب عبر واتساب", en: "WhatsApp ordering", no: true },
+          { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true }
+        ] },
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: null, period: "month", featured: true,
+        tagline: { fr: "Le menu qui fait commander.", ar: "القائمة التي تجلب الطلبات.", en: "The menu that brings in orders." },
+        items: [
+          { fr: "Plats et tables illimités", ar: "أطباق وطاولات بلا حدود", en: "Unlimited dishes and tables" },
+          { fr: "Commande WhatsApp avec numéro de table", ar: "الطلب عبر واتساب مع رقم الطاولة", en: "WhatsApp ordering with table number" },
+          { fr: "Numérotation des commandes", ar: "ترقيم الطلبات", en: "Order numbering" },
+          { fr: "Français, arabe et anglais", ar: "العربية والفرنسية والإنجليزية", en: "French, Arabic and English" },
+          { fr: "Les 7 thèmes", ar: "التصاميم السبعة", en: "All 7 themes" },
+          { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" },
+          { fr: "Sans mention de marque sur votre menu", ar: "دون أي علامة تجارية على قائمتك", en: "No branding on your menu" }
+        ] }
+    ],
+    // tableau comparatif : une valeur par formule (texte, true = inclus, false = non inclus)
+    compare: [
+      { label: { fr: "Plats au menu", ar: "الأطباق في القائمة", en: "Dishes on the menu" },
+        values: [{ fr: "40", ar: "40", en: "40" }, { fr: "Illimité", ar: "بلا حدود", en: "Unlimited" }] },
+      { label: { fr: "Tables avec QR code", ar: "طاولات برمز QR", en: "Tables with QR code" },
+        values: [{ fr: "10", ar: "10", en: "10" }, { fr: "Illimité", ar: "بلا حدود", en: "Unlimited" }] },
+      { label: { fr: "Langues du menu", ar: "لغات القائمة", en: "Menu languages" },
+        values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
+      { label: { fr: "Thèmes", ar: "التصاميم", en: "Themes" },
+        values: [{ fr: "2", ar: "2", en: "2" }, { fr: "7", ar: "7", en: "7" }] },
+      { label: { fr: "Photos, catégories, plats du jour", ar: "صور، أصناف، أطباق اليوم", en: "Photos, categories, daily specials" }, values: [true, true] },
+      { label: { fr: "QR codes et chevalets à imprimer", ar: "رموز QR وحوامل للطباعة", en: "QR codes and printable table tents" }, values: [true, true] },
+      { label: { fr: "Commande WhatsApp avec numéro de table", ar: "الطلب عبر واتساب مع رقم الطاولة", en: "WhatsApp ordering with table number" }, values: [false, true] },
+      { label: { fr: "Numérotation des commandes", ar: "ترقيم الطلبات", en: "Order numbering" }, values: [false, true] },
+      { label: { fr: "Statistiques", ar: "الإحصائيات", en: "Statistics" },
+        values: [{ fr: "Visites du jour", ar: "زيارات اليوم", en: "Today's visits" }, { fr: "Visites et ventes", ar: "الزيارات والمبيعات", en: "Visits and sales" }] },
+      { label: { fr: "Mention « MenuQR » sur le menu", ar: "علامة « MenuQR » على القائمة", en: "\"MenuQR\" mention on the menu" },
+        values: [{ fr: "Affichée", ar: "ظاهرة", en: "Shown" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
+    ]
+  },
+
+  {
+    id: "fidelite",
+    status: "available",
+    icon: "stamp",
+    mock: "card",
+    color: "#7a4a2a",
+    name: { fr: "01Fidélité", ar: "01 وفاء", en: "01Fidélité" },
+    tagline: {
+      fr: "La carte de fidélité à tampons, directement sur le téléphone de vos clients",
+      ar: "بطاقة الوفاء بالطوابع، مباشرة على هاتف زبائنك",
+      en: "The stamp loyalty card, right on your customers' phones"
+    },
+    description: {
+      fr: "Fini les cartes en carton perdues. Vos clients scannent l'affiche à la caisse et reçoivent leur carte en dix secondes, sans application. À chaque passage, un tampon ; carte pleine, un cadeau. Vous voyez qui revient, et qui ne revient plus.",
+      ar: "وداعاً للبطاقات الورقية الضائعة. يمسح زبائنك الملصق عند الصندوق ويحصلون على بطاقتهم في عشر ثوانٍ، دون تطبيق. طابع عند كل زيارة، وهدية عند امتلاء البطاقة. وترى من يعود ومن انقطع.",
+      en: "No more lost paper cards. Customers scan the poster at the till and get their card in ten seconds, no app needed. A stamp at every visit, a gift when the card is full. You see who comes back, and who stopped coming."
+    },
+    audience: {
+      fr: "Cafés, salons de thé, boulangeries, pâtisseries, coiffeurs, instituts de beauté, fast-foods, pressings",
+      ar: "المقاهي، قاعات الشاي، المخابز، محلات الحلويات، الحلاقون، مراكز التجميل، الوجبات السريعة، المصبغات",
+      en: "Cafés, tea rooms, bakeries, pastry shops, hairdressers, beauty salons, fast food, dry cleaners"
+    },
+    features: [
+      { fr: "Carte créée en 10 secondes, sans application", ar: "بطاقة جاهزة في 10 ثوانٍ، دون تطبيق", en: "Card ready in 10 seconds, no app" },
+      { fr: "Tampon par code commerçant ou par scan", ar: "الختم برمز التاجر أو بالمسح", en: "Stamp with a merchant code or by scanning" },
+      { fr: "Nombre de tampons et cadeau au choix", ar: "عدد الطوابع والهدية حسب اختيارك", en: "Choose the number of stamps and the gift" },
+      { fr: "Protection anti-triche : délai entre deux tampons", ar: "حماية من الغش: مهلة بين طابعين", en: "Anti-cheat: minimum delay between stamps" },
+      { fr: "Affiche QR prête à imprimer (A4, A5, A6)", ar: "ملصق QR جاهز للطباعة (A4، A5، A6)", en: "Print-ready QR poster (A4, A5, A6)" },
+      { fr: "Carte en français, arabe et anglais", ar: "بطاقة بالعربية والفرنسية والإنجليزية", en: "Card in French, Arabic and English" },
+      { fr: "Notifications sur le téléphone : message à tous et rappels automatiques", ar: "إشعارات على الهاتف: رسالة للجميع وتذكيرات تلقائية", en: "Phone notifications: message everyone, automatic reminders" },
+      { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
+      { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
+    ],
+    trial: {
+      fr: "14 jours de formule Pro offerts à l'inscription. Ensuite, la formule Gratuite reste à vie : vos cartes ne s'arrêtent jamais.",
+      ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل. بعدها تبقى الصيغة المجانية مدى الحياة: بطاقاتك لا تتوقف أبداً.",
+      en: "14 days of the Pro plan free at sign-up. After that, the Free plan stays for life: your cards never stop."
+    },
+    plans: [
+      { name: { fr: "Gratuit", ar: "مجاني", en: "Free" }, price: 0, period: "forever",
+        tagline: { fr: "Pour démarrer, sans engagement.", ar: "للبداية، دون التزام.", en: "To get started, no commitment." },
+        items: [
+          { fr: "Jusqu'à 30 clients", ar: "حتى 30 زبوناً", en: "Up to 30 customers" },
+          { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" },
+          { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
+          { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
+          { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
+          { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
+          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
+        ] },
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "month",
+        tagline: { fr: "La carte à tampons, en mieux.", ar: "بطاقة الطوابع، بشكل أفضل.", en: "The stamp card, only better." },
+        items: [
+          { fr: "Jusqu'à 300 clients", ar: "حتى 300 زبون", en: "Up to 300 customers" },
+          { fr: "Français, arabe et anglais", ar: "العربية والفرنسية والإنجليزية", en: "French, Arabic and English" },
+          { fr: "Notifications : un message par jour à tous, rappels automatiques", ar: "إشعارات: رسالة يومية للجميع وتذكيرات تلقائية", en: "Notifications: one message a day to all, automatic reminders" },
+          { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" },
+          { fr: "Avis Google et réseaux sociaux sur la carte", ar: "تقييمات Google وشبكات التواصل على البطاقة", en: "Google reviews and social links on the card" },
+          { fr: "Sans mention de marque sur votre carte", ar: "دون أي علامة تجارية على بطاقتك", en: "No branding on your card" },
+          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
+        ] },
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: null, period: "month", featured: true,
+        tagline: { fr: "Des clients qui reviennent.", ar: "زبائن يعودون.", en: "Customers who come back." },
+        items: [
+          { fr: "Clients illimités", ar: "زبائن بلا حدود", en: "Unlimited customers" },
+          { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
+          { fr: "Clients absents ou au cadeau oublié, à relancer sur WhatsApp en un clic", ar: "الزبائن الغائبون أو من نسوا هديتهم، تذكيرهم عبر واتساب بنقرة", en: "Absent customers or forgotten gifts, won back on WhatsApp in one click" },
+          { fr: "Idéal pour les commerces très fréquentés", ar: "مثالية للمحلات كثيرة الإقبال", en: "Ideal for busy shops" }
+        ] }
+    ],
+    compare: [
+      { label: { fr: "Clients", ar: "الزبائن", en: "Customers" },
+        values: [{ fr: "30", ar: "30", en: "30" }, { fr: "300", ar: "300", en: "300" }, { fr: "Illimité", ar: "بلا حدود", en: "Unlimited" }] },
+      { label: { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" }, values: [true, true, true] },
+      { label: { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" }, values: [true, true, true] },
+      { label: { fr: "Langues de la carte", ar: "لغات البطاقة", en: "Card languages" },
+        values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
+      { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
+      { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
+      { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [false, true, true] },
+      { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [false, true, true] },
+      { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, false, true] },
+      { label: { fr: "Mention « 01Fidélité » sur la carte", ar: "علامة « 01Fidélité » على البطاقة", en: "\"01Fidélité\" mention on the card" },
+        values: [{ fr: "Affichée", ar: "ظاهرة", en: "Shown" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
+    ]
+  },
+
+  {
+    id: "dolibarr-saas",
+    status: "available",
+    icon: "cloud",
+    mock: "erp",
+    color: "#008cd9",
+    name: { fr: "Dolibarr SaaS", ar: "دوليبار سحابي", en: "Dolibarr SaaS" },
+    tagline: {
+      fr: "ERP & CRM en ligne, adapté aux entreprises algériennes",
+      ar: "نظام تسيير المؤسسات وإدارة العملاء عبر الإنترنت، مكيّف مع المؤسسات الجزائرية",
+      en: "Online ERP & CRM, tailored for Algerian businesses"
+    },
+    description: {
+      fr: "Gérez devis, factures, stock, achats, clients et fournisseurs depuis votre navigateur. Nous hébergeons, sauvegardons et mettons à jour Dolibarr pour vous : vous n'avez rien à installer.",
+      ar: "سيّر عروض الأسعار والفواتير والمخزون والمشتريات والزبائن والموردين من متصفحك. نحن نتكفل باستضافة دوليبار ونسخه الاحتياطي وتحديثه: لا شيء لتثبيته.",
+      en: "Manage quotes, invoices, stock, purchases, customers and suppliers from your browser. We host, back up and update Dolibarr for you: nothing to install."
+    },
+    audience: {
+      fr: "PME, commerces, distributeurs, prestataires de services",
+      ar: "المؤسسات الصغيرة والمتوسطة، المحلات، الموزعون، مقدمو الخدمات",
+      en: "SMEs, shops, distributors, service providers"
+    },
+    features: [
+      { fr: "Devis, commandes, factures et avoirs", ar: "عروض الأسعار، الطلبيات، الفواتير والفواتير التصحيحية", en: "Quotes, orders, invoices and credit notes" },
+      { fr: "Mentions légales algériennes (NIF, NIS, RC, AI), TVA et timbre fiscal", ar: "البيانات القانونية الجزائرية (NIF، NIS، RC، AI)، الرسم على القيمة المضافة وحقوق الطابع", en: "Algerian legal fields (NIF, NIS, RC, AI), VAT and stamp duty" },
+      { fr: "Gestion de stock multi-entrepôts", ar: "تسيير المخزون متعدد المستودعات", en: "Multi-warehouse stock management" },
+      { fr: "CRM : clients, prospects, relances", ar: "إدارة العملاء: الزبائن، الزبائن المحتملون، التذكيرات", en: "CRM: customers, leads, follow-ups" },
+      { fr: "Hébergement, sauvegardes quotidiennes et mises à jour", ar: "استضافة، نسخ احتياطي يومي وتحديثات", en: "Hosting, daily backups and updates" },
+      { fr: "Formation et support en français et en arabe", ar: "تكوين ودعم بالعربية والفرنسية", en: "Training and support in French and Arabic" }
+    ],
+    plans: [
+      { name: { fr: "Starter", ar: "مبتدئ", en: "Starter" }, price: null, period: "month",
+        items: [
+          { fr: "1 à 2 utilisateurs", ar: "1 إلى 2 مستخدمين", en: "1 to 2 users" },
+          { fr: "Ventes, factures, clients", ar: "المبيعات، الفواتير، الزبائن", en: "Sales, invoices, customers" }
+        ] },
+      { name: { fr: "Business", ar: "أعمال", en: "Business" }, price: null, period: "month", featured: true,
+        items: [
+          { fr: "Jusqu'à 5 utilisateurs", ar: "حتى 5 مستخدمين", en: "Up to 5 users" },
+          { fr: "Stock, achats, CRM", ar: "المخزون، المشتريات، إدارة العملاء", en: "Stock, purchases, CRM" },
+          { fr: "Formation incluse", ar: "التكوين مشمول", en: "Training included" }
+        ] },
+      { name: { fr: "Entreprise", ar: "مؤسسة", en: "Enterprise" }, price: null, period: "month",
+        items: [
+          { fr: "Utilisateurs illimités", ar: "مستخدمون غير محدودين", en: "Unlimited users" },
+          { fr: "Modules sur mesure", ar: "وحدات حسب الطلب", en: "Custom modules" }
+        ] }
+    ]
+  },
+
+  {
+    id: "takepos",
+    status: "available",
+    icon: "pos",
+    mock: "pos",
+    color: "#0f9d8a",
+    name: { fr: "TakePOS", ar: "تيك بوس", en: "TakePOS" },
+    tagline: {
+      fr: "Logiciel de caisse tactile pour commerces et restaurants",
+      ar: "برنامج صندوق دفع باللمس للمحلات والمطاعم",
+      en: "Touchscreen point of sale for shops and restaurants"
+    },
+    description: {
+      fr: "Une caisse simple et rapide sur PC ou tablette : tickets, encaissements, gestion des tables et clôture de caisse. Livrée seule, prête à l'emploi, avec installation et formation.",
+      ar: "صندوق دفع بسيط وسريع على الحاسوب أو اللوحة: التذاكر، التحصيل، تسيير الطاولات وإقفال الصندوق. يُسلَّم بمفرده وجاهزاً للاستعمال مع التثبيت والتكوين.",
+      en: "A simple, fast checkout on PC or tablet: receipts, payments, table management and end-of-day closing. Delivered standalone and ready to use, with setup and training."
+    },
+    audience: {
+      fr: "Superettes, boutiques, boulangeries, restaurants, cafés",
+      ar: "المحلات الصغيرة، المتاجر، المخابز، المطاعم، المقاهي",
+      en: "Mini-markets, shops, bakeries, restaurants, cafés"
+    },
+    features: [
+      { fr: "Interface tactile rapide", ar: "واجهة لمس سريعة", en: "Fast touch interface" },
+      { fr: "Espèces, carte CIB / Edahabia, paiement mixte", ar: "نقداً، بطاقة CIB / الذهبية، دفع مختلط", en: "Cash, CIB / Edahabia card, split payment" },
+      { fr: "Imprimante ticket, tiroir-caisse, lecteur code-barres", ar: "طابعة التذاكر، درج النقود، قارئ الباركود", en: "Receipt printer, cash drawer, barcode scanner" },
+      { fr: "Gestion des tables pour la restauration", ar: "تسيير الطاولات للمطاعم", en: "Table management for restaurants" },
+      { fr: "Clôture de caisse et rapports journaliers", ar: "إقفال الصندوق وتقارير يومية", en: "Cash closing and daily reports" },
+      { fr: "Évolutif vers Dolibarr complet (stock, factures)", ar: "قابل للتطوير نحو دوليبار الكامل (المخزون، الفواتير)", en: "Upgradable to full Dolibarr (stock, invoicing)" }
+    ],
+    plans: [
+      { name: { fr: "Caisse seule", ar: "الصندوق فقط", en: "POS only" }, price: null, period: "once",
+        items: [
+          { fr: "Licence + installation", ar: "الترخيص + التثبيت", en: "License + setup" },
+          { fr: "Formation sur site", ar: "تكوين في عين المكان", en: "On-site training" }
+        ] },
+      { name: { fr: "Caisse + matériel", ar: "الصندوق + العتاد", en: "POS + hardware" }, price: null, period: "once", featured: true,
+        items: [
+          { fr: "PC ou tablette tactile", ar: "حاسوب أو لوحة لمس", en: "Touch PC or tablet" },
+          { fr: "Imprimante ticket et tiroir", ar: "طابعة التذاكر والدرج", en: "Receipt printer and drawer" },
+          { fr: "Installation et formation", ar: "التثبيت والتكوين", en: "Setup and training" }
+        ] }
+    ]
+  }
+
+  /* Exemple de solution à venir — décommentez et adaptez :
+  ,{
+    id: "ma-solution",
+    status: "soon",
+    icon: "spark",
+    color: "#7048e8",
+    name: { fr: "Nouvelle solution", ar: "حل جديد", en: "New solution" },
+    tagline: { fr: "...", ar: "...", en: "..." },
+    description: { fr: "...", ar: "...", en: "..." },
+    audience: { fr: "...", ar: "...", en: "..." },
+    features: [],
+    plans: []
+  }
+  */
+];
