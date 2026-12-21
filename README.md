@@ -19,10 +19,20 @@ Dans `assets/js/solutions.js`, copiez un bloc `{ ... }`, donnez-lui un `id` uniq
 - Sa page est générée automatiquement : `solution.html?id=<id>`.
 - Elle apparaît aussi dans la liste du formulaire de contact.
 
+## Page dédiée 01Fidélité
+
+`fidelite.html` est une page de vente complète (comparatif, prix mensuels/annuels, calcul de rentabilité, FAQ) :
+textes dans `assets/js/fidelite.js` (objet `L`, une section par langue), styles dans `assets/css/fidelite.css`.
+Les formules et prix viennent du bloc « fidelite » de `solutions.js`. Une solution qui a `page: "..."` pointe vers
+sa page dédiée au lieu de `solution.html?id=...`. Les boutons « Essayer gratuitement » mènent à la démo (`#essai`) : le commerçant dessine sa carte (nom, activité,
+couleur, tampons, cadeau) puis « Créer mon compte gratuit » ouvre l'inscription de 01Fidélité avec ces choix
+(`/register?shop=&activity=&color=&stamps=&reward=&lang=`). Adresse de l'inscription : `SITE.signup.fidelite` dans
+`config.js` (vide = le bouton ouvre WhatsApp avec la carte décrite).
+
 ## Prix
 
 Dans `plans`, `price: null` affiche « Sur devis ». Mettez un nombre (en DA) pour afficher un prix,
-et `period` = `month`, `year` ou `once`.
+et `period` = `month`, `year` ou `once`. `yearly` (en DA) ajoute le prix annuel sur la page 01Fidélité.
 
 ## Contact
 

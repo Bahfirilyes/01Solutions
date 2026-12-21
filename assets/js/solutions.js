@@ -22,7 +22,7 @@ window.SOLUTIONS = [
     logo: { color: "assets/img/logo-menuqr.png?v=3", white: "assets/img/logo-menuqr-white.png?v=3" },
     mock: "menu",
     color: "#e8590c",
-    name: { fr: "MenuQR", ar: "منيو QR", en: "MenuQR" },
+    name: { fr: "MenuQR", ar: "MenuQR", en: "MenuQR" },
     tagline: {
       fr: "Le menu digital par QR code pour restaurants et cafés",
       ar: "قائمة طعام رقمية عبر رمز QR للمطاعم والمقاهي",
@@ -55,7 +55,7 @@ window.SOLUTIONS = [
     },
     plans: [
       { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "month",
-        tagline: { fr: "Le menu papier, en mieux.", ar: "قائمة الورق، بشكل أفضل.", en: "Your paper menu, only better." },
+        tagline: { fr: "Le menu papier, en mieux.", ar: "القائمة الورقية، بشكل أفضل.", en: "Your paper menu, only better." },
         items: [
           { fr: "Menu digital jusqu'à 40 plats", ar: "قائمة رقمية حتى 40 طبقاً", en: "Digital menu up to 40 dishes" },
           { fr: "Jusqu'à 10 tables avec QR code", ar: "حتى 10 طاولات برمز QR", en: "Up to 10 tables with QR codes" },
@@ -100,11 +100,12 @@ window.SOLUTIONS = [
 
   {
     id: "fidelite",
+    page: "fidelite.html",
     status: "available",
     icon: "stamp",
     mock: "card",
     color: "#7a4a2a",
-    name: { fr: "01Fidélité", ar: "01 وفاء", en: "01Fidélité" },
+    name: { fr: "01Fidélité", ar: "01Fidélité", en: "01Fidélité" },
     tagline: {
       fr: "La carte de fidélité à tampons, directement sur le téléphone de vos clients",
       ar: "بطاقة الوفاء بالطوابع، مباشرة على هاتف زبائنك",
@@ -127,6 +128,7 @@ window.SOLUTIONS = [
       { fr: "Protection anti-triche : délai entre deux tampons", ar: "حماية من الغش: مهلة بين طابعين", en: "Anti-cheat: minimum delay between stamps" },
       { fr: "Affiche QR prête à imprimer (A4, A5, A6)", ar: "ملصق QR جاهز للطباعة (A4، A5، A6)", en: "Print-ready QR poster (A4, A5, A6)" },
       { fr: "Carte en français, arabe et anglais", ar: "بطاقة بالعربية والفرنسية والإنجليزية", en: "Card in French, Arabic and English" },
+      { fr: "Carte installée sur l'écran d'accueil, sur Android et iPhone", ar: "البطاقة مثبّتة على الشاشة الرئيسية، في أندرويد والآيفون", en: "Card installed on the home screen, on Android and iPhone" },
       { fr: "Notifications sur le téléphone : message à tous et rappels automatiques", ar: "إشعارات على الهاتف: رسالة للجميع وتذكيرات تلقائية", en: "Phone notifications: message everyone, automatic reminders" },
       { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
@@ -144,11 +146,12 @@ window.SOLUTIONS = [
           { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" },
           { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
           { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
+          { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
           { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
           { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
         ] },
-      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "month",
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: 1500, yearly: 12000, period: "month",
         tagline: { fr: "La carte à tampons, en mieux.", ar: "بطاقة الطوابع، بشكل أفضل.", en: "The stamp card, only better." },
         items: [
           { fr: "Jusqu'à 300 clients", ar: "حتى 300 زبون", en: "Up to 300 customers" },
@@ -159,12 +162,12 @@ window.SOLUTIONS = [
           { fr: "Sans mention de marque sur votre carte", ar: "دون أي علامة تجارية على بطاقتك", en: "No branding on your card" },
           { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
         ] },
-      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: null, period: "month", featured: true,
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: 2500, yearly: 20000, period: "month", featured: true,
         tagline: { fr: "Des clients qui reviennent.", ar: "زبائن يعودون.", en: "Customers who come back." },
         items: [
           { fr: "Clients illimités", ar: "زبائن بلا حدود", en: "Unlimited customers" },
           { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
-          { fr: "Clients absents ou au cadeau oublié, à relancer sur WhatsApp en un clic", ar: "الزبائن الغائبون أو من نسوا هديتهم، تذكيرهم عبر واتساب بنقرة", en: "Absent customers or forgotten gifts, won back on WhatsApp in one click" },
+          { fr: "Clients absents ou au cadeau oublié, à relancer sur WhatsApp en un clic", ar: "ذكّر الزبائن الغائبين ومن نسوا هديتهم عبر واتساب بنقرة واحدة", en: "Absent customers or forgotten gifts, won back on WhatsApp in one click" },
           { fr: "Idéal pour les commerces très fréquentés", ar: "مثالية للمحلات كثيرة الإقبال", en: "Ideal for busy shops" }
         ] }
     ],
@@ -177,6 +180,7 @@ window.SOLUTIONS = [
         values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
       { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
       { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
+      { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true, true] },
       { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [false, true, true] },
       { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [false, true, true] },
       { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, false, true] },
@@ -191,7 +195,7 @@ window.SOLUTIONS = [
     icon: "cloud",
     mock: "erp",
     color: "#008cd9",
-    name: { fr: "Dolibarr SaaS", ar: "دوليبار سحابي", en: "Dolibarr SaaS" },
+    name: { fr: "Dolibarr SaaS", ar: "Dolibarr SaaS", en: "Dolibarr SaaS" },
     tagline: {
       fr: "ERP & CRM en ligne, adapté aux entreprises algériennes",
       ar: "نظام تسيير المؤسسات وإدارة العملاء عبر الإنترنت، مكيّف مع المؤسسات الجزائرية",
@@ -218,7 +222,7 @@ window.SOLUTIONS = [
     plans: [
       { name: { fr: "Starter", ar: "مبتدئ", en: "Starter" }, price: null, period: "month",
         items: [
-          { fr: "1 à 2 utilisateurs", ar: "1 إلى 2 مستخدمين", en: "1 to 2 users" },
+          { fr: "1 à 2 utilisateurs", ar: "مستخدم أو مستخدمان", en: "1 to 2 users" },
           { fr: "Ventes, factures, clients", ar: "المبيعات، الفواتير، الزبائن", en: "Sales, invoices, customers" }
         ] },
       { name: { fr: "Business", ar: "أعمال", en: "Business" }, price: null, period: "month", featured: true,
@@ -229,7 +233,7 @@ window.SOLUTIONS = [
         ] },
       { name: { fr: "Entreprise", ar: "مؤسسة", en: "Enterprise" }, price: null, period: "month",
         items: [
-          { fr: "Utilisateurs illimités", ar: "مستخدمون غير محدودين", en: "Unlimited users" },
+          { fr: "Utilisateurs illimités", ar: "عدد غير محدود من المستخدمين", en: "Unlimited users" },
           { fr: "Modules sur mesure", ar: "وحدات حسب الطلب", en: "Custom modules" }
         ] }
     ]
@@ -241,7 +245,7 @@ window.SOLUTIONS = [
     icon: "pos",
     mock: "pos",
     color: "#0f9d8a",
-    name: { fr: "TakePOS", ar: "تيك بوس", en: "TakePOS" },
+    name: { fr: "TakePOS", ar: "TakePOS", en: "TakePOS" },
     tagline: {
       fr: "Logiciel de caisse tactile pour commerces et restaurants",
       ar: "برنامج صندوق دفع باللمس للمحلات والمطاعم",
@@ -259,7 +263,7 @@ window.SOLUTIONS = [
     },
     features: [
       { fr: "Interface tactile rapide", ar: "واجهة لمس سريعة", en: "Fast touch interface" },
-      { fr: "Espèces, carte CIB / Edahabia, paiement mixte", ar: "نقداً، بطاقة CIB / الذهبية، دفع مختلط", en: "Cash, CIB / Edahabia card, split payment" },
+      { fr: "Espèces, carte CIB / Edahabia, paiement mixte", ar: "نقداً، بطاقة CIB أو البطاقة الذهبية، دفع مختلط", en: "Cash, CIB / Edahabia card, split payment" },
       { fr: "Imprimante ticket, tiroir-caisse, lecteur code-barres", ar: "طابعة التذاكر، درج النقود، قارئ الباركود", en: "Receipt printer, cash drawer, barcode scanner" },
       { fr: "Gestion des tables pour la restauration", ar: "تسيير الطاولات للمطاعم", en: "Table management for restaurants" },
       { fr: "Clôture de caisse et rapports journaliers", ar: "إقفال الصندوق وتقارير يومية", en: "Cash closing and daily reports" },

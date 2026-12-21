@@ -1,5 +1,5 @@
 /* =========================================================
- * 01Solutions — feuille de style
+ * 01Consulting — feuille de style
  * Couleurs du logo : bleu #008cd9, bleu marine #001643
  * ========================================================= */
 :root {
@@ -62,6 +62,8 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translateX(3px); }
 .top-in { display: flex; align-items: center; gap: 28px; height: 72px; }
 .logo { display: flex; align-items: center; gap: 7px; flex: none; direction: ltr; }
 .logo img { height: 32px; width: auto; }
+.logo .logo-img { height: 54px; }
+.foot .logo .logo-img { height: 64px; }
 .logo span { font-size: 21px; font-weight: 600; color: var(--blue); letter-spacing: -.01em; line-height: 1; padding-top: 6px; }
 .nav { display: flex; gap: 28px; margin-inline-start: auto; }
 .nav a { font-size: 15px; font-weight: 600; color: var(--ink); padding: 8px 0; }

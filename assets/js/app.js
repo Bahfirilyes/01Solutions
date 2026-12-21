@@ -43,6 +43,8 @@
   function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.fr[key] || key; }
   function tr(obj) { return obj ? (obj[lang] || obj.fr || "") : ""; }
   function waLink(text) { return "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text); }
+  // page d'une solution : page dédiée si elle existe (ex. fidelite.html), sinon la page générée
+  function pageOf(s) { return s.page || "solution.html?id=" + encodeURIComponent(s.id); }
   function find(id) { return SOLUTIONS.filter(function (x) { return x.id === id; })[0]; }
   function mock(s) { return s.mock && MOCKS[s.mock] ? MOCKS[s.mock]() : ""; }
   // Chevalet QR à côté du téléphone (menu, carte de fidélité)
@@ -76,7 +78,7 @@
 
     var fs = document.getElementById("ft-sol");
     if (fs) fs.innerHTML = SOLUTIONS.map(function (s) {
-      return '<li><a href="solution.html?id=' + encodeURIComponent(s.id) + '">' + esc(tr(s.name)) + "</a></li>";
+      return '<li><a href="' + esc(pageOf(s)) + '">' + esc(tr(s.name)) + "</a></li>";
     }).join("");
 
     var social = document.getElementById("social");
@@ -94,7 +96,7 @@
     var soon = SOLUTIONS.filter(function (s) { return s.status === "soon"; });
 
     document.getElementById("products").innerHTML = avail.map(function (s) {
-      var href = "solution.html?id=" + encodeURIComponent(s.id);
+      var href = pageOf(s);
       return '<article class="prod" style="--acc:' + esc(s.color) + '">' +
         '<div class="prod-txt">' +
           '<p class="prod-name">' + mark(s) + esc(tr(s.name)) + "</p>" +
