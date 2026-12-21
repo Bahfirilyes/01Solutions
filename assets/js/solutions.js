@@ -130,6 +130,7 @@ window.SOLUTIONS = [
       { fr: "Carte en français, arabe et anglais", ar: "بطاقة بالعربية والفرنسية والإنجليزية", en: "Card in French, Arabic and English" },
       { fr: "Carte installée sur l'écran d'accueil, sur Android et iPhone", ar: "البطاقة مثبّتة على الشاشة الرئيسية، في أندرويد والآيفون", en: "Card installed on the home screen, on Android and iPhone" },
       { fr: "Notifications sur le téléphone : message à tous et rappels automatiques", ar: "إشعارات على الهاتف: رسالة للجميع وتذكيرات تلقائية", en: "Phone notifications: message everyone, automatic reminders" },
+      { fr: "Parrainage : le client gagne un tampon pour chaque ami qui vient", ar: "الإحالة: يربح الزبون طابعاً عن كل صديق يزور المحل", en: "Referrals: customers earn a stamp for each friend who visits" },
       { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
     ],
@@ -147,6 +148,7 @@ window.SOLUTIONS = [
           { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
           { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
           { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
+          { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals" },
           { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
           { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
@@ -181,6 +183,7 @@ window.SOLUTIONS = [
       { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
       { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
       { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true, true] },
+      { label: { fr: "Parrainage entre clients (un tampon par ami venu)", ar: "الإحالة بين الزبائن (طابع عن كل صديق يزورك)", en: "Customer referrals (a stamp per friend who visits)" }, values: [true, true, true] },
       { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [false, true, true] },
       { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [false, true, true] },
       { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, false, true] },
