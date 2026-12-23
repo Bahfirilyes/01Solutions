@@ -12,10 +12,10 @@
       kicker: "Carte de fidélité digitale · Algérie",
       h1a: "Vos clients reviennent.",
       h1b: "Même quand vous n'y pensez pas.",
-      sub: "La carte à tampons sur le téléphone de vos clients : sans application à télécharger, installée sur l'écran d'accueil comme une vraie application, avec des rappels automatiques qui les font revenir.",
+      sub: "La carte à tampons sur le téléphone de vos clients : sans application à télécharger, installée sur l'écran d'accueil, avec des rappels automatiques qui les font revenir… et un parrainage qui leur fait amener leurs amis.",
       cta_try: "Essayer gratuitement",
       cta_prices: "Voir les prix",
-      chips: ["Gratuit à vie jusqu'à 30 clients", "14 jours Pro offerts", "Sans engagement"],
+      chips: ["Gratuit à vie jusqu'à 30 clients", "14 jours Pro offerts", "Vos clients vous amènent leurs amis", "Sans engagement"],
       notif_app: "maintenant",
       notif_title: "Café El Bahdja",
       notif_body: "Plus que 2 tampons pour votre café offert. On vous attend !",
@@ -35,7 +35,7 @@
       how_title: "Prêt en 10 minutes. Vos clients, en 10 secondes.",
       steps: [
         ["Posez l'affiche", "Imprimez votre affiche QR (A4, A5 ou A6) et posez-la à la caisse."],
-        ["Le client scanne", "Il tape son prénom et son numéro : sa carte est sur son téléphone. Rien à installer."],
+        ["Le client scanne", "Il tape son prénom (et son numéro, s'il le veut) : sa carte est sur son téléphone. Rien à installer."],
         ["Un tampon par visite", "Vous tapez votre code à 4 chiffres sur son téléphone, ou vous scannez sa carte."],
         ["Le cadeau le fait revenir", "Carte pleine, cadeau offert. La carte repart à zéro, et lui revient."]
       ],
@@ -45,10 +45,11 @@
       feat_sub: "Les fonctions des offres les plus complètes du marché, réunies dans une seule carte.",
       feats: [
         ["wallet", "Sur l'écran d'accueil", "Android ou iPhone : la carte s'installe comme une application, sans Play Store ni App Store. Toujours là, jamais perdue."],
-        ["phone", "Carte retrouvée en un instant", "Téléphone changé ou lien perdu ? Le client retrouve sa carte et ses tampons avec son numéro."],
         ["invite", "Parrainage : vos clients amènent leurs amis", "Chaque client invite ses amis depuis sa carte, sur WhatsApp. À la première visite de l'ami, il gagne un tampon."],
-        ["bell", "Rappels automatiques", "Cadeau qui attend, dernier tampon, client absent : le bon message part tout seul."],
-        ["megaphone", "Un message à tous", "Une promo, un nouveau produit, un horaire spécial : directement sur le téléphone de vos clients."],
+        ["phone", "Carte retrouvée en un instant", "Téléphone changé ou lien perdu ? Le client retrouve sa carte et ses tampons avec son numéro."],
+        ["bell", "Rappels automatiques", "Cadeau qui attend, dernier tampon, client absent : le bon message part tout seul, avec vos propres mots si vous le voulez."],
+        ["megaphone", "Un message à tous… ou à un client", "Une promo, un nouveau produit, un horaire spécial : directement sur le téléphone de vos clients."],
+        ["gift", "Premier tampon offert", "En option, le client reçoit un tampon dès qu'il crée sa carte : il a déjà une bonne raison de revenir."],
         ["whatsapp", "Relance WhatsApp en un clic", "La liste des clients à relancer, avec un message déjà prêt."],
         ["shield", "Anti-triche", "Code commerçant à 4 chiffres ou scan de la carte, et délai minimum entre deux tampons."],
         ["palette", "À votre image", "Votre logo, vos couleurs, 7 thèmes et 13 images de tampons : café, ciseaux, pizza…"],
@@ -59,6 +60,20 @@
         ["users", "Votre fichier clients", "Prénom, numéro, visites : vos habitués enfin réunis, et ils sont à vous."]
       ],
 
+      ref_kicker: "Parrainage inclus, même en Gratuit",
+      ref_title: "Vos clients font votre publicité.",
+      ref_text: "Le bouche-à-oreille est la meilleure publicité d'un commerce de quartier. Avec 01Fidélité, il devient automatique : chaque client invite ses amis depuis sa carte, et il est récompensé quand ils viennent.",
+      ref_steps: [
+        ["Il invite ses amis", "Depuis sa carte, il envoie son lien sur WhatsApp en un geste."],
+        ["L'ami crée sa carte", "Il ouvre le lien et tape son prénom : sa carte est prête, et il sait où venir."],
+        ["Il gagne un tampon", "À la première vraie visite de l'ami, le client gagne un tampon et reçoit une notification."]
+      ],
+      ref_points: ["Récompensé seulement si l'ami vient vraiment chez vous", "Une seule fois par ami : pas de triche", "Vous voyez qui a invité qui, dans votre liste de clients", "Activable ou désactivable à tout moment"],
+      ref_from: "Amine",
+      ref_msg: "Je te conseille le Café El Bahdja ☕ Crée ta carte de fidélité avec mon lien 👇",
+      ref_link: "Ma carte de fidélité · Café El Bahdja",
+      ref_btn: "Inviter mes amis sur WhatsApp",
+      ref_notif: "Sara est venue grâce à vous : +1 tampon offert 🎁",
       spot_kicker: "Comme une vraie application",
       spot_title: "Votre commerce sur leur écran d'accueil.",
       spot_text: "En trois gestes, vos clients installent leur carte sur leur téléphone, Android comme iPhone, avec le logo de votre commerce. Vos messages et vos rappels leur arrivent en notification, même téléphone verrouillé.",
@@ -119,6 +134,7 @@
         ["Que se passe-t-il après les 14 jours d'essai ?", "Votre commerce passe sur la formule Gratuite : vos cartes continuent de fonctionner et rien n'est perdu. Vous passez à l'Essentiel ou au Pro quand vous le voulez."],
         ["Puis-je changer le nombre de tampons ou le cadeau ?", "Oui, à tout moment, depuis votre espace : nombre de tampons, cadeau, couleurs, logo, thème et image des tampons."],
         ["Et si le client change de téléphone ?", "Il scanne votre affiche QR et tape son prénom et son numéro : il retrouve sa carte avec tous ses tampons."],
+        ["Comment marche le parrainage ?", "Sur sa carte, chaque client a un bouton pour inviter ses amis sur WhatsApp. L'ami crée sa carte avec ce lien ; dès qu'il vient chez vous et reçoit son premier tampon, le client qui l'a invité gagne un tampon. Une seule fois par ami, et vous pouvez couper le parrainage quand vous voulez. Il est inclus dans toutes les formules, même la Gratuite."],
         ["J'utilise déjà MenuQR ou 01Resto.", "Tous vos produits 01Consulting se gèrent depuis un seul espace client, avec un seul mot de passe."],
         ["Comment payer ?", "Au mois ou à l'année, sans engagement. Écrivez-nous sur WhatsApp : on vous explique tout et on vous aide à démarrer."]
       ],
@@ -146,10 +162,10 @@
       kicker: "بطاقة وفاء رقمية · الجزائر",
       h1a: "زبائنك يعودون.",
       h1b: "حتى عندما لا تفكر في ذلك.",
-      sub: "بطاقة الطوابع على هاتف زبائنك: دون تطبيق للتحميل، مثبّتة على الشاشة الرئيسية مثل التطبيق، مع تذكيرات تلقائية تعيدهم إليك.",
+      sub: "بطاقة الطوابع على هاتف زبائنك: دون تطبيق للتحميل، مثبّتة على الشاشة الرئيسية، مع تذكيرات تلقائية تعيدهم إليك… وإحالة تجعلهم يجلبون أصدقاءهم.",
       cta_try: "جرّب مجاناً",
       cta_prices: "اطّلع على الأسعار",
-      chips: ["مجاني مدى الحياة حتى 30 زبوناً", "14 يوماً من الصيغة الاحترافية مجاناً", "دون التزام"],
+      chips: ["مجاني مدى الحياة حتى 30 زبوناً", "14 يوماً من الصيغة الاحترافية مجاناً", "زبائنك يجلبون أصدقاءهم", "دون التزام"],
       notif_app: "الآن",
       notif_title: "Café El Bahdja",
       notif_body: "بقي طابعان لقهوتك المجانية. ننتظرك!",
@@ -169,7 +185,7 @@
       how_title: "بطاقتك جاهزة في 10 دقائق، وبطاقة زبونك في 10 ثوانٍ.",
       steps: [
         ["ضع الملصق", "اطبع ملصق QR الخاص بك (A4 أو A5 أو A6) وضعه عند الصندوق."],
-        ["الزبون يمسح الرمز", "يكتب اسمه ورقمه: بطاقته على هاتفه. لا شيء للتثبيت."],
+        ["الزبون يمسح الرمز", "يكتب اسمه (ورقمه إن شاء): بطاقته على هاتفه. لا شيء للتثبيت."],
         ["طابع في كل زيارة", "تكتب رمزك المكوّن من 4 أرقام على هاتفه، أو تمسح بطاقته."],
         ["الهدية تعيده إليك", "بطاقة ممتلئة، هدية مجانية. تبدأ البطاقة من جديد، ويعود هو."]
       ],
@@ -179,10 +195,11 @@
       feat_sub: "مزايا أكمل العروض في السوق، مجتمعة في بطاقة واحدة.",
       feats: [
         ["wallet", "على الشاشة الرئيسية", "أندرويد أو آيفون: تُثبَّت البطاقة مثل التطبيق، دون Play Store أو App Store. دائماً موجودة، لا تضيع أبداً."],
-        ["phone", "بطاقة تُسترجع في لحظة", "غيّر هاتفه أو أضاع الرابط؟ يسترجع الزبون بطاقته وطوابعه باسمه ورقم هاتفه."],
         ["invite", "الإحالة: زبائنك يجلبون أصدقاءهم", "كل زبون يدعو أصدقاءه من بطاقته عبر واتساب. وعند أول زيارة للصديق يربح طابعاً."],
-        ["bell", "تذكيرات تلقائية", "هدية بانتظاره، آخر طابع، زبون غائب: الرسالة المناسبة تُرسل وحدها."],
-        ["megaphone", "رسالة للجميع", "تخفيض، منتج جديد، توقيت خاص: مباشرة على هاتف زبائنك."],
+        ["phone", "بطاقة تُسترجع في لحظة", "غيّر هاتفه أو أضاع الرابط؟ يسترجع الزبون بطاقته وطوابعه باسمه ورقم هاتفه."],
+        ["bell", "تذكيرات تلقائية", "هدية بانتظاره، آخر طابع، زبون غائب: الرسالة المناسبة تُرسل وحدها، وبكلماتك إن أردت."],
+        ["megaphone", "رسالة للجميع… أو لزبون واحد", "تخفيض، منتج جديد، توقيت خاص: مباشرة على هاتف زبائنك."],
+        ["gift", "أول طابع هدية", "اختيارياً، يحصل الزبون على طابع بمجرد إنشاء بطاقته: لديه من الآن سبب للعودة."],
         ["whatsapp", "تذكير عبر واتساب بنقرة", "قائمة الزبائن الواجب تذكيرهم، مع رسالة جاهزة."],
         ["shield", "حماية من الغش", "رمز التاجر من 4 أرقام أو مسح البطاقة، ومهلة دنيا بين طابعين."],
         ["palette", "بهويتك البصرية", "شعارك، ألوانك، 7 تصاميم و13 صورة للطوابع: قهوة، مقص، بيتزا…"],
@@ -193,6 +210,20 @@
         ["users", "ملف زبائنك", "الاسم، الرقم، الزيارات: زبائنك الأوفياء مجتمعون أخيراً، وهم ملكك."]
       ],
 
+      ref_kicker: "الإحالة مشمولة، حتى في المجاني",
+      ref_title: "زبائنك يصنعون إشهارك.",
+      ref_text: "كلام الناس هو أحسن إشهار لمحل الحي. مع 01Fidélité يصبح تلقائياً: كل زبون يدعو أصدقاءه من بطاقته، ويُكافأ عندما يزورونك.",
+      ref_steps: [
+        ["يدعو أصدقاءه", "من بطاقته، يرسل رابطه عبر واتساب بلمسة واحدة."],
+        ["الصديق ينشئ بطاقته", "يفتح الرابط ويكتب اسمه: بطاقته جاهزة، ويعرف إلى أين يأتي."],
+        ["يربح طابعاً", "عند أول زيارة حقيقية للصديق، يربح الزبون طابعاً ويصله إشعار."]
+      ],
+      ref_points: ["المكافأة فقط إذا زارك الصديق فعلاً", "مرة واحدة عن كل صديق: لا غش", "ترى من دعا من في قائمة زبائنك", "تفعّلها أو توقفها متى شئت"],
+      ref_from: "أمين",
+      ref_msg: "أنصحك بمقهى البهجة ☕ أنشئ بطاقة الوفاء من رابطي 👇",
+      ref_link: "بطاقة الوفاء · Café El Bahdja",
+      ref_btn: "ادعُ أصدقاءك عبر واتساب",
+      ref_notif: "سارة جاءت بفضلك: طابع مجاني 🎁",
       spot_kicker: "مثل التطبيق تماماً",
       spot_title: "محلك على الشاشة الرئيسية لهواتفهم.",
       spot_text: "بثلاث لمسات، يثبّت زبائنك بطاقتهم على هواتفهم، أندرويد أو آيفون، بشعار محلك. وتصلهم رسائلك وتذكيراتك كإشعارات، حتى والهاتف مقفل.",
@@ -253,6 +284,7 @@
         ["ماذا يحدث بعد 14 يوماً من التجربة؟", "ينتقل محلك إلى الصيغة المجانية: بطاقاتك تواصل العمل ولا يضيع شيء. وتنتقل إلى الأساسية أو الاحترافية متى شئت."],
         ["هل يمكنني تغيير عدد الطوابع أو الهدية؟", "نعم، في أي وقت، من فضائك: عدد الطوابع، الهدية، الألوان، الشعار، التصميم وصورة الطوابع."],
         ["وإذا غيّر الزبون هاتفه؟", "يمسح ملصق QR الخاص بك ويكتب اسمه ورقمه: يسترجع بطاقته بكل طوابعها."],
+        ["كيف تعمل الإحالة؟", "في بطاقته، لكل زبون زر لدعوة أصدقائه عبر واتساب. ينشئ الصديق بطاقته من هذا الرابط، وعندما يزورك ويحصل على أول طابع، يربح الزبون الذي دعاه طابعاً. مرة واحدة عن كل صديق، ويمكنك إيقاف الإحالة متى شئت. وهي مشمولة في كل الصيغ، حتى المجانية."],
         ["أستعمل MenuQR أو 01Resto بالفعل.", "كل منتجات 01Consulting تُدار من فضاء زبون واحد، بكلمة سر واحدة."],
         ["كيف أدفع؟", "شهرياً أو سنوياً، دون التزام. راسلنا عبر واتساب: نشرح لك كل شيء ونساعدك على الانطلاق."]
       ],
@@ -280,10 +312,10 @@
       kicker: "Digital loyalty card · Algeria",
       h1a: "Your customers come back.",
       h1b: "Even when you're not thinking about it.",
-      sub: "The stamp card on your customers' phones: no app to download, installed on the home screen like a real app, with automatic reminders that bring them back.",
+      sub: "The stamp card on your customers' phones: no app to download, installed on the home screen, with automatic reminders that bring them back… and referrals that get them to bring their friends.",
       cta_try: "Try it free",
       cta_prices: "See pricing",
-      chips: ["Free forever up to 30 customers", "14 days of Pro free", "No commitment"],
+      chips: ["Free forever up to 30 customers", "14 days of Pro free", "Your customers bring their friends", "No commitment"],
       notif_app: "now",
       notif_title: "Café El Bahdja",
       notif_body: "Just 2 stamps left for your free coffee. See you soon!",
@@ -303,7 +335,7 @@
       how_title: "Ready in 10 minutes. Your customers, in 10 seconds.",
       steps: [
         ["Put up the poster", "Print your QR poster (A4, A5 or A6) and place it at the till."],
-        ["The customer scans", "They type their name and number: the card is on their phone. Nothing to install."],
+        ["The customer scans", "They type their name (and number, if they wish): the card is on their phone. Nothing to install."],
         ["One stamp per visit", "You type your 4-digit code on their phone, or scan their card."],
         ["The reward brings them back", "Full card, free reward. The card starts over, and so do they."]
       ],
@@ -313,10 +345,11 @@
       feat_sub: "The features of the most complete offers on the market, in a single card.",
       feats: [
         ["wallet", "On the home screen", "Android or iPhone: the card installs like an app, no Play Store or App Store. Always there, never lost."],
-        ["phone", "Card recovered in seconds", "New phone or lost link? The customer gets their card and stamps back with their name and number."],
         ["invite", "Referrals: your customers bring their friends", "Each customer invites friends from their card, on WhatsApp. On the friend's first visit, they earn a stamp."],
-        ["bell", "Automatic reminders", "Reward waiting, last stamp, absent customer: the right message goes out by itself."],
-        ["megaphone", "One message to all", "A promotion, a new product, special hours: straight to your customers' phones."],
+        ["phone", "Card recovered in seconds", "New phone or lost link? The customer gets their card and stamps back with their name and number."],
+        ["bell", "Automatic reminders", "Reward waiting, last stamp, absent customer: the right message goes out by itself, in your own words if you like."],
+        ["megaphone", "One message to all… or to one customer", "A promotion, a new product, special hours: straight to your customers' phones."],
+        ["gift", "First stamp free", "Optionally, customers get a stamp as soon as they create their card: they already have a reason to come back."],
         ["whatsapp", "WhatsApp follow-up in one click", "The list of customers to win back, with a ready-made message."],
         ["shield", "Anti-cheat", "4-digit merchant code or card scan, plus a minimum delay between two stamps."],
         ["palette", "Your brand", "Your logo, your colours, 7 themes and 13 stamp images: coffee, scissors, pizza…"],
@@ -327,6 +360,20 @@
         ["users", "Your customer list", "Name, number, visits: your regulars finally in one place, and they're yours."]
       ],
 
+      ref_kicker: "Referrals included, even on Free",
+      ref_title: "Your customers do your advertising.",
+      ref_text: "Word of mouth is the best advertising for a neighbourhood shop. With 01Fidélité it becomes automatic: every customer invites friends from their card, and is rewarded when they come.",
+      ref_steps: [
+        ["They invite friends", "From their card, they send their link on WhatsApp in one tap."],
+        ["The friend gets a card", "They open the link and type their name: the card is ready, and they know where to come."],
+        ["They earn a stamp", "On the friend's first real visit, the customer earns a stamp and gets a notification."]
+      ],
+      ref_points: ["Rewarded only if the friend really visits", "Once per friend: no cheating", "See who invited whom in your customer list", "Turn it on or off anytime"],
+      ref_from: "Amine",
+      ref_msg: "You should try Café El Bahdja ☕ Get your loyalty card with my link 👇",
+      ref_link: "My loyalty card · Café El Bahdja",
+      ref_btn: "Invite my friends on WhatsApp",
+      ref_notif: "Sara came thanks to you: +1 free stamp 🎁",
       spot_kicker: "Just like a real app",
       spot_title: "Your shop on their home screen.",
       spot_text: "In three taps, your customers install their card on their phone, Android or iPhone, with your shop's logo. Your messages and reminders reach them as notifications, even with the phone locked.",
@@ -387,6 +434,7 @@
         ["What happens after the 14-day trial?", "Your shop moves to the Free plan: your cards keep working and nothing is lost. Upgrade to Essential or Pro whenever you like."],
         ["Can I change the number of stamps or the reward?", "Yes, anytime, from your space: number of stamps, reward, colours, logo, theme and stamp image."],
         ["What if the customer changes phone?", "They scan your QR poster and type their name and number: they get their card back with all its stamps."],
+        ["How do referrals work?", "On their card, each customer has a button to invite friends on WhatsApp. The friend creates a card with that link; as soon as they visit you and get their first stamp, the customer who invited them earns a stamp. Once per friend, and you can turn referrals off anytime. Included in every plan, even Free."],
         ["I already use MenuQR or 01Resto.", "All your 01Consulting products are managed from a single customer space, with one password."],
         ["How do I pay?", "Monthly or yearly, no commitment. Message us on WhatsApp: we'll explain everything and help you get started."]
       ],
@@ -424,6 +472,7 @@
     star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
     poster: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h3v3H8zM13 7h3v3h-3zM8 12h3v3H8zM13.5 13.5h2v2h-2zM8 18h8"/>',
     invite: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M19 8v6M16 11h6"/>',
+    gift: '<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/>',
     users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     cross: '<path d="M6 6l12 12M18 6L6 18"/>',
@@ -509,6 +558,25 @@
       '<div class="fx-feats">' + T.feats.map(function (f, i) {
         return '<article class="fx-feat' + (i < 2 ? " fx-feat-new" : "") + '"><span class="fx-feat-ic">' + ico(f[0]) + "</span><h3>" + esc(f[1]) + "</h3><p>" + esc(f[2]) + "</p></article>";
       }).join("") + "</div>" +
+    "</div></section>";
+  }
+
+  function referral(T) {
+    return '<section class="band fx-ref" id="fx-parrainage"><div class="wrap fx-ref-in">' +
+      '<div class="fx-ref-art" aria-hidden="true">' +
+        '<div class="fx-ref-card"><div class="fx-ref-card-top"><span class="fx-pass-logo">B</span><b>' + esc(T.notif_title) + '</b></div>' +
+          '<span class="fx-ref-btn">' + ico("whatsapp", "fx-ico-sm") + esc(T.ref_btn) + "</span></div>" +
+        '<div class="fx-ref-chat"><small>' + esc(T.ref_from) + "</small><p>" + esc(T.ref_msg) + '</p><span class="fx-ref-link">' + ico("invite", "fx-ico-sm") + esc(T.ref_link) + "</span></div>" +
+        '<div class="fx-notif fx-ref-notif"><span class="fx-notif-ic">B</span><div><small>' + esc(T.notif_app) + "</small><b>" + esc(T.notif_title) + "</b><span>" + esc(T.ref_notif) + "</span></div></div>" +
+      "</div>" +
+      '<div class="fx-ref-txt">' +
+        '<p class="fx-kicker">' + ico("invite", "fx-ico-sm") + esc(T.ref_kicker) + "</p>" +
+        "<h2>" + esc(T.ref_title) + "</h2><p>" + esc(T.ref_text) + "</p>" +
+        '<ol class="fx-ref-steps">' + T.ref_steps.map(function (st, i) {
+          return '<li><span class="fx-step-n">' + (i + 1) + "</span><div><b>" + esc(st[0]) + "</b><span>" + esc(st[1]) + "</span></div></li>";
+        }).join("") + "</ol>" +
+        '<ul class="fx-ticks fx-ref-ticks">' + T.ref_points.map(function (p) { return "<li>" + ico("check", "fx-ico-sm") + esc(p) + "</li>"; }).join("") + "</ul>" +
+      "</div>" +
     "</div></section>";
   }
 
@@ -754,7 +822,7 @@
     var T = L[lang()];
     document.title = T.title;
     var y = window.scrollY;
-    root.innerHTML = hero(T) + demo(T) + pains(T) + how(T) + features(T) + spotlight(T) + compare(T) + pricing(T) + roi(T) + sectors(T) + faq(T) + ending(T);
+    root.innerHTML = hero(T) + demo(T) + pains(T) + how(T) + referral(T) + features(T) + spotlight(T) + compare(T) + pricing(T) + roi(T) + sectors(T) + faq(T) + ending(T);
     bindRoi(T);
     bindDemo(T);
     bindBilling();

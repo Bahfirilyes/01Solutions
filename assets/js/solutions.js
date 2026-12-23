@@ -112,9 +112,9 @@ window.SOLUTIONS = [
       en: "The stamp loyalty card, right on your customers' phones"
     },
     description: {
-      fr: "Fini les cartes en carton perdues. Vos clients scannent l'affiche à la caisse et reçoivent leur carte en dix secondes, sans application. À chaque passage, un tampon ; carte pleine, un cadeau. Vous voyez qui revient, et qui ne revient plus.",
-      ar: "وداعاً للبطاقات الورقية الضائعة. يمسح زبائنك الملصق عند الصندوق ويحصلون على بطاقتهم في عشر ثوانٍ، دون تطبيق. طابع عند كل زيارة، وهدية عند امتلاء البطاقة. وترى من يعود ومن انقطع.",
-      en: "No more lost paper cards. Customers scan the poster at the till and get their card in ten seconds, no app needed. A stamp at every visit, a gift when the card is full. You see who comes back, and who stopped coming."
+      fr: "Fini les cartes en carton perdues. Vos clients scannent l'affiche à la caisse et reçoivent leur carte en dix secondes, sans application. À chaque passage, un tampon ; carte pleine, un cadeau. Vous voyez qui revient, et qui ne revient plus. Et vos clients vous amènent leurs amis : chaque ami venu leur rapporte un tampon.",
+      ar: "وداعاً للبطاقات الورقية الضائعة. يمسح زبائنك الملصق عند الصندوق ويحصلون على بطاقتهم في عشر ثوانٍ، دون تطبيق. طابع عند كل زيارة، وهدية عند امتلاء البطاقة. وترى من يعود ومن انقطع. وزبائنك يجلبون أصدقاءهم: كل صديق يزورك يربحهم طابعاً.",
+      en: "No more lost paper cards. Customers scan the poster at the till and get their card in ten seconds, no app needed. A stamp at every visit, a gift when the card is full. You see who comes back, and who stopped coming. And your customers bring their friends: every friend who visits earns them a stamp."
     },
     audience: {
       fr: "Cafés, salons de thé, boulangeries, pâtisseries, coiffeurs, instituts de beauté, fast-foods, pressings",
@@ -129,8 +129,9 @@ window.SOLUTIONS = [
       { fr: "Affiche QR prête à imprimer (A4, A5, A6)", ar: "ملصق QR جاهز للطباعة (A4، A5، A6)", en: "Print-ready QR poster (A4, A5, A6)" },
       { fr: "Carte en français, arabe et anglais", ar: "بطاقة بالعربية والفرنسية والإنجليزية", en: "Card in French, Arabic and English" },
       { fr: "Carte installée sur l'écran d'accueil, sur Android et iPhone", ar: "البطاقة مثبّتة على الشاشة الرئيسية، في أندرويد والآيفون", en: "Card installed on the home screen, on Android and iPhone" },
-      { fr: "Notifications sur le téléphone : message à tous et rappels automatiques", ar: "إشعارات على الهاتف: رسالة للجميع وتذكيرات تلقائية", en: "Phone notifications: message everyone, automatic reminders" },
-      { fr: "Parrainage : le client gagne un tampon pour chaque ami qui vient", ar: "الإحالة: يربح الزبون طابعاً عن كل صديق يزور المحل", en: "Referrals: customers earn a stamp for each friend who visits" },
+      { fr: "Notifications sur le téléphone : message à tous ou à un client, rappels automatiques aux textes modifiables", ar: "إشعارات على الهاتف: رسالة للجميع أو لزبون واحد، وتذكيرات تلقائية بنصوص قابلة للتعديل", en: "Phone notifications: message everyone or one customer, automatic reminders with editable texts" },
+      { fr: "Parrainage : vos clients font votre pub, un tampon par ami venu", ar: "الإحالة: زبائنك يصنعون إشهارك، طابع عن كل صديق يزورك", en: "Referrals: your customers advertise for you, a stamp per friend who visits" },
+      { fr: "Premier tampon offert à la création de la carte (option)", ar: "أول طابع هدية عند إنشاء البطاقة (اختياري)", en: "First stamp free when the card is created (optional)" },
       { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
     ],
@@ -149,6 +150,7 @@ window.SOLUTIONS = [
           { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
           { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
           { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals" },
+          { fr: "2 thèmes de carte", ar: "تصميمان للبطاقة", en: "2 card themes" },
           { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
           { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
@@ -158,7 +160,9 @@ window.SOLUTIONS = [
         items: [
           { fr: "Jusqu'à 300 clients", ar: "حتى 300 زبون", en: "Up to 300 customers" },
           { fr: "Français, arabe et anglais", ar: "العربية والفرنسية والإنجليزية", en: "French, Arabic and English" },
-          { fr: "Notifications : un message par jour à tous, rappels automatiques", ar: "إشعارات: رسالة يومية للجميع وتذكيرات تلقائية", en: "Notifications: one message a day to all, automatic reminders" },
+          { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals" },
+          { fr: "Notifications : un message par jour à tous ou à un client, rappels automatiques", ar: "إشعارات: رسالة يومية للجميع أو لزبون واحد، وتذكيرات تلقائية", en: "Notifications: one message a day to all or to one customer, automatic reminders" },
+          { fr: "4 thèmes de carte", ar: "4 تصاميم للبطاقة", en: "4 card themes" },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" },
           { fr: "Avis Google et réseaux sociaux sur la carte", ar: "تقييمات Google وشبكات التواصل على البطاقة", en: "Google reviews and social links on the card" },
           { fr: "Sans mention de marque sur votre carte", ar: "دون أي علامة تجارية على بطاقتك", en: "No branding on your card" },
@@ -169,6 +173,7 @@ window.SOLUTIONS = [
         items: [
           { fr: "Clients illimités", ar: "زبائن بلا حدود", en: "Unlimited customers" },
           { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
+          { fr: "Les 7 thèmes de carte", ar: "التصاميم السبعة للبطاقة", en: "All 7 card themes" },
           { fr: "Clients absents ou au cadeau oublié, à relancer sur WhatsApp en un clic", ar: "ذكّر الزبائن الغائبين ومن نسوا هديتهم عبر واتساب بنقرة واحدة", en: "Absent customers or forgotten gifts, won back on WhatsApp in one click" },
           { fr: "Idéal pour les commerces très fréquentés", ar: "مثالية للمحلات كثيرة الإقبال", en: "Ideal for busy shops" }
         ] }
@@ -180,6 +185,8 @@ window.SOLUTIONS = [
       { label: { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" }, values: [true, true, true] },
       { label: { fr: "Langues de la carte", ar: "لغات البطاقة", en: "Card languages" },
         values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
+      { label: { fr: "Thèmes de la carte", ar: "تصاميم البطاقة", en: "Card themes" },
+        values: [{ fr: "2", ar: "2", en: "2" }, { fr: "4", ar: "4", en: "4" }, { fr: "7", ar: "7", en: "7" }] },
       { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
       { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
       { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true, true] },
