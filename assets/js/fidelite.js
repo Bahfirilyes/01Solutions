@@ -36,7 +36,7 @@
       steps: [
         ["Posez l'affiche", "Imprimez votre affiche QR (A4, A5 ou A6) et posez-la à la caisse."],
         ["Le client scanne", "Il tape son prénom (et son numéro, s'il le veut) : sa carte est sur son téléphone. Rien à installer."],
-        ["Un tampon par visite", "Vous tapez votre code à 4 chiffres sur son téléphone, ou vous scannez sa carte."],
+        ["Un tampon par visite", "Vous tapez votre code à 4 chiffres sur son téléphone, ou vous scannez sa carte. Carte à points : vous saisissez aussi le montant de l'achat."],
         ["Le cadeau le fait revenir", "Carte pleine, cadeau offert. La carte repart à zéro, et lui revient."]
       ],
 
@@ -46,18 +46,19 @@
       feats: [
         ["wallet", "Sur l'écran d'accueil", "Android ou iPhone : la carte s'installe comme une application, sans Play Store ni App Store. Toujours là, jamais perdue."],
         ["invite", "Parrainage : vos clients amènent leurs amis", "Chaque client invite ses amis depuis sa carte, sur WhatsApp. À la première visite de l'ami, il gagne un tampon."],
+        ["coupon", "Points et bons d'achat", "Pharmacie, supérette, parfumerie : vous saisissez le montant de l'achat, le client cumule des points. Exemple : un bon de 500 DA tous les 20 000 DA d'achats."],
         ["phone", "Carte retrouvée en un instant", "Téléphone changé ou lien perdu ? Le client retrouve sa carte et ses tampons avec son numéro."],
         ["bell", "Rappels automatiques", "Cadeau qui attend, dernier tampon, client absent : le bon message part tout seul, avec vos propres mots si vous le voulez."],
         ["megaphone", "Un message à tous… ou à un client", "Une promo, un nouveau produit, un horaire spécial : directement sur le téléphone de vos clients."],
         ["gift", "Premier tampon offert", "En option, le client reçoit un tampon dès qu'il crée sa carte : il a déjà une bonne raison de revenir."],
         ["whatsapp", "Relance WhatsApp en un clic", "La liste des clients à relancer, avec un message déjà prêt."],
-        ["shield", "Anti-triche", "Code commerçant à 4 chiffres ou scan de la carte, et délai minimum entre deux tampons."],
+        ["shield", "Anti-triche", "Code commerçant à 4 chiffres, modifiable à tout moment, ou scan de la carte, et délai minimum entre deux passages."],
         ["palette", "À votre image", "Votre logo, vos couleurs, 7 thèmes et 13 images de tampons : café, ciseaux, pizza…"],
         ["lang", "Français, arabe, anglais", "Chaque client voit sa carte dans sa langue, l'arabe de droite à gauche compris."],
         ["chart", "Statistiques", "Visites, clients actifs, cadeaux remis : voyez ce que la fidélité vous rapporte."],
         ["star", "Avis Google et réseaux", "Un bouton « Laisser un avis » et vos réseaux sociaux sur chaque carte."],
         ["poster", "Affiche prête à imprimer", "Votre QR code sur une affiche soignée, en A4, A5 ou A6."],
-        ["users", "Votre fichier clients", "Prénom, numéro, visites : vos habitués enfin réunis, et ils sont à vous."]
+        ["users", "Votre fichier clients", "Prénom, numéro, visites, montant des achats : vos habitués enfin réunis, et ils sont à vous."]
       ],
 
       ref_kicker: "Parrainage inclus dès l'Essentiel",
@@ -92,6 +93,7 @@
         ["Rappels automatiques (cadeau, dernier tampon, absence)", 1, "Selon l'offre", 0],
         ["Relance WhatsApp en un clic", 1, "Selon l'offre", 0],
         ["Parrainage : un tampon par ami venu", 1, "Selon l'offre", 0],
+        ["Points selon le montant dépensé (bons d'achat)", 1, "Selon l'offre", 0],
         ["Carte en arabe, français et anglais", 1, "Selon l'offre", "—"],
         ["Formule gratuite, sans limite de durée", 1, "Selon l'offre", "—"],
         ["Même compte que votre menu QR et votre caisse", 1, "Rare", 0],
@@ -128,17 +130,18 @@
       roi_note: "Simulation indicative, à adapter à votre commerce.",
 
       sec_title: "Pour tous les commerces de quartier",
-      sectors: ["Cafés et salons de thé", "Boulangeries et pâtisseries", "Pizzerias et fast-foods", "Coiffeurs et barbiers", "Instituts de beauté", "Pressings", "Supérettes", "Parfumeries", "Lavages auto", "Librairies"],
+      sectors: ["Cafés et salons de thé", "Pharmacies et parapharmacies", "Boulangeries et pâtisseries", "Pizzerias et fast-foods", "Coiffeurs et barbiers", "Instituts de beauté", "Pressings", "Supérettes", "Parfumeries", "Lavages auto", "Librairies"],
 
       faq_kicker: "Questions fréquentes",
       faq_title: "Vous vous demandez peut-être…",
       faqs: [
         ["Mes clients doivent-ils installer une application ?", "Non. Ils scannent l'affiche et leur carte s'ouvre sur leur téléphone. En trois gestes, ils l'ajoutent à leur écran d'accueil, sur Android comme sur iPhone, pour la retrouver et recevoir vos notifications."],
-        ["Comment éviter la triche ?", "Chaque tampon demande votre code à 4 chiffres ou le scan de la carte par vous. Vous fixez aussi un délai minimum entre deux tampons (par exemple 3 heures)."],
+        ["Comment éviter la triche ?", "Chaque tampon (ou chaque achat, pour une carte à points) demande votre code à 4 chiffres ou le scan de la carte par vous. Vous changez ce code quand vous voulez, par exemple quand un employé part, et vous fixez un délai minimum entre deux passages (par exemple 3 heures)."],
         ["Que se passe-t-il après les 14 jours d'essai ?", "Votre commerce passe sur la formule Gratuite : vos cartes continuent de fonctionner et rien n'est perdu. Vous passez à l'Essentiel ou au Pro quand vous le voulez."],
         ["Puis-je changer le nombre de tampons ou le cadeau ?", "Oui, à tout moment, depuis votre espace : nombre de tampons, cadeau, couleurs, logo, thème et image des tampons."],
         ["Et si le client change de téléphone ?", "Il scanne votre affiche QR et tape son prénom et son numéro : il retrouve sa carte avec tous ses tampons."],
         ["Comment marche le parrainage ?", "Sur sa carte, chaque client a un bouton pour inviter ses amis sur WhatsApp. L'ami crée sa carte avec ce lien ; dès qu'il vient chez vous et reçoit son premier tampon, le client qui l'a invité gagne un tampon. Une seule fois par ami, et vous pouvez couper le parrainage quand vous voulez. Il est inclus dans les formules Essentiel et Pro."],
+        ["Mes paniers varient beaucoup (pharmacie, supérette). Est-ce adapté ?", "Oui. Choisissez la carte à points : vous saisissez le montant de chaque achat et le client gagne des points par tranche, par exemple 1 point par 100 DA. Au seuil que vous fixez, il reçoit son cadeau, par exemple un bon d'achat de 500 DA, et le surplus est gardé pour la carte suivante."],
         ["J'utilise déjà MenuQR ou 01Resto.", "Tous vos produits 01Consulting se gèrent depuis un seul espace client, avec un seul mot de passe."],
         ["Comment payer ?", "Au mois ou à l'année, sans engagement. Écrivez-nous sur WhatsApp : on vous explique tout et on vous aide à démarrer."]
       ],
@@ -190,7 +193,7 @@
       steps: [
         ["ضع الملصق", "اطبع ملصق QR الخاص بك (A4 أو A5 أو A6) وضعه عند الصندوق."],
         ["الزبون يمسح الرمز", "يكتب اسمه (ورقمه إن شاء): بطاقته على هاتفه. لا شيء للتثبيت."],
-        ["طابع في كل زيارة", "تكتب رمزك المكوّن من 4 أرقام على هاتفه، أو تمسح بطاقته."],
+        ["طابع في كل زيارة", "تكتب رمزك المكوّن من 4 أرقام على هاتفه، أو تمسح بطاقته. في بطاقة النقاط: تكتب أيضاً مبلغ الشراء."],
         ["الهدية تعيده إليك", "بطاقة ممتلئة، هدية مجانية. تبدأ البطاقة من جديد، ويعود هو."]
       ],
 
@@ -200,18 +203,19 @@
       feats: [
         ["wallet", "على الشاشة الرئيسية", "أندرويد أو آيفون: تُثبَّت البطاقة مثل التطبيق، دون Play Store أو App Store. دائماً موجودة، لا تضيع أبداً."],
         ["invite", "الإحالة: زبائنك يجلبون أصدقاءهم", "كل زبون يدعو أصدقاءه من بطاقته عبر واتساب. وعند أول زيارة للصديق يربح طابعاً."],
+        ["coupon", "نقاط وقسائم شراء", "صيدلية، محل مواد غذائية، عطور: تكتب مبلغ الشراء ويجمع الزبون نقاطاً. مثال: قسيمة بـ500 دج عن كل 20 000 دج من المشتريات."],
         ["phone", "بطاقة تُسترجع في لحظة", "غيّر هاتفه أو أضاع الرابط؟ يسترجع الزبون بطاقته وطوابعه باسمه ورقم هاتفه."],
         ["bell", "تذكيرات تلقائية", "هدية بانتظاره، آخر طابع، زبون غائب: الرسالة المناسبة تُرسل وحدها، وبكلماتك إن أردت."],
         ["megaphone", "رسالة للجميع… أو لزبون واحد", "تخفيض، منتج جديد، توقيت خاص: مباشرة على هاتف زبائنك."],
         ["gift", "أول طابع هدية", "اختيارياً، يحصل الزبون على طابع بمجرد إنشاء بطاقته: لديه من الآن سبب للعودة."],
         ["whatsapp", "تذكير عبر واتساب بنقرة", "قائمة الزبائن الواجب تذكيرهم، مع رسالة جاهزة."],
-        ["shield", "حماية من الغش", "رمز التاجر من 4 أرقام أو مسح البطاقة، ومهلة دنيا بين طابعين."],
+        ["shield", "حماية من الغش", "رمز التاجر من 4 أرقام، يمكنك تغييره متى شئت، أو مسح البطاقة، ومهلة دنيا بين زيارتين."],
         ["palette", "بهويتك البصرية", "شعارك، ألوانك، 7 تصاميم و13 صورة للطوابع: قهوة، مقص، بيتزا…"],
         ["lang", "العربية والفرنسية والإنجليزية", "كل زبون يرى بطاقته بلغته، والعربية من اليمين إلى اليسار."],
         ["chart", "إحصائيات", "الزيارات، الزبائن النشطون، الهدايا الممنوحة: اعرف ما يجلبه لك الوفاء."],
         ["star", "تقييمات Google والشبكات", "زر «اترك تقييماً» وشبكاتك الاجتماعية على كل بطاقة."],
         ["poster", "ملصق جاهز للطباعة", "رمز QR الخاص بك على ملصق أنيق، بحجم A4 أو A5 أو A6."],
-        ["users", "ملف زبائنك", "الاسم، الرقم، الزيارات: زبائنك الأوفياء مجتمعون أخيراً، وهم ملكك."]
+        ["users", "ملف زبائنك", "الاسم، الرقم، الزيارات، مبلغ المشتريات: زبائنك الأوفياء مجتمعون أخيراً، وهم ملكك."]
       ],
 
       ref_kicker: "الإحالة مشمولة ابتداءً من الصيغة الأساسية",
@@ -246,6 +250,7 @@
         ["تذكيرات تلقائية (هدية، آخر طابع، غياب)", 1, "حسب العرض", 0],
         ["تذكير عبر واتساب بنقرة", 1, "حسب العرض", 0],
         ["الإحالة: طابع عن كل صديق يزورك", 1, "حسب العرض", 0],
+        ["نقاط حسب مبلغ المشتريات (قسائم شراء)", 1, "حسب العرض", 0],
         ["بطاقة بالعربية والفرنسية والإنجليزية", 1, "حسب العرض", "—"],
         ["صيغة مجانية دون حدود زمنية", 1, "حسب العرض", "—"],
         ["نفس الحساب لقائمة QR وصندوق الدفع", 1, "نادر", 0],
@@ -282,17 +287,18 @@
       roi_note: "محاكاة تقريبية، تُكيَّف حسب محلك.",
 
       sec_title: "لكل محلات الحي",
-      sectors: ["المقاهي وقاعات الشاي", "المخابز ومحلات الحلويات", "البيتزا والوجبات السريعة", "الحلاقون", "مراكز التجميل", "المصبغات", "محلات المواد الغذائية", "محلات العطور", "غسل السيارات", "المكتبات"],
+      sectors: ["المقاهي وقاعات الشاي", "الصيدليات وشبه الصيدليات", "المخابز ومحلات الحلويات", "البيتزا والوجبات السريعة", "الحلاقون", "مراكز التجميل", "المصبغات", "محلات المواد الغذائية", "محلات العطور", "غسل السيارات", "المكتبات"],
 
       faq_kicker: "أسئلة شائعة",
       faq_title: "ربما تتساءل…",
       faqs: [
         ["هل يجب على زبائني تثبيت تطبيق؟", "لا. يمسحون الملصق فتُفتح بطاقتهم على هاتفهم. وبثلاث لمسات يضيفونها إلى الشاشة الرئيسية، في أندرويد أو آيفون، ليجدوها بسهولة ويتلقوا إشعاراتك."],
-        ["كيف أتجنب الغش؟", "كل طابع يتطلب رمزك المكوّن من 4 أرقام أو مسحك أنت للبطاقة. وتحدد أيضاً مهلة دنيا بين طابعين (مثلاً 3 ساعات)."],
+        ["كيف أتجنب الغش؟", "كل طابع (أو كل عملية شراء في بطاقة النقاط) يتطلب رمزك المكوّن من 4 أرقام أو مسحك أنت للبطاقة. تغيّر هذا الرمز متى شئت، مثلاً عند مغادرة موظف، وتحدد مهلة دنيا بين زيارتين (مثلاً 3 ساعات)."],
         ["ماذا يحدث بعد 14 يوماً من التجربة؟", "ينتقل محلك إلى الصيغة المجانية: بطاقاتك تواصل العمل ولا يضيع شيء. وتنتقل إلى الأساسية أو الاحترافية متى شئت."],
         ["هل يمكنني تغيير عدد الطوابع أو الهدية؟", "نعم، في أي وقت، من فضائك: عدد الطوابع، الهدية، الألوان، الشعار، التصميم وصورة الطوابع."],
         ["وإذا غيّر الزبون هاتفه؟", "يمسح ملصق QR الخاص بك ويكتب اسمه ورقمه: يسترجع بطاقته بكل طوابعها."],
         ["كيف تعمل الإحالة؟", "في بطاقته، لكل زبون زر لدعوة أصدقائه عبر واتساب. ينشئ الصديق بطاقته من هذا الرابط، وعندما يزورك ويحصل على أول طابع، يربح الزبون الذي دعاه طابعاً. مرة واحدة عن كل صديق، ويمكنك إيقاف الإحالة متى شئت. وهي مشمولة في الصيغتين الأساسية والاحترافية."],
+        ["مبالغ مشتريات زبائني تختلف كثيراً (صيدلية، محل مواد غذائية). هل يناسبني؟", "نعم. اختر بطاقة النقاط: تكتب مبلغ كل عملية شراء ويربح الزبون نقاطاً عن كل شريحة، مثلاً نقطة عن كل 100 دج. وعند الحد الذي تحدده يحصل على هديته، مثل قسيمة شراء بـ500 دج، ويُحتفظ بالفائض للبطاقة التالية."],
         ["أستعمل MenuQR أو 01Resto بالفعل.", "كل منتجات 01Consulting تُدار من فضاء زبون واحد، بكلمة سر واحدة."],
         ["كيف أدفع؟", "شهرياً أو سنوياً، دون التزام. راسلنا عبر واتساب: نشرح لك كل شيء ونساعدك على الانطلاق."]
       ],
@@ -344,7 +350,7 @@
       steps: [
         ["Put up the poster", "Print your QR poster (A4, A5 or A6) and place it at the till."],
         ["The customer scans", "They type their name (and number, if they wish): the card is on their phone. Nothing to install."],
-        ["One stamp per visit", "You type your 4-digit code on their phone, or scan their card."],
+        ["One stamp per visit", "You type your 4-digit code on their phone, or scan their card. Points card: you also enter the purchase amount."],
         ["The reward brings them back", "Full card, free reward. The card starts over, and so do they."]
       ],
 
@@ -354,18 +360,19 @@
       feats: [
         ["wallet", "On the home screen", "Android or iPhone: the card installs like an app, no Play Store or App Store. Always there, never lost."],
         ["invite", "Referrals: your customers bring their friends", "Each customer invites friends from their card, on WhatsApp. On the friend's first visit, they earn a stamp."],
+        ["coupon", "Points and purchase vouchers", "Pharmacy, grocery, perfume shop: you enter the purchase amount and customers collect points. Example: a 500 DA voucher for every 20,000 DA spent."],
         ["phone", "Card recovered in seconds", "New phone or lost link? The customer gets their card and stamps back with their name and number."],
         ["bell", "Automatic reminders", "Reward waiting, last stamp, absent customer: the right message goes out by itself, in your own words if you like."],
         ["megaphone", "One message to all… or to one customer", "A promotion, a new product, special hours: straight to your customers' phones."],
         ["gift", "First stamp free", "Optionally, customers get a stamp as soon as they create their card: they already have a reason to come back."],
         ["whatsapp", "WhatsApp follow-up in one click", "The list of customers to win back, with a ready-made message."],
-        ["shield", "Anti-cheat", "4-digit merchant code or card scan, plus a minimum delay between two stamps."],
+        ["shield", "Anti-cheat", "4-digit merchant code, which you can change anytime, or card scan, plus a minimum delay between two visits."],
         ["palette", "Your brand", "Your logo, your colours, 7 themes and 13 stamp images: coffee, scissors, pizza…"],
         ["lang", "French, Arabic, English", "Each customer sees their card in their language, right-to-left Arabic included."],
         ["chart", "Statistics", "Visits, active customers, rewards given: see what loyalty brings you."],
         ["star", "Google reviews and socials", "A \"Leave a review\" button and your social links on every card."],
         ["poster", "Print-ready poster", "Your QR code on a polished poster, in A4, A5 or A6."],
-        ["users", "Your customer list", "Name, number, visits: your regulars finally in one place, and they're yours."]
+        ["users", "Your customer list", "Name, number, visits, amount spent: your regulars finally in one place, and they're yours."]
       ],
 
       ref_kicker: "Referrals included from Essential up",
@@ -400,6 +407,7 @@
         ["Automatic reminders (reward, last stamp, absence)", 1, "Depends on plan", 0],
         ["WhatsApp follow-up in one click", 1, "Depends on plan", 0],
         ["Referrals: a stamp for each friend who visits", 1, "Depends on plan", 0],
+        ["Points based on amount spent (vouchers)", 1, "Depends on plan", 0],
         ["Card in Arabic, French and English", 1, "Depends on plan", "—"],
         ["Free plan with no time limit", 1, "Depends on plan", "—"],
         ["Same account as your QR menu and your POS", 1, "Rare", 0],
@@ -436,17 +444,18 @@
       roi_note: "Indicative simulation, adapt it to your shop.",
 
       sec_title: "For every neighbourhood shop",
-      sectors: ["Cafés and tea rooms", "Bakeries and pastry shops", "Pizzerias and fast food", "Hairdressers and barbers", "Beauty salons", "Dry cleaners", "Convenience stores", "Perfume shops", "Car washes", "Bookshops"],
+      sectors: ["Cafés and tea rooms", "Pharmacies and drugstores", "Bakeries and pastry shops", "Pizzerias and fast food", "Hairdressers and barbers", "Beauty salons", "Dry cleaners", "Convenience stores", "Perfume shops", "Car washes", "Bookshops"],
 
       faq_kicker: "FAQ",
       faq_title: "You may be wondering…",
       faqs: [
         ["Do my customers need to install an app?", "No. They scan the poster and their card opens on their phone. In three taps they add it to their home screen, on Android or iPhone, to find it easily and get your notifications."],
-        ["How do I prevent cheating?", "Each stamp needs your 4-digit code or your scan of the card. You also set a minimum delay between two stamps (for example 3 hours)."],
+        ["How do I prevent cheating?", "Each stamp (or each purchase, on a points card) needs your 4-digit code or your scan of the card. You can change the code anytime, for example when an employee leaves, and you set a minimum delay between two visits (for example 3 hours)."],
         ["What happens after the 14-day trial?", "Your shop moves to the Free plan: your cards keep working and nothing is lost. Upgrade to Essential or Pro whenever you like."],
         ["Can I change the number of stamps or the reward?", "Yes, anytime, from your space: number of stamps, reward, colours, logo, theme and stamp image."],
         ["What if the customer changes phone?", "They scan your QR poster and type their name and number: they get their card back with all its stamps."],
         ["How do referrals work?", "On their card, each customer has a button to invite friends on WhatsApp. The friend creates a card with that link; as soon as they visit you and get their first stamp, the customer who invited them earns a stamp. Once per friend, and you can turn referrals off anytime. Included in the Essential and Pro plans."],
+        ["My baskets vary a lot (pharmacy, grocery). Does it fit?", "Yes. Choose the points card: you enter the amount of each purchase and customers earn points per bracket, for example 1 point per 100 DA. At the threshold you set, they get their reward, for example a 500 DA voucher, and any surplus carries over to the next card."],
         ["I already use MenuQR or 01Resto.", "All your 01Consulting products are managed from a single customer space, with one password."],
         ["How do I pay?", "Monthly or yearly, no commitment. Message us on WhatsApp: we'll explain everything and help you get started."]
       ],
@@ -485,6 +494,7 @@
     poster: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h3v3H8zM13 7h3v3h-3zM8 12h3v3H8zM13.5 13.5h2v2h-2zM8 18h8"/>',
     invite: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M19 8v6M16 11h6"/>',
     gift: '<path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/>',
+    coupon: '<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M9.5 15l5-6M9.5 9.5h.01M14.5 14.5h.01"/>',
     users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     cross: '<path d="M6 6l12 12M18 6L6 18"/>',
@@ -568,7 +578,7 @@
     return '<section class="band" id="fx-fonctions"><div class="wrap">' +
       '<div class="fx-head"><p class="fx-kicker">' + esc(T.feat_kicker) + "</p><h2>" + esc(T.feat_title) + "</h2><p>" + esc(T.feat_sub) + "</p></div>" +
       '<div class="fx-feats">' + T.feats.map(function (f, i) {
-        return '<article class="fx-feat' + (i < 2 ? " fx-feat-new" : "") + '"><span class="fx-feat-ic">' + ico(f[0]) + "</span><h3>" + esc(f[1]) + "</h3><p>" + esc(f[2]) + "</p></article>";
+        return '<article class="fx-feat' + (i < 3 ? " fx-feat-new" : "") + '"><span class="fx-feat-ic">' + ico(f[0]) + "</span><h3>" + esc(f[1]) + "</h3><p>" + esc(f[2]) + "</p></article>";
       }).join("") + "</div>" +
     "</div></section>";
   }

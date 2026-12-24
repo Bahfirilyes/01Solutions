@@ -117,9 +117,9 @@ window.SOLUTIONS = [
       en: "No more lost paper cards. Customers scan the poster at the till and get their card in ten seconds, no app needed. A stamp at every visit, a gift when the card is full. You see who comes back, and who stopped coming. And your customers bring their friends: every friend who visits earns them a stamp."
     },
     audience: {
-      fr: "Cafés, salons de thé, boulangeries, pâtisseries, coiffeurs, instituts de beauté, fast-foods, pressings",
-      ar: "المقاهي، قاعات الشاي، المخابز، محلات الحلويات، الحلاقون، مراكز التجميل، الوجبات السريعة، المصبغات",
-      en: "Cafés, tea rooms, bakeries, pastry shops, hairdressers, beauty salons, fast food, dry cleaners"
+      fr: "Cafés, pharmacies, supérettes, salons de thé, boulangeries, pâtisseries, coiffeurs, instituts de beauté, fast-foods, pressings",
+      ar: "المقاهي، الصيدليات، محلات المواد الغذائية، قاعات الشاي، المخابز، محلات الحلويات، الحلاقون، مراكز التجميل، الوجبات السريعة، المصبغات",
+      en: "Cafés, pharmacies, groceries, tea rooms, bakeries, pastry shops, hairdressers, beauty salons, fast food, dry cleaners"
     },
     features: [
       { fr: "Carte créée en 10 secondes, sans application", ar: "بطاقة جاهزة في 10 ثوانٍ، دون تطبيق", en: "Card ready in 10 seconds, no app" },
@@ -132,6 +132,7 @@ window.SOLUTIONS = [
       { fr: "Notifications sur le téléphone : message à tous ou à un client, rappels automatiques aux textes modifiables", ar: "إشعارات على الهاتف: رسالة للجميع أو لزبون واحد، وتذكيرات تلقائية بنصوص قابلة للتعديل", en: "Phone notifications: message everyone or one customer, automatic reminders with editable texts" },
       { fr: "Parrainage : vos clients font votre pub, un tampon par ami venu", ar: "الإحالة: زبائنك يصنعون إشهارك، طابع عن كل صديق يزورك", en: "Referrals: your customers advertise for you, a stamp per friend who visits" },
       { fr: "Premier tampon offert à la création de la carte (option)", ar: "أول طابع هدية عند إنشاء البطاقة (اختياري)", en: "First stamp free when the card is created (optional)" },
+      { fr: "Carte à tampons, ou à points selon le montant dépensé (bons d'achat)", ar: "بطاقة طوابع، أو نقاط حسب مبلغ المشتريات (قسائم شراء)", en: "Stamp card, or points based on amount spent (vouchers)" },
       { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
     ],
@@ -149,6 +150,7 @@ window.SOLUTIONS = [
           { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
           { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
           { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
+          { fr: "Carte à tampons ou à points (bons d'achat)", ar: "بطاقة طوابع أو نقاط (قسائم شراء)", en: "Stamp or points card (vouchers)" },
           { fr: "2 thèmes de carte", ar: "تصميمان للبطاقة", en: "2 card themes" },
           { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
@@ -185,6 +187,7 @@ window.SOLUTIONS = [
       { label: { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" }, values: [true, true, true] },
       { label: { fr: "Langues de la carte", ar: "لغات البطاقة", en: "Card languages" },
         values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
+      { label: { fr: "Carte à points selon le montant (bons d'achat)", ar: "بطاقة نقاط حسب المبلغ (قسائم شراء)", en: "Points card based on amount spent (vouchers)" }, values: [true, true, true] },
       { label: { fr: "Thèmes de la carte", ar: "تصاميم البطاقة", en: "Card themes" },
         values: [{ fr: "2", ar: "2", en: "2" }, { fr: "4", ar: "4", en: "4" }, { fr: "7", ar: "7", en: "7" }] },
       { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
