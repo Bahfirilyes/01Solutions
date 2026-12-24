@@ -102,6 +102,10 @@
       price_kicker: "Prix",
       price_title: "Des prix simples, en dinars",
       price_sub: "Commencez gratuitement. Passez à l'Essentiel quand vos clients en redemandent.",
+      offer_tag: "Offre spéciale jusqu'au 31 janvier",
+      offer_text: "1 an de Pro pour {price} DA au lieu de {regular} DA : clients illimités et relance WhatsApp en un clic, au prix de l'Essentiel.",
+      offer_cta: "J'en profite",
+      wa_offer: "Bonjour, je veux profiter de l'offre spéciale : 1 an de Pro à {price} DA.",
       monthly: "Mensuel",
       yearly: "Annuel",
       save: "2 mois offerts et plus",
@@ -252,6 +256,10 @@
       price_kicker: "الأسعار",
       price_title: "أسعار بسيطة، بالدينار",
       price_sub: "ابدأ مجاناً. انتقل إلى الصيغة الأساسية عندما يطلبها زبائنك.",
+      offer_tag: "عرض خاص حتى 31 جانفي",
+      offer_text: "عام كامل من Pro بـ {price} دج بدل {regular} دج: زبائن بلا حدود وتذكير عبر واتساب بضغطة، بسعر الصيغة الأساسية.",
+      offer_cta: "نستفيد من العرض",
+      wa_offer: "السلام عليكم، حاب نستفيد من العرض الخاص: عام Pro بـ {price} دج.",
       monthly: "شهري",
       yearly: "سنوي",
       save: "أكثر من شهرين مجاناً",
@@ -402,6 +410,10 @@
       price_kicker: "Pricing",
       price_title: "Simple pricing, in dinars",
       price_sub: "Start for free. Move to Essential when your customers ask for more.",
+      offer_tag: "Special offer until January 31",
+      offer_text: "1 year of Pro for {price} DZD instead of {regular} DZD: unlimited customers and one-tap WhatsApp follow-ups, at the Essential price.",
+      offer_cta: "Claim the offer",
+      wa_offer: "Hello, I would like the special offer: 1 year of Pro for {price} DZD.",
       monthly: "Monthly",
       yearly: "Yearly",
       save: "2+ months free",
@@ -616,6 +628,16 @@
     "</div></section>";
   }
 
+  // Offre spéciale : 1 an de Pro au prix de l'Essentiel, affichée jusqu'au 31 janvier 2027 inclus
+  var OFFER = { price: 12000, regular: 20000, until: new Date(2027, 1, 1) };
+  function offer(T) {
+    if (new Date() >= OFFER.until) return "";
+    var fill = function (t) { return t.replace("{price}", fmt(OFFER.price)).replace("{regular}", fmt(OFFER.regular)); };
+    return '<div class="fx-offer"><span class="fx-plan-tag">' + esc(T.offer_tag) + "</span>" +
+      "<p>" + esc(fill(T.offer_text)) + "</p>" +
+      '<a class="btn fx-btn-gold" target="_blank" rel="noopener" href="' + esc(wa(fill(T.wa_offer))) + '">' + esc(T.offer_cta) + "</a></div>";
+  }
+
   function pricing(T) {
     var plans = SOL.plans || [];
     var cards = plans.map(function (p) {
@@ -644,6 +666,7 @@
         '<button type="button" data-billing="month" class="' + (billing === "month" ? "on" : "") + '">' + esc(T.monthly) + "</button>" +
         '<button type="button" data-billing="year" class="' + (billing === "year" ? "on" : "") + '">' + esc(T.yearly) + " <small>" + esc(T.save) + "</small></button>" +
       "</div>" +
+      offer(T) +
       '<div class="fx-plans">' + cards + "</div>" +
       '<p class="fx-trial">' + ico("star", "fx-ico-sm") + esc(T.trial) + "</p>" +
     "</div></section>";
