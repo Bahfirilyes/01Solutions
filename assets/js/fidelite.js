@@ -60,7 +60,7 @@
         ["users", "Votre fichier clients", "Prénom, numéro, visites : vos habitués enfin réunis, et ils sont à vous."]
       ],
 
-      ref_kicker: "Parrainage inclus, même en Gratuit",
+      ref_kicker: "Parrainage inclus dès l'Essentiel",
       ref_title: "Vos clients font votre publicité.",
       ref_text: "Le bouche-à-oreille est la meilleure publicité d'un commerce de quartier. Avec 01Fidélité, il devient automatique : chaque client invite ses amis depuis sa carte, et il est récompensé quand ils viennent.",
       ref_steps: [
@@ -138,7 +138,7 @@
         ["Que se passe-t-il après les 14 jours d'essai ?", "Votre commerce passe sur la formule Gratuite : vos cartes continuent de fonctionner et rien n'est perdu. Vous passez à l'Essentiel ou au Pro quand vous le voulez."],
         ["Puis-je changer le nombre de tampons ou le cadeau ?", "Oui, à tout moment, depuis votre espace : nombre de tampons, cadeau, couleurs, logo, thème et image des tampons."],
         ["Et si le client change de téléphone ?", "Il scanne votre affiche QR et tape son prénom et son numéro : il retrouve sa carte avec tous ses tampons."],
-        ["Comment marche le parrainage ?", "Sur sa carte, chaque client a un bouton pour inviter ses amis sur WhatsApp. L'ami crée sa carte avec ce lien ; dès qu'il vient chez vous et reçoit son premier tampon, le client qui l'a invité gagne un tampon. Une seule fois par ami, et vous pouvez couper le parrainage quand vous voulez. Il est inclus dans toutes les formules, même la Gratuite."],
+        ["Comment marche le parrainage ?", "Sur sa carte, chaque client a un bouton pour inviter ses amis sur WhatsApp. L'ami crée sa carte avec ce lien ; dès qu'il vient chez vous et reçoit son premier tampon, le client qui l'a invité gagne un tampon. Une seule fois par ami, et vous pouvez couper le parrainage quand vous voulez. Il est inclus dans les formules Essentiel et Pro."],
         ["J'utilise déjà MenuQR ou 01Resto.", "Tous vos produits 01Consulting se gèrent depuis un seul espace client, avec un seul mot de passe."],
         ["Comment payer ?", "Au mois ou à l'année, sans engagement. Écrivez-nous sur WhatsApp : on vous explique tout et on vous aide à démarrer."]
       ],
@@ -214,7 +214,7 @@
         ["users", "ملف زبائنك", "الاسم، الرقم، الزيارات: زبائنك الأوفياء مجتمعون أخيراً، وهم ملكك."]
       ],
 
-      ref_kicker: "الإحالة مشمولة، حتى في المجاني",
+      ref_kicker: "الإحالة مشمولة ابتداءً من الصيغة الأساسية",
       ref_title: "زبائنك يصنعون إشهارك.",
       ref_text: "كلام الناس هو أحسن إشهار لمحل الحي. مع 01Fidélité يصبح تلقائياً: كل زبون يدعو أصدقاءه من بطاقته، ويُكافأ عندما يزورونك.",
       ref_steps: [
@@ -292,7 +292,7 @@
         ["ماذا يحدث بعد 14 يوماً من التجربة؟", "ينتقل محلك إلى الصيغة المجانية: بطاقاتك تواصل العمل ولا يضيع شيء. وتنتقل إلى الأساسية أو الاحترافية متى شئت."],
         ["هل يمكنني تغيير عدد الطوابع أو الهدية؟", "نعم، في أي وقت، من فضائك: عدد الطوابع، الهدية، الألوان، الشعار، التصميم وصورة الطوابع."],
         ["وإذا غيّر الزبون هاتفه؟", "يمسح ملصق QR الخاص بك ويكتب اسمه ورقمه: يسترجع بطاقته بكل طوابعها."],
-        ["كيف تعمل الإحالة؟", "في بطاقته، لكل زبون زر لدعوة أصدقائه عبر واتساب. ينشئ الصديق بطاقته من هذا الرابط، وعندما يزورك ويحصل على أول طابع، يربح الزبون الذي دعاه طابعاً. مرة واحدة عن كل صديق، ويمكنك إيقاف الإحالة متى شئت. وهي مشمولة في كل الصيغ، حتى المجانية."],
+        ["كيف تعمل الإحالة؟", "في بطاقته، لكل زبون زر لدعوة أصدقائه عبر واتساب. ينشئ الصديق بطاقته من هذا الرابط، وعندما يزورك ويحصل على أول طابع، يربح الزبون الذي دعاه طابعاً. مرة واحدة عن كل صديق، ويمكنك إيقاف الإحالة متى شئت. وهي مشمولة في الصيغتين الأساسية والاحترافية."],
         ["أستعمل MenuQR أو 01Resto بالفعل.", "كل منتجات 01Consulting تُدار من فضاء زبون واحد، بكلمة سر واحدة."],
         ["كيف أدفع؟", "شهرياً أو سنوياً، دون التزام. راسلنا عبر واتساب: نشرح لك كل شيء ونساعدك على الانطلاق."]
       ],
@@ -368,7 +368,7 @@
         ["users", "Your customer list", "Name, number, visits: your regulars finally in one place, and they're yours."]
       ],
 
-      ref_kicker: "Referrals included, even on Free",
+      ref_kicker: "Referrals included from Essential up",
       ref_title: "Your customers do your advertising.",
       ref_text: "Word of mouth is the best advertising for a neighbourhood shop. With 01Fidélité it becomes automatic: every customer invites friends from their card, and is rewarded when they come.",
       ref_steps: [
@@ -446,7 +446,7 @@
         ["What happens after the 14-day trial?", "Your shop moves to the Free plan: your cards keep working and nothing is lost. Upgrade to Essential or Pro whenever you like."],
         ["Can I change the number of stamps or the reward?", "Yes, anytime, from your space: number of stamps, reward, colours, logo, theme and stamp image."],
         ["What if the customer changes phone?", "They scan your QR poster and type their name and number: they get their card back with all its stamps."],
-        ["How do referrals work?", "On their card, each customer has a button to invite friends on WhatsApp. The friend creates a card with that link; as soon as they visit you and get their first stamp, the customer who invited them earns a stamp. Once per friend, and you can turn referrals off anytime. Included in every plan, even Free."],
+        ["How do referrals work?", "On their card, each customer has a button to invite friends on WhatsApp. The friend creates a card with that link; as soon as they visit you and get their first stamp, the customer who invited them earns a stamp. Once per friend, and you can turn referrals off anytime. Included in the Essential and Pro plans."],
         ["I already use MenuQR or 01Resto.", "All your 01Consulting products are managed from a single customer space, with one password."],
         ["How do I pay?", "Monthly or yearly, no commitment. Message us on WhatsApp: we'll explain everything and help you get started."]
       ],

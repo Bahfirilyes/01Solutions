@@ -149,11 +149,11 @@ window.SOLUTIONS = [
           { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
           { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
           { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
-          { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals" },
           { fr: "2 thèmes de carte", ar: "تصميمان للبطاقة", en: "2 card themes" },
           { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
-          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
+          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true },
+          { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals", no: true }
         ] },
       { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: 1500, yearly: 12000, period: "month",
         tagline: { fr: "La carte à tampons, en mieux.", ar: "بطاقة الطوابع، بشكل أفضل.", en: "The stamp card, only better." },
@@ -190,7 +190,7 @@ window.SOLUTIONS = [
       { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
       { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
       { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true, true] },
-      { label: { fr: "Parrainage entre clients (un tampon par ami venu)", ar: "الإحالة بين الزبائن (طابع عن كل صديق يزورك)", en: "Customer referrals (a stamp per friend who visits)" }, values: [true, true, true] },
+      { label: { fr: "Parrainage entre clients (un tampon par ami venu)", ar: "الإحالة بين الزبائن (طابع عن كل صديق يزورك)", en: "Customer referrals (a stamp per friend who visits)" }, values: [false, true, true] },
       { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [false, true, true] },
       { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [false, true, true] },
       { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, false, true] },
