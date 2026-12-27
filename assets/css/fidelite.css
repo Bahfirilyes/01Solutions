@@ -155,11 +155,7 @@
 .fx-partial { display: inline-block; padding: 4px 10px; border-radius: 99px; background: #f1f3f6; color: var(--muted); font-size: 13px; font-weight: 600; }
 
 /* ---------- Prix ---------- */
-.fx-billing { display: flex; width: fit-content; margin: 0 auto 36px; padding: 5px; border-radius: 99px; background: #e3f1fb; gap: 4px; }
-.fx-billing button { border: 0; cursor: pointer; padding: 10px 22px; border-radius: 99px; background: transparent; font: inherit; font-weight: 700; color: var(--cafe); }
-.fx-billing button.on { background: #fff; color: var(--espresso); box-shadow: 0 4px 12px -6px rgba(0, 22, 67, .5); }
-.fx-billing small { margin-inline-start: 6px; padding: 2px 8px; border-radius: 99px; background: #1b8a4b; color: #fff; font-size: 11px; }
-.fx-plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+.fx-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 400px)); justify-content: center; gap: 22px; align-items: stretch; }
 .fx-plan { position: relative; display: flex; flex-direction: column; padding: 32px 28px; border-radius: 22px; border: 1px solid var(--line); background: #fff; }
 .fx-plan h3 { font-size: 22px; }
 .fx-plan-tl { color: var(--muted); margin-top: 4px; }
@@ -246,8 +242,6 @@ html[dir="rtl"] .fx-notif { direction: rtl; text-align: right; }
   .fx-hero-art { min-height: 420px; }
   .fx-phone-wrap { width: 58%; }
   .fx-hero-art .fx-float { inset-inline-start: 0; width: 86%; }
-  .fx-billing button { padding: 10px 14px; }
-  .fx-billing small { display: block; margin: 4px 0 0; }
   .fx-table th, .fx-table td { padding: 12px 10px; font-size: 14px; }
 }
 .fx-plan .btn:not(.btn-line):not(.fx-btn-gold) { background: var(--cafe); }

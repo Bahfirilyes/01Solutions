@@ -15,7 +15,7 @@
       sub: "La carte à tampons sur le téléphone de vos clients : sans application à télécharger, installée sur l'écran d'accueil, avec des rappels automatiques qui les font revenir… et un parrainage qui leur fait amener leurs amis.",
       cta_try: "Essayer gratuitement",
       cta_prices: "Voir les prix",
-      chips: ["Gratuit à vie jusqu'à 30 clients", "14 jours Pro offerts", "Vos clients vous amènent leurs amis", "Sans engagement"],
+      chips: ["14 jours d'essai offerts", "Dès 3\u00a0500 DA par an", "Vos clients vous amènent leurs amis", "Sans engagement"],
       notif_app: "maintenant",
       notif_title: "Café El Bahdja",
       notif_body: "Plus que 2 tampons pour votre café offert. On vous attend !",
@@ -95,7 +95,7 @@
         ["Parrainage : un tampon par ami venu", 1, "Selon l'offre", 0],
         ["Points selon le montant dépensé (bons d'achat)", 1, "Selon l'offre", 0],
         ["Carte en arabe, français et anglais", 1, "Selon l'offre", "—"],
-        ["Formule gratuite, sans limite de durée", 1, "Selon l'offre", "—"],
+        ["Essai gratuit de 14 jours, sans carte bancaire", 1, "Selon l'offre", "—"],
         ["Même compte que votre menu QR et votre caisse", 1, "Rare", 0],
         ["Accompagnement local sur WhatsApp", 1, "Selon l'offre", 0]
       ],
@@ -103,22 +103,16 @@
 
       price_kicker: "Prix",
       price_title: "Des prix simples, en dinars",
-      price_sub: "Commencez gratuitement. Passez à l'Essentiel quand vos clients en redemandent.",
-      offer_tag: "Offre spéciale jusqu'au 31 janvier",
-      offer_text: "1 an de Pro pour {price} DA au lieu de {regular} DA : clients illimités et relance WhatsApp en un clic, au prix de l'Essentiel.",
-      offer_cta: "J'en profite",
+      price_sub: "Un seul paiement par an, tout compris. Essayez 14 jours avant de choisir.",
       wa_offer: "Bonjour, je veux profiter de l'offre spéciale : 1 an de Pro à {price} DA.",
       monthly: "Mensuel",
       yearly: "Annuel",
-      save: "2 mois offerts et plus",
       per_month: "/ mois",
       per_year: "/ an",
-      forever: "pour toujours",
-      equiv: "soit {n} DA par mois",
+      equiv: "soit moins de {n} DA par mois",
       popular: "Le plus choisi",
       choose: "Choisir {plan}",
-      start_free: "Commencer gratuitement",
-      trial: "14 jours de formule Pro offerts à l'inscription. Ensuite, la formule Gratuite reste à vie : vos cartes ne s'arrêtent jamais.",
+      trial: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire. Ensuite, vous choisissez l'Essentiel ou le Pro pour continuer : vos clients et leurs tampons sont conservés.",
 
       roi_kicker: "Rentabilité",
       roi_title: "Combien vous rapporte un client qui revient ?",
@@ -126,7 +120,7 @@
       roi_basket: "Panier moyen",
       roi_extra: "Visites en plus par client et par mois",
       roi_result: "Chiffre d'affaires en plus chaque mois",
-      roi_cost: "Formule Essentiel : {price} DA par mois. Rentabilisée dès {n} visites en plus dans le mois.",
+      roi_cost: "Formule Essentiel : {price} DA pour toute l'année. Rentabilisée dès {n} visites en plus sur l'année.",
       roi_note: "Simulation indicative, à adapter à votre commerce.",
 
       sec_title: "Pour tous les commerces de quartier",
@@ -137,35 +131,30 @@
       faqs: [
         ["Mes clients doivent-ils installer une application ?", "Non. Ils scannent l'affiche et leur carte s'ouvre sur leur téléphone. En trois gestes, ils l'ajoutent à leur écran d'accueil, sur Android comme sur iPhone, pour la retrouver et recevoir vos notifications."],
         ["Comment éviter la triche ?", "Chaque tampon (ou chaque achat, pour une carte à points) demande votre code à 4 chiffres ou le scan de la carte par vous. Vous changez ce code quand vous voulez, par exemple quand un employé part, et vous fixez un délai minimum entre deux passages (par exemple 3 heures)."],
-        ["Que se passe-t-il après les 14 jours d'essai ?", "Votre commerce passe sur la formule Gratuite : vos cartes continuent de fonctionner et rien n'est perdu. Vous passez à l'Essentiel ou au Pro quand vous le voulez."],
+        ["Que se passe-t-il après les 14 jours d'essai ?", "Vous choisissez l'Essentiel (3\u00a0500 DA par an) ou le Pro (5\u00a0900 DA par an). Sans paiement, vos cartes sont mises en pause, mais rien n'est perdu : vos clients et leurs tampons reviennent dès le paiement."],
         ["Puis-je changer le nombre de tampons ou le cadeau ?", "Oui, à tout moment, depuis votre espace : nombre de tampons, cadeau, couleurs, logo, thème et image des tampons."],
         ["Et si le client change de téléphone ?", "Il scanne votre affiche QR et tape son prénom et son numéro : il retrouve sa carte avec tous ses tampons."],
         ["Comment marche le parrainage ?", "Sur sa carte, chaque client a un bouton pour inviter ses amis sur WhatsApp. L'ami crée sa carte avec ce lien ; dès qu'il vient chez vous et reçoit son premier tampon, le client qui l'a invité gagne un tampon. Une seule fois par ami, et vous pouvez couper le parrainage quand vous voulez. Il est inclus dans les formules Essentiel et Pro."],
         ["Mes paniers varient beaucoup (pharmacie, supérette). Est-ce adapté ?", "Oui. Choisissez la carte à points : vous saisissez le montant de chaque achat et le client gagne des points par tranche, par exemple 1 point par 100 DA. Au seuil que vous fixez, il reçoit son cadeau, par exemple un bon d'achat de 500 DA, et le surplus est gardé pour la carte suivante."],
         ["J'utilise déjà MenuQR ou 01Resto.", "Tous vos produits 01Consulting se gèrent depuis un seul espace client, avec un seul mot de passe."],
-        ["Comment payer ?", "Au mois ou à l'année, sans engagement. Écrivez-nous sur WhatsApp : on vous explique tout et on vous aide à démarrer."]
+        ["Comment payer ?", "Une fois par an : 3\u00a0500 DA pour l'Essentiel, 5\u00a0900 DA pour le Pro, renouvelable au même prix. Commandez ci-dessous ou écrivez-nous sur WhatsApp : on vous explique tout et on vous aide à démarrer."]
       ],
 
       end_title: "Votre prochain client fidèle passe peut-être devant chez vous en ce moment.",
-      end_text: "Créez votre carte aujourd'hui : c'est gratuit jusqu'à 30 clients, sans engagement.",
+      end_text: "Créez votre carte aujourd'hui : 14 jours d'essai offerts, puis dès 3\u00a0500 DA par an.",
       demo_kicker: "Essai gratuit",
       demo_title: "Créez votre carte en 2 minutes",
-      demo_sub: "Tapez le nom de votre commerce : votre carte se dessine en direct. Elle vous plaît ? Créez votre compte, c'est gratuit jusqu'à 30 clients.",
+      demo_sub: "Tapez le nom de votre commerce : votre carte se dessine en direct. Elle vous plaît ? Créez votre compte : 14 jours d'essai offerts.",
       f_shop: "Nom de votre commerce", f_shop_ph: "Ex. Café El Bahdja",
       f_activity: "Activité", f_color: "Couleur", f_stamps: "Tampons avant le cadeau",
       f_reward: "Cadeau", f_reward_ph: "Ex. Un café offert",
       demo_hello: "Bonjour Amine", demo_left: "Plus que {n} tampons avant votre cadeau",
-      demo_cta: "Créer mon compte gratuit",
-      demo_note: ["Gratuit jusqu'à 30 clients", "Sans carte bancaire", "Sans engagement"],
+      demo_cta: "Commencer mon essai gratuit",
+      demo_note: ["14 jours d'essai offerts", "Sans carte bancaire", "Sans engagement"],
       demo_default_shop: "Votre commerce", demo_default_reward: "Un cadeau offert",
       wa_demo: "Bonjour, je veux créer ma carte 01Fidélité :\nCommerce : {shop}\nActivité : {activity}\nTampons : {n}\nCadeau : {reward}",
       acts: { cafe: "Café / salon de thé", restaurant: "Restaurant / fast-food", patisserie: "Pâtisserie / boulangerie", coiffeur: "Coiffeur / barbier", beaute: "Institut de beauté", parfumerie: "Parfumerie / cosmétiques", boucherie: "Boucherie", epicerie: "Épicerie / supérette", pressing: "Pressing / laverie", sport: "Salle de sport", hammam: "Hammam / spa", telephonie: "Téléphonie", autre: "Autre" },
       wa_try: "Bonjour, je veux essayer 01Fidélité pour mon commerce.",
-      promo_tag: "Promo jusqu'au 1er janvier",
-      promo_text: "1 an de formule Essentiel pour {price} DA au lieu de {regular} DA. Carte, rappels automatiques, parrainage et points : tout est inclus.",
-      promo_left: "Plus que {n} jour(s) pour en profiter.",
-      promo_last: "Dernier jour aujourd'hui !",
-      promo_cta: "Je commande à {price} DA",
       ord_kicker: "Commander",
       ord_title: "Commandez votre carte de fidélité",
       ord_sub: "Remplissez le formulaire : nous vous appelons pour activer votre carte et vous expliquer le paiement.",
@@ -184,7 +173,6 @@
       o_wa_text: "Votre commande est prête dans WhatsApp : appuyez sur « Envoyer » pour nous la transmettre.",
       o_again: "Passer une autre commande",
       per_month_s: "par mois", per_year_s: "pour 1 an",
-      tag_promo: "PROMO", tag_offer: "OFFRE",
       wa_order: "Bonjour, je commande 01Fidélité : {plan} à {price} DA.\nCommerce : {shop}\nActivité : {activity}\nNom : {name}\nTéléphone : {phone}\nVille : {city}{msg}",
       wa_plan: "Bonjour, je suis intéressé par la formule {plan} de 01Fidélité."
     },
@@ -197,7 +185,7 @@
       sub: "بطاقة الطوابع على هاتف زبائنك: دون تطبيق للتحميل، مثبّتة على الشاشة الرئيسية، مع تذكيرات تلقائية تعيدهم إليك… وإحالة تجعلهم يجلبون أصدقاءهم.",
       cta_try: "جرّب مجاناً",
       cta_prices: "اطّلع على الأسعار",
-      chips: ["مجاني مدى الحياة حتى 30 زبوناً", "14 يوماً من الصيغة الاحترافية مجاناً", "زبائنك يجلبون أصدقاءهم", "دون التزام"],
+      chips: ["14 يوماً تجربة مجانية", "ابتداءً من 3500 دج للسنة", "زبائنك يجلبون أصدقاءهم", "دون التزام"],
       notif_app: "الآن",
       notif_title: "Café El Bahdja",
       notif_body: "بقي طابعان لقهوتك المجانية. ننتظرك!",
@@ -277,7 +265,7 @@
         ["الإحالة: طابع عن كل صديق يزورك", 1, "حسب العرض", 0],
         ["نقاط حسب مبلغ المشتريات (قسائم شراء)", 1, "حسب العرض", 0],
         ["بطاقة بالعربية والفرنسية والإنجليزية", 1, "حسب العرض", "—"],
-        ["صيغة مجانية دون حدود زمنية", 1, "حسب العرض", "—"],
+        ["تجربة مجانية 14 يوماً، دون بطاقة بنكية", 1, "حسب العرض", "—"],
         ["نفس الحساب لقائمة QR وصندوق الدفع", 1, "نادر", 0],
         ["مرافقة محلية عبر واتساب", 1, "حسب العرض", 0]
       ],
@@ -285,22 +273,16 @@
 
       price_kicker: "الأسعار",
       price_title: "أسعار بسيطة، بالدينار",
-      price_sub: "ابدأ مجاناً. انتقل إلى الصيغة الأساسية عندما يطلبها زبائنك.",
-      offer_tag: "عرض خاص حتى 31 جانفي",
-      offer_text: "عام كامل من Pro بـ {price} دج بدل {regular} دج: زبائن بلا حدود وتذكير عبر واتساب بضغطة، بسعر الصيغة الأساسية.",
-      offer_cta: "نستفيد من العرض",
+      price_sub: "دفعة واحدة في السنة، كل شيء مشمول. جرّب 14 يوماً قبل أن تختار.",
       wa_offer: "السلام عليكم، حاب نستفيد من العرض الخاص: عام Pro بـ {price} دج.",
       monthly: "شهري",
       yearly: "سنوي",
-      save: "أكثر من شهرين مجاناً",
       per_month: "/ شهر",
       per_year: "/ سنة",
-      forever: "مدى الحياة",
-      equiv: "أي {n} دج شهرياً",
+      equiv: "أي أقل من {n} دج شهرياً",
       popular: "الأكثر اختياراً",
       choose: "اختر {plan}",
-      start_free: "ابدأ مجاناً",
-      trial: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل. بعدها تبقى الصيغة المجانية مدى الحياة: بطاقاتك لا تتوقف أبداً.",
+      trial: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل، دون بطاقة بنكية. بعدها تختار الأساسية أو الاحترافية للمواصلة: زبائنك وطوابعهم محفوظة.",
 
       roi_kicker: "المردودية",
       roi_title: "كم يجلب لك زبون يعود؟",
@@ -308,7 +290,7 @@
       roi_basket: "متوسط السلة",
       roi_extra: "زيارات إضافية لكل زبون شهرياً",
       roi_result: "رقم أعمال إضافي كل شهر",
-      roi_cost: "الصيغة الأساسية: {price} دج شهرياً. عدد الزيارات الإضافية اللازمة لتغطية ثمنها: {n} في الشهر.",
+      roi_cost: "الصيغة الأساسية: {price} دج للسنة كاملة. عدد الزيارات الإضافية اللازمة لتغطية ثمنها: {n} في السنة.",
       roi_note: "محاكاة تقريبية، تُكيَّف حسب محلك.",
 
       sec_title: "لكل محلات الحي",
@@ -319,35 +301,30 @@
       faqs: [
         ["هل يجب على زبائني تثبيت تطبيق؟", "لا. يمسحون الملصق فتُفتح بطاقتهم على هاتفهم. وبثلاث لمسات يضيفونها إلى الشاشة الرئيسية، في أندرويد أو آيفون، ليجدوها بسهولة ويتلقوا إشعاراتك."],
         ["كيف أتجنب الغش؟", "كل طابع (أو كل عملية شراء في بطاقة النقاط) يتطلب رمزك المكوّن من 4 أرقام أو مسحك أنت للبطاقة. تغيّر هذا الرمز متى شئت، مثلاً عند مغادرة موظف، وتحدد مهلة دنيا بين زيارتين (مثلاً 3 ساعات)."],
-        ["ماذا يحدث بعد 14 يوماً من التجربة؟", "ينتقل محلك إلى الصيغة المجانية: بطاقاتك تواصل العمل ولا يضيع شيء. وتنتقل إلى الأساسية أو الاحترافية متى شئت."],
+        ["ماذا يحدث بعد 14 يوماً من التجربة؟", "تختار الصيغة الأساسية (3500 دج للسنة) أو الاحترافية (5900 دج للسنة). دون دفع، تتوقف بطاقاتك مؤقتاً لكن لا يضيع شيء: يعود زبائنك وطوابعهم فور الدفع."],
         ["هل يمكنني تغيير عدد الطوابع أو الهدية؟", "نعم، في أي وقت، من فضائك: عدد الطوابع، الهدية، الألوان، الشعار، التصميم وصورة الطوابع."],
         ["وإذا غيّر الزبون هاتفه؟", "يمسح ملصق QR الخاص بك ويكتب اسمه ورقمه: يسترجع بطاقته بكل طوابعها."],
         ["كيف تعمل الإحالة؟", "في بطاقته، لكل زبون زر لدعوة أصدقائه عبر واتساب. ينشئ الصديق بطاقته من هذا الرابط، وعندما يزورك ويحصل على أول طابع، يربح الزبون الذي دعاه طابعاً. مرة واحدة عن كل صديق، ويمكنك إيقاف الإحالة متى شئت. وهي مشمولة في الصيغتين الأساسية والاحترافية."],
         ["مبالغ مشتريات زبائني تختلف كثيراً (صيدلية، محل مواد غذائية). هل يناسبني؟", "نعم. اختر بطاقة النقاط: تكتب مبلغ كل عملية شراء ويربح الزبون نقاطاً عن كل شريحة، مثلاً نقطة عن كل 100 دج. وعند الحد الذي تحدده يحصل على هديته، مثل قسيمة شراء بـ500 دج، ويُحتفظ بالفائض للبطاقة التالية."],
         ["أستعمل MenuQR أو 01Resto بالفعل.", "كل منتجات 01Consulting تُدار من فضاء زبون واحد، بكلمة سر واحدة."],
-        ["كيف أدفع؟", "شهرياً أو سنوياً، دون التزام. راسلنا عبر واتساب: نشرح لك كل شيء ونساعدك على الانطلاق."]
+        ["كيف أدفع؟", "مرة واحدة في السنة: 3500 دج للأساسية و5900 دج للاحترافية، ويتجدد بنفس السعر. اطلب من الاستمارة أدناه أو راسلنا عبر واتساب: نشرح لك كل شيء ونساعدك على الانطلاق."]
       ],
 
       end_title: "ربما يمر زبونك الوفي القادم أمام محلك الآن.",
-      end_text: "أنشئ بطاقتك اليوم: مجانية حتى 30 زبوناً، دون التزام.",
+      end_text: "أنشئ بطاقتك اليوم: 14 يوماً تجربة مجانية، ثم ابتداءً من 3500 دج للسنة.",
       demo_kicker: "تجربة مجانية",
       demo_title: "أنشئ بطاقتك في دقيقتين",
-      demo_sub: "اكتب اسم محلك: تُرسم بطاقتك مباشرة. أعجبتك؟ أنشئ حسابك، مجاناً حتى 30 زبوناً.",
+      demo_sub: "اكتب اسم محلك: تُرسم بطاقتك مباشرة. أعجبتك؟ أنشئ حسابك: 14 يوماً تجربة مجانية.",
       f_shop: "اسم محلك", f_shop_ph: "مثلاً: Café El Bahdja",
       f_activity: "النشاط", f_color: "اللون", f_stamps: "عدد الطوابع قبل الهدية",
       f_reward: "الهدية", f_reward_ph: "مثلاً: قهوة مجانية",
       demo_hello: "مرحباً أمين", demo_left: "عدد الطوابع المتبقية قبل هديتك: {n}",
-      demo_cta: "أنشئ حسابي مجاناً",
-      demo_note: ["مجاني حتى 30 زبوناً", "دون بطاقة بنكية", "دون التزام"],
+      demo_cta: "ابدأ تجربتي المجانية",
+      demo_note: ["14 يوماً تجربة مجانية", "دون بطاقة بنكية", "دون التزام"],
       demo_default_shop: "محلك", demo_default_reward: "هدية مجانية",
       wa_demo: "السلام عليكم، أريد إنشاء بطاقة 01Fidélité:\nالمحل: {shop}\nالنشاط: {activity}\nالطوابع: {n}\nالهدية: {reward}",
       acts: { cafe: "مقهى / قاعة شاي", restaurant: "مطعم / وجبات سريعة", patisserie: "حلويات / مخبزة", coiffeur: "حلاق", beaute: "مركز تجميل", parfumerie: "عطور / مستحضرات تجميل", boucherie: "جزارة", epicerie: "مواد غذائية / خضر وفواكه", pressing: "مصبغة", sport: "قاعة رياضة", hammam: "حمام / سبا", telephonie: "هواتف", autre: "آخر" },
       wa_try: "السلام عليكم، أريد تجربة 01Fidélité لمحلي.",
-      promo_tag: "تخفيض حتى 1 جانفي",
-      promo_text: "عام كامل من الصيغة الأساسية بـ {price} دج بدل {regular} دج. البطاقة، التذكير التلقائي، دعوة الأصدقاء والنقاط: كلها مشمولة.",
-      promo_left: "باقي {n} يوم للاستفادة.",
-      promo_last: "اليوم آخر يوم!",
-      promo_cta: "نطلب بـ {price} دج",
       ord_kicker: "اطلب الآن",
       ord_title: "اطلب بطاقة الوفاء تاعك",
       ord_sub: "املأ الاستمارة: نتصلو بيك باش نفعّلو البطاقة ونشرحولك طريقة الدفع.",
@@ -366,7 +343,6 @@
       o_wa_text: "الطلب تاعك واجد في واتساب: اضغط « إرسال » باش يوصلنا.",
       o_again: "طلب آخر",
       per_month_s: "في الشهر", per_year_s: "لمدة عام",
-      tag_promo: "تخفيض", tag_offer: "عرض",
       wa_order: "السلام عليكم، نطلب 01Fidélité: {plan} بـ {price} دج.\nالمحل: {shop}\nالنشاط: {activity}\nالاسم: {name}\nالهاتف: {phone}\nالمدينة: {city}{msg}",
       wa_plan: "السلام عليكم، أنا مهتم بصيغة {plan} من 01Fidélité."
     },
@@ -379,7 +355,7 @@
       sub: "The stamp card on your customers' phones: no app to download, installed on the home screen, with automatic reminders that bring them back… and referrals that get them to bring their friends.",
       cta_try: "Try it free",
       cta_prices: "See pricing",
-      chips: ["Free forever up to 30 customers", "14 days of Pro free", "Your customers bring their friends", "No commitment"],
+      chips: ["14-day free trial", "From 3\u00a0500 DZD a year", "Your customers bring their friends", "No commitment"],
       notif_app: "now",
       notif_title: "Café El Bahdja",
       notif_body: "Just 2 stamps left for your free coffee. See you soon!",
@@ -459,7 +435,7 @@
         ["Referrals: a stamp for each friend who visits", 1, "Depends on plan", 0],
         ["Points based on amount spent (vouchers)", 1, "Depends on plan", 0],
         ["Card in Arabic, French and English", 1, "Depends on plan", "—"],
-        ["Free plan with no time limit", 1, "Depends on plan", "—"],
+        ["14-day free trial, no credit card", 1, "Depends on plan", "—"],
         ["Same account as your QR menu and your POS", 1, "Rare", 0],
         ["Local support on WhatsApp", 1, "Depends on plan", 0]
       ],
@@ -467,22 +443,16 @@
 
       price_kicker: "Pricing",
       price_title: "Simple pricing, in dinars",
-      price_sub: "Start for free. Move to Essential when your customers ask for more.",
-      offer_tag: "Special offer until January 31",
-      offer_text: "1 year of Pro for {price} DZD instead of {regular} DZD: unlimited customers and one-tap WhatsApp follow-ups, at the Essential price.",
-      offer_cta: "Claim the offer",
+      price_sub: "One payment a year, everything included. Try it for 14 days before you choose.",
       wa_offer: "Hello, I would like the special offer: 1 year of Pro for {price} DZD.",
       monthly: "Monthly",
       yearly: "Yearly",
-      save: "2+ months free",
       per_month: "/ month",
       per_year: "/ year",
-      forever: "forever",
-      equiv: "i.e. {n} DZD per month",
+      equiv: "i.e. less than {n} DZD per month",
       popular: "Most popular",
       choose: "Choose {plan}",
-      start_free: "Start for free",
-      trial: "14 days of the Pro plan free at sign-up. After that, the Free plan stays for life: your cards never stop.",
+      trial: "14 days of the Pro plan free at sign-up, no credit card. After that, choose Essential or Pro to continue: your customers and their stamps are kept.",
 
       roi_kicker: "Return",
       roi_title: "How much is a returning customer worth?",
@@ -490,7 +460,7 @@
       roi_basket: "Average basket",
       roi_extra: "Extra visits per customer per month",
       roi_result: "Extra revenue every month",
-      roi_cost: "Essential plan: {price} DZD per month. Paid back from {n} extra visits in the month.",
+      roi_cost: "Essential plan: {price} DZD for the whole year. Paid back from {n} extra visits over the year.",
       roi_note: "Indicative simulation, adapt it to your shop.",
 
       sec_title: "For every neighbourhood shop",
@@ -501,35 +471,30 @@
       faqs: [
         ["Do my customers need to install an app?", "No. They scan the poster and their card opens on their phone. In three taps they add it to their home screen, on Android or iPhone, to find it easily and get your notifications."],
         ["How do I prevent cheating?", "Each stamp (or each purchase, on a points card) needs your 4-digit code or your scan of the card. You can change the code anytime, for example when an employee leaves, and you set a minimum delay between two visits (for example 3 hours)."],
-        ["What happens after the 14-day trial?", "Your shop moves to the Free plan: your cards keep working and nothing is lost. Upgrade to Essential or Pro whenever you like."],
+        ["What happens after the 14-day trial?", "You choose Essential (3\u00a0500 DZD a year) or Pro (5\u00a0900 DZD a year). Without payment your cards are paused, but nothing is lost: your customers and their stamps come back as soon as you pay."],
         ["Can I change the number of stamps or the reward?", "Yes, anytime, from your space: number of stamps, reward, colours, logo, theme and stamp image."],
         ["What if the customer changes phone?", "They scan your QR poster and type their name and number: they get their card back with all its stamps."],
         ["How do referrals work?", "On their card, each customer has a button to invite friends on WhatsApp. The friend creates a card with that link; as soon as they visit you and get their first stamp, the customer who invited them earns a stamp. Once per friend, and you can turn referrals off anytime. Included in the Essential and Pro plans."],
         ["My baskets vary a lot (pharmacy, grocery). Does it fit?", "Yes. Choose the points card: you enter the amount of each purchase and customers earn points per bracket, for example 1 point per 100 DA. At the threshold you set, they get their reward, for example a 500 DA voucher, and any surplus carries over to the next card."],
         ["I already use MenuQR or 01Resto.", "All your 01Consulting products are managed from a single customer space, with one password."],
-        ["How do I pay?", "Monthly or yearly, no commitment. Message us on WhatsApp: we'll explain everything and help you get started."]
+        ["How do I pay?", "Once a year: 3\u00a0500 DZD for Essential, 5\u00a0900 DZD for Pro, renewable at the same price. Order below or message us on WhatsApp: we'll explain everything and help you get started."]
       ],
 
       end_title: "Your next loyal customer may be walking past your shop right now.",
-      end_text: "Create your card today: free up to 30 customers, no commitment.",
+      end_text: "Create your card today: 14-day free trial, then from 3\u00a0500 DZD a year.",
       demo_kicker: "Free trial",
       demo_title: "Create your card in 2 minutes",
-      demo_sub: "Type your shop's name: your card draws itself live. Like it? Create your account, it's free up to 30 customers.",
+      demo_sub: "Type your shop's name: your card draws itself live. Like it? Create your account: 14-day free trial.",
       f_shop: "Your shop's name", f_shop_ph: "E.g. Café El Bahdja",
       f_activity: "Business type", f_color: "Colour", f_stamps: "Stamps before the reward",
       f_reward: "Reward", f_reward_ph: "E.g. A free coffee",
       demo_hello: "Hello Amine", demo_left: "{n} more stamps until your reward",
-      demo_cta: "Create my free account",
-      demo_note: ["Free up to 30 customers", "No credit card", "No commitment"],
+      demo_cta: "Start my free trial",
+      demo_note: ["14-day free trial", "No credit card", "No commitment"],
       demo_default_shop: "Your shop", demo_default_reward: "A free gift",
       wa_demo: "Hello, I'd like to create my 01Fidélité card:\nShop: {shop}\nBusiness: {activity}\nStamps: {n}\nReward: {reward}",
       acts: { cafe: "Café / tea room", restaurant: "Restaurant / fast food", patisserie: "Pastry / bakery", coiffeur: "Hairdresser / barber", beaute: "Beauty salon", parfumerie: "Perfume / cosmetics", boucherie: "Butcher", epicerie: "Grocery / convenience", pressing: "Dry cleaner / laundry", sport: "Gym", hammam: "Hammam / spa", telephonie: "Phones", autre: "Other" },
       wa_try: "Hello, I'd like to try 01Fidélité for my shop.",
-      promo_tag: "Promo until January 1",
-      promo_text: "1 year of the Essential plan for {price} DZD instead of {regular} DZD. Card, automatic reminders, referrals and points: all included.",
-      promo_left: "Only {n} day(s) left.",
-      promo_last: "Last day today!",
-      promo_cta: "Order for {price} DZD",
       ord_kicker: "Order",
       ord_title: "Order your loyalty card",
       ord_sub: "Fill in the form: we call you to activate your card and explain how to pay.",
@@ -548,7 +513,6 @@
       o_wa_text: "Your order is ready in WhatsApp: tap \u201cSend\u201d to pass it on to us.",
       o_again: "Place another order",
       per_month_s: "per month", per_year_s: "for 1 year",
-      tag_promo: "PROMO", tag_offer: "OFFER",
       wa_order: "Hello, I'm ordering 01Fidélité: {plan} for {price} DZD.\nShop: {shop}\nActivity: {activity}\nName: {name}\nPhone: {phone}\nCity: {city}{msg}",
       wa_plan: "Hello, I'm interested in the 01Fidélité {plan} plan."
     }
@@ -596,7 +560,6 @@
   function tr(o) { return o ? (o[lang()] || o.fr || "") : ""; }
 
   var SOL = (window.SOLUTIONS || []).filter(function (s) { return s.id === "fidelite"; })[0] || { plans: [] };
-  var billing = "month";
 
   /* ---------- Morceaux d'illustration ---------- */
   function passCard(T, stamps, total) {
@@ -717,12 +680,8 @@
   // Formules commandables (mêmes clés que l'admin, config/orders.php ; le prix réel est recalculé par l'admin).
   // until = premier instant où l'offre n'est plus valable (heure du visiteur).
   var ORDER_PLANS = [
-    { key: "essentiel_promo", plan: 1, period: "year", price: 5900, regular: 12000, until: new Date(2027, 0, 2), tag: "tag_promo" },
-    { key: "pro_offre", plan: 2, period: "year", price: 12000, regular: 20000, from: new Date(2027, 0, 2), until: new Date(2027, 1, 1), tag: "tag_offer" },
-    { key: "essentiel_mois", plan: 1, period: "month", price: 1500 },
-    { key: "essentiel_an", plan: 1, period: "year", price: 12000 },
-    { key: "pro_mois", plan: 2, period: "month", price: 2500 },
-    { key: "pro_an", plan: 2, period: "year", price: 20000 }
+    { key: "essentiel_an", plan: 0, period: "year", price: 3500 },
+    { key: "pro_an", plan: 1, period: "year", price: 5900 }
   ];
   function orderPlans() {
     var now = new Date();
@@ -734,37 +693,19 @@
   }
   var orderState = { plan: "", shop: "", activity: "", name: "", phone: "", city: "", message: "", done: null };
 
-  // Encadré : la promo Essentiel jusqu'au 1er janvier inclus, puis l'offre Pro jusqu'au 31 janvier
-  function offer(T) {
-    var p = orderPlans().filter(function (x) { return x.regular; })[0];
-    if (!p) return "";
-    var promo = p.key === "essentiel_promo";
-    var fill = function (t) { return t.replace("{price}", fmt(p.price)).replace("{regular}", fmt(p.regular)); };
-    var days = Math.ceil((p.until - new Date()) / 864e5);
-    var left = promo ? (days <= 1 ? T.promo_last : T.promo_left.replace("{n}", "\u2066" + days + "\u2069")) : "";
-    return '<div class="fx-offer"><span class="fx-plan-tag">' + esc(promo ? T.promo_tag : T.offer_tag) + "</span>" +
-      "<p>" + esc(fill(promo ? T.promo_text : T.offer_text)) + "</p>" +
-      (left ? '<p class="fx-offer-left">' + esc(left) + "</p>" : "") +
-      '<a class="btn fx-btn-gold" href="#fx-commande" data-order="' + p.key + '">' + esc(promo ? fill(T.promo_cta) : T.offer_cta) + "</a></div>";
-  }
-
   function pricing(T) {
     var plans = SOL.plans || [];
     var cards = plans.map(function (p) {
       var name = tr(p.name);
-      var free = !p.price;
-      var amount, per, equiv = "";
-      if (free) { amount = "0"; per = T.forever; }
-      else if (billing === "year" && p.yearly) { amount = fmt(p.yearly); per = T.per_year; equiv = T.equiv.replace("{n}", fmt(p.yearly / 12)); }
-      else { amount = fmt(p.price); per = T.per_month; }
-      var idx = plans.indexOf(p), okey = (idx === 1 ? "essentiel" : "pro") + (billing === "year" ? "_an" : "_mois");
-      var href = free ? "#essai" : "#fx-commande";
+      // prix à l'année ; équivalent mensuel arrondi à la cinquantaine supérieure (3 500 → « moins de 300 DA par mois »)
+      var amount = fmt(p.price), per = T.per_year, equiv = T.equiv.replace("{n}", fmt(Math.ceil(p.price / 12 / 50) * 50));
+      var okey = ORDER_PLANS[plans.indexOf(p)] ? ORDER_PLANS[plans.indexOf(p)].key : "essentiel_an";
       return '<article class="fx-plan' + (p.featured ? " fx-plan-hl" : "") + '">' +
         (p.featured ? '<span class="fx-plan-tag">' + esc(T.popular) + "</span>" : "") +
         "<h3>" + esc(name) + '</h3><p class="fx-plan-tl">' + esc(tr(p.tagline)) + "</p>" +
         '<p class="fx-price"><b>' + esc(amount) + "</b> <span>" + esc(cur()) + " " + esc(per) + "</span></p>" +
         '<p class="fx-equiv">' + esc(equiv) + "&nbsp;</p>" +
-        '<a class="btn ' + (p.featured ? "fx-btn-gold" : free ? "btn-line" : "") + '" href="' + esc(href) + '"' + (free ? "" : ' data-order="' + okey + '"') + ">" + esc(free ? T.start_free : T.choose.replace("{plan}", name)) + "</a>" +
+        '<a class="btn ' + (p.featured ? "fx-btn-gold" : "") + '" href="#fx-commande" data-order="' + okey + '">' + esc(T.choose.replace("{plan}", name)) + "</a>" +
         '<ul class="fx-plan-items">' + (p.items || []).map(function (it) {
           return '<li class="' + (it.no ? "no" : "") + '">' + ico(it.no ? "cross" : "check", "fx-ico-sm") + esc(tr(it)) + "</li>";
         }).join("") + "</ul>" +
@@ -773,11 +714,6 @@
 
     return '<section class="band" id="fx-prix"><div class="wrap">' +
       '<div class="fx-head"><p class="fx-kicker">' + esc(T.price_kicker) + "</p><h2>" + esc(T.price_title) + "</h2><p>" + esc(T.price_sub) + "</p></div>" +
-      '<div class="fx-billing" role="group">' +
-        '<button type="button" data-billing="month" class="' + (billing === "month" ? "on" : "") + '">' + esc(T.monthly) + "</button>" +
-        '<button type="button" data-billing="year" class="' + (billing === "year" ? "on" : "") + '">' + esc(T.yearly) + " <small>" + esc(T.save) + "</small></button>" +
-      "</div>" +
-      offer(T) +
       '<div class="fx-plans">' + cards + "</div>" +
       '<p class="fx-trial">' + ico("star", "fx-ico-sm") + esc(T.trial) + "</p>" +
     "</div></section>";
@@ -901,7 +837,7 @@
   }
 
   function roi(T) {
-    var ess = (SOL.plans || []).filter(function (p) { return p.price; })[0] || { price: 1500 };
+    var ess = (SOL.plans || [])[0] || { price: 3500 };
     return '<section class="band soft"><div class="wrap fx-roi">' +
       '<div><p class="fx-kicker">' + esc(T.roi_kicker) + "</p><h2>" + esc(T.roi_title) + "</h2>" +
         '<label class="fx-range"><span>' + esc(T.roi_clients) + ' <b data-out="clients"></b></span><input type="range" min="10" max="300" step="10" value="60" data-roi="clients"></label>' +
@@ -1040,7 +976,7 @@
     function v(k) { return Number(box.querySelector('[data-roi="' + k + '"]').value); }
     function upd() {
       var c = v("clients"), b = v("basket"), e = v("extra");
-      var price = Number(box.querySelector(".fx-roi-out").dataset.price) || 1500;
+      var price = Number(box.querySelector(".fx-roi-out").dataset.price) || 3500;
       box.querySelector('[data-out="clients"]').textContent = c;
       box.querySelector('[data-out="basket"]').textContent = fmt(b) + " " + cur();
       box.querySelector('[data-out="extra"]').textContent = "\u2066+" + e + "\u2069";
@@ -1049,12 +985,6 @@
     }
     box.querySelectorAll("input").forEach(function (i) { i.addEventListener("input", upd); });
     upd();
-  }
-
-  function bindBilling() {
-    document.querySelectorAll("[data-billing]").forEach(function (b) {
-      b.addEventListener("click", function () { billing = b.getAttribute("data-billing"); render(true); });
-    });
   }
 
   function reveal() {
@@ -1076,7 +1006,6 @@
     root.innerHTML = hero(T) + demo(T) + pains(T) + how(T) + referral(T) + features(T) + spotlight(T) + compare(T) + pricing(T) + order(T) + roi(T) + sectors(T) + faq(T) + ending(T);
     bindRoi(T);
     bindDemo(T);
-    bindBilling();
     bindOrder(T);
     reveal();
     if (keepScroll) window.scrollTo(0, y);

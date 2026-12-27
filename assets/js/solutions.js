@@ -137,27 +137,12 @@ window.SOLUTIONS = [
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
     ],
     trial: {
-      fr: "14 jours de formule Pro offerts à l'inscription. Ensuite, la formule Gratuite reste à vie : vos cartes ne s'arrêtent jamais.",
-      ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل. بعدها تبقى الصيغة المجانية مدى الحياة: بطاقاتك لا تتوقف أبداً.",
-      en: "14 days of the Pro plan free at sign-up. After that, the Free plan stays for life: your cards never stop."
+      fr: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire. Ensuite, l'Essentiel ou le Pro pour continuer : vos clients et leurs tampons sont conservés.",
+      ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل، دون بطاقة بنكية. بعدها الأساسية أو الاحترافية للمواصلة: زبائنك وطوابعهم محفوظة.",
+      en: "14 days of the Pro plan free at sign-up, no credit card. After that, Essential or Pro to continue: your customers and their stamps are kept."
     },
     plans: [
-      { name: { fr: "Gratuit", ar: "مجاني", en: "Free" }, price: 0, period: "forever",
-        tagline: { fr: "Pour démarrer, sans engagement.", ar: "للبداية، دون التزام.", en: "To get started, no commitment." },
-        items: [
-          { fr: "Jusqu'à 30 clients", ar: "حتى 30 زبوناً", en: "Up to 30 customers" },
-          { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" },
-          { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
-          { fr: "Français et arabe", ar: "العربية والفرنسية", en: "French and Arabic" },
-          { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" },
-          { fr: "Carte à tampons ou à points (bons d'achat)", ar: "بطاقة طوابع أو نقاط (قسائم شراء)", en: "Stamp or points card (vouchers)" },
-          { fr: "2 thèmes de carte", ar: "تصميمان للبطاقة", en: "2 card themes" },
-          { fr: "Notifications aux clients", ar: "إشعارات للزبائن", en: "Customer notifications", no: true },
-          { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics", no: true },
-          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true },
-          { fr: "Parrainage entre clients", ar: "الإحالة بين الزبائن", en: "Customer referrals", no: true }
-        ] },
-      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: 1500, yearly: 12000, period: "month",
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: 3500, period: "year",
         tagline: { fr: "La carte à tampons, en mieux.", ar: "بطاقة الطوابع، بشكل أفضل.", en: "The stamp card, only better." },
         items: [
           { fr: "Jusqu'à 300 clients", ar: "حتى 300 زبون", en: "Up to 300 customers" },
@@ -170,7 +155,7 @@ window.SOLUTIONS = [
           { fr: "Sans mention de marque sur votre carte", ar: "دون أي علامة تجارية على بطاقتك", en: "No branding on your card" },
           { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
         ] },
-      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: 2500, yearly: 20000, period: "month", featured: true,
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: 5900, period: "year", featured: true,
         tagline: { fr: "Des clients qui reviennent.", ar: "زبائن يعودون.", en: "Customers who come back." },
         items: [
           { fr: "Clients illimités", ar: "زبائن بلا حدود", en: "Unlimited customers" },
@@ -182,23 +167,23 @@ window.SOLUTIONS = [
     ],
     compare: [
       { label: { fr: "Clients", ar: "الزبائن", en: "Customers" },
-        values: [{ fr: "30", ar: "30", en: "30" }, { fr: "300", ar: "300", en: "300" }, { fr: "Illimité", ar: "بلا حدود", en: "Unlimited" }] },
-      { label: { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" }, values: [true, true, true] },
-      { label: { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" }, values: [true, true, true] },
+        values: [{ fr: "300", ar: "300", en: "300" }, { fr: "Illimité", ar: "بلا حدود", en: "Unlimited" }] },
+      { label: { fr: "Tampon par code ou par scan", ar: "الختم بالرمز أو بالمسح", en: "Stamp by code or by scan" }, values: [true, true] },
+      { label: { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" }, values: [true, true] },
       { label: { fr: "Langues de la carte", ar: "لغات البطاقة", en: "Card languages" },
-        values: [{ fr: "FR, AR", ar: "العربية، الفرنسية", en: "FR, AR" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
-      { label: { fr: "Carte à points selon le montant (bons d'achat)", ar: "بطاقة نقاط حسب المبلغ (قسائم شراء)", en: "Points card based on amount spent (vouchers)" }, values: [true, true, true] },
+        values: [{ fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }, { fr: "FR, AR, EN", ar: "العربية، الفرنسية، الإنجليزية", en: "FR, AR, EN" }] },
+      { label: { fr: "Carte à points selon le montant (bons d'achat)", ar: "بطاقة نقاط حسب المبلغ (قسائم شراء)", en: "Points card based on amount spent (vouchers)" }, values: [true, true] },
       { label: { fr: "Thèmes de la carte", ar: "تصاميم البطاقة", en: "Card themes" },
-        values: [{ fr: "2", ar: "2", en: "2" }, { fr: "4", ar: "4", en: "4" }, { fr: "7", ar: "7", en: "7" }] },
-      { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [false, true, true] },
-      { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [false, true, true] },
-      { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true, true] },
-      { label: { fr: "Parrainage entre clients (un tampon par ami venu)", ar: "الإحالة بين الزبائن (طابع عن كل صديق يزورك)", en: "Customer referrals (a stamp per friend who visits)" }, values: [false, true, true] },
-      { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [false, true, true] },
-      { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [false, true, true] },
-      { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, false, true] },
+        values: [{ fr: "4", ar: "4", en: "4" }, { fr: "7", ar: "7", en: "7" }] },
+      { label: { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" }, values: [true, true] },
+      { label: { fr: "Avis Google et réseaux sociaux", ar: "تقييمات Google وشبكات التواصل", en: "Google reviews and social links" }, values: [true, true] },
+      { label: { fr: "Carte sur l'écran d'accueil (Android et iPhone)", ar: "البطاقة على الشاشة الرئيسية (أندرويد وآيفون)", en: "Card on the home screen (Android and iPhone)" }, values: [true, true] },
+      { label: { fr: "Parrainage entre clients (un tampon par ami venu)", ar: "الإحالة بين الزبائن (طابع عن كل صديق يزورك)", en: "Customer referrals (a stamp per friend who visits)" }, values: [true, true] },
+      { label: { fr: "Notifications sur le téléphone des clients", ar: "إشعارات على هاتف الزبائن", en: "Notifications on customers' phones" }, values: [true, true] },
+      { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [true, true] },
+      { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, true] },
       { label: { fr: "Mention « 01Fidélité » sur la carte", ar: "علامة « 01Fidélité » على البطاقة", en: "\"01Fidélité\" mention on the card" },
-        values: [{ fr: "Affichée", ar: "ظاهرة", en: "Shown" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
+        values: [{ fr: "Retirée", ar: "محذوفة", en: "Removed" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
     ]
   },
 
