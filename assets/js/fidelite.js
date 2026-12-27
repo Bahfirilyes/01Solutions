@@ -161,6 +161,31 @@
       wa_demo: "Bonjour, je veux créer ma carte 01Fidélité :\nCommerce : {shop}\nActivité : {activity}\nTampons : {n}\nCadeau : {reward}",
       acts: { cafe: "Café / salon de thé", restaurant: "Restaurant / fast-food", patisserie: "Pâtisserie / boulangerie", coiffeur: "Coiffeur / barbier", beaute: "Institut de beauté", parfumerie: "Parfumerie / cosmétiques", boucherie: "Boucherie", epicerie: "Épicerie / supérette", pressing: "Pressing / laverie", sport: "Salle de sport", hammam: "Hammam / spa", telephonie: "Téléphonie", autre: "Autre" },
       wa_try: "Bonjour, je veux essayer 01Fidélité pour mon commerce.",
+      promo_tag: "Promo jusqu'au 1er janvier",
+      promo_text: "1 an de formule Essentiel pour {price} DA au lieu de {regular} DA. Carte, rappels automatiques, parrainage et points : tout est inclus.",
+      promo_left: "Plus que {n} jour(s) pour en profiter.",
+      promo_last: "Dernier jour aujourd'hui !",
+      promo_cta: "Je commande à {price} DA",
+      ord_kicker: "Commander",
+      ord_title: "Commandez votre carte de fidélité",
+      ord_sub: "Remplissez le formulaire : nous vous appelons pour activer votre carte et vous expliquer le paiement.",
+      ord_steps: ["Vous envoyez votre commande", "Nous vous appelons pour confirmer", "Votre carte est prête, vous payez et c'est parti"],
+      ord_total: "Votre formule",
+      o_plan: "Formule", o_name: "Votre nom", o_name_ph: "Ex. Karim",
+      o_phone: "Téléphone (WhatsApp de préférence)", o_phone_ph: "05 / 06 / 07…",
+      o_city: "Wilaya / ville", o_city_ph: "Ex. Alger",
+      o_msg: "Message (facultatif)", o_msg_ph: "Une question, une heure pour vous appeler…",
+      o_submit: "Envoyer ma commande", o_sending: "Envoi…",
+      o_err: "Remplissez les champs en rouge.",
+      o_ok_title: "Commande reçue, merci !",
+      o_ok_text: "Nous vous appelons très vite au {phone} pour activer votre carte.",
+      o_fail: "L'envoi n'a pas marché. Envoyez-nous votre commande sur WhatsApp, c'est aussi rapide :",
+      o_wa_title: "Dernière étape sur WhatsApp",
+      o_wa_text: "Votre commande est prête dans WhatsApp : appuyez sur « Envoyer » pour nous la transmettre.",
+      o_again: "Passer une autre commande",
+      per_month_s: "par mois", per_year_s: "pour 1 an",
+      tag_promo: "PROMO", tag_offer: "OFFRE",
+      wa_order: "Bonjour, je commande 01Fidélité : {plan} à {price} DA.\nCommerce : {shop}\nActivité : {activity}\nNom : {name}\nTéléphone : {phone}\nVille : {city}{msg}",
       wa_plan: "Bonjour, je suis intéressé par la formule {plan} de 01Fidélité."
     },
 
@@ -203,7 +228,7 @@
       feats: [
         ["wallet", "على الشاشة الرئيسية", "أندرويد أو آيفون: تُثبَّت البطاقة مثل التطبيق، دون Play Store أو App Store. دائماً موجودة، لا تضيع أبداً."],
         ["invite", "الإحالة: زبائنك يجلبون أصدقاءهم", "كل زبون يدعو أصدقاءه من بطاقته عبر واتساب. وعند أول زيارة للصديق يربح طابعاً."],
-        ["coupon", "نقاط وقسائم شراء", "صيدلية، محل مواد غذائية، عطور: تكتب مبلغ الشراء ويجمع الزبون نقاطاً. مثال: قسيمة بـ500 دج عن كل 20 000 دج من المشتريات."],
+        ["coupon", "نقاط وقسائم شراء", "صيدلية، محل مواد غذائية، عطور: تكتب مبلغ الشراء ويجمع الزبون نقاطاً. مثال: قسيمة بـ500 دج عن كل 20 000 دج من المشتريات."],
         ["phone", "بطاقة تُسترجع في لحظة", "غيّر هاتفه أو أضاع الرابط؟ يسترجع الزبون بطاقته وطوابعه باسمه ورقم هاتفه."],
         ["bell", "تذكيرات تلقائية", "هدية بانتظاره، آخر طابع، زبون غائب: الرسالة المناسبة تُرسل وحدها، وبكلماتك إن أردت."],
         ["megaphone", "رسالة للجميع… أو لزبون واحد", "تخفيض، منتج جديد، توقيت خاص: مباشرة على هاتف زبائنك."],
@@ -318,6 +343,31 @@
       wa_demo: "السلام عليكم، أريد إنشاء بطاقة 01Fidélité:\nالمحل: {shop}\nالنشاط: {activity}\nالطوابع: {n}\nالهدية: {reward}",
       acts: { cafe: "مقهى / قاعة شاي", restaurant: "مطعم / وجبات سريعة", patisserie: "حلويات / مخبزة", coiffeur: "حلاق", beaute: "مركز تجميل", parfumerie: "عطور / مستحضرات تجميل", boucherie: "جزارة", epicerie: "مواد غذائية / خضر وفواكه", pressing: "مصبغة", sport: "قاعة رياضة", hammam: "حمام / سبا", telephonie: "هواتف", autre: "آخر" },
       wa_try: "السلام عليكم، أريد تجربة 01Fidélité لمحلي.",
+      promo_tag: "تخفيض حتى 1 جانفي",
+      promo_text: "عام كامل من الصيغة الأساسية بـ {price} دج بدل {regular} دج. البطاقة، التذكير التلقائي، دعوة الأصدقاء والنقاط: كلها مشمولة.",
+      promo_left: "باقي {n} يوم للاستفادة.",
+      promo_last: "اليوم آخر يوم!",
+      promo_cta: "نطلب بـ {price} دج",
+      ord_kicker: "اطلب الآن",
+      ord_title: "اطلب بطاقة الوفاء تاعك",
+      ord_sub: "املأ الاستمارة: نتصلو بيك باش نفعّلو البطاقة ونشرحولك طريقة الدفع.",
+      ord_steps: ["تبعث الطلب تاعك", "نتصلو بيك للتأكيد", "البطاقة واجدة، تخلص ونبداو"],
+      ord_total: "الصيغة تاعك",
+      o_plan: "الصيغة", o_name: "اسمك", o_name_ph: "مثلاً: كريم",
+      o_phone: "الهاتف (واتساب من الأفضل)", o_phone_ph: "05 / 06 / 07…",
+      o_city: "الولاية / المدينة", o_city_ph: "مثلاً: الجزائر",
+      o_msg: "رسالة (اختياري)", o_msg_ph: "سؤال، وقت مناسب للاتصال…",
+      o_submit: "ابعث الطلب", o_sending: "جاري الإرسال…",
+      o_err: "املأ الخانات باللون الأحمر.",
+      o_ok_title: "وصلنا طلبك، شكراً!",
+      o_ok_text: "نتصلو بيك قريب على {phone} باش نفعّلو البطاقة.",
+      o_fail: "ما تبعثش الطلب. ابعثهولنا على واتساب، نفس السرعة:",
+      o_wa_title: "آخر خطوة على واتساب",
+      o_wa_text: "الطلب تاعك واجد في واتساب: اضغط « إرسال » باش يوصلنا.",
+      o_again: "طلب آخر",
+      per_month_s: "في الشهر", per_year_s: "لمدة عام",
+      tag_promo: "تخفيض", tag_offer: "عرض",
+      wa_order: "السلام عليكم، نطلب 01Fidélité: {plan} بـ {price} دج.\nالمحل: {shop}\nالنشاط: {activity}\nالاسم: {name}\nالهاتف: {phone}\nالمدينة: {city}{msg}",
       wa_plan: "السلام عليكم، أنا مهتم بصيغة {plan} من 01Fidélité."
     },
 
@@ -475,6 +525,31 @@
       wa_demo: "Hello, I'd like to create my 01Fidélité card:\nShop: {shop}\nBusiness: {activity}\nStamps: {n}\nReward: {reward}",
       acts: { cafe: "Café / tea room", restaurant: "Restaurant / fast food", patisserie: "Pastry / bakery", coiffeur: "Hairdresser / barber", beaute: "Beauty salon", parfumerie: "Perfume / cosmetics", boucherie: "Butcher", epicerie: "Grocery / convenience", pressing: "Dry cleaner / laundry", sport: "Gym", hammam: "Hammam / spa", telephonie: "Phones", autre: "Other" },
       wa_try: "Hello, I'd like to try 01Fidélité for my shop.",
+      promo_tag: "Promo until January 1",
+      promo_text: "1 year of the Essential plan for {price} DZD instead of {regular} DZD. Card, automatic reminders, referrals and points: all included.",
+      promo_left: "Only {n} day(s) left.",
+      promo_last: "Last day today!",
+      promo_cta: "Order for {price} DZD",
+      ord_kicker: "Order",
+      ord_title: "Order your loyalty card",
+      ord_sub: "Fill in the form: we call you to activate your card and explain how to pay.",
+      ord_steps: ["You send your order", "We call you to confirm", "Your card is ready, you pay and you're live"],
+      ord_total: "Your plan",
+      o_plan: "Plan", o_name: "Your name", o_name_ph: "E.g. Karim",
+      o_phone: "Phone (WhatsApp preferred)", o_phone_ph: "05 / 06 / 07…",
+      o_city: "Province / city", o_city_ph: "E.g. Algiers",
+      o_msg: "Message (optional)", o_msg_ph: "A question, a good time to call you…",
+      o_submit: "Send my order", o_sending: "Sending…",
+      o_err: "Please fill in the fields in red.",
+      o_ok_title: "Order received, thank you!",
+      o_ok_text: "We will call you shortly on {phone} to activate your card.",
+      o_fail: "Sending failed. Send us your order on WhatsApp, it's just as fast:",
+      o_wa_title: "Last step on WhatsApp",
+      o_wa_text: "Your order is ready in WhatsApp: tap \u201cSend\u201d to pass it on to us.",
+      o_again: "Place another order",
+      per_month_s: "per month", per_year_s: "for 1 year",
+      tag_promo: "PROMO", tag_offer: "OFFER",
+      wa_order: "Hello, I'm ordering 01Fidélité: {plan} for {price} DZD.\nShop: {shop}\nActivity: {activity}\nName: {name}\nPhone: {phone}\nCity: {city}{msg}",
       wa_plan: "Hello, I'm interested in the 01Fidélité {plan} plan."
     }
   };
@@ -512,7 +587,8 @@
   }
   function lang() { var l = document.documentElement.lang; return L[l] ? l : "fr"; }
   // nombre isolé de gauche à droite (U+2066…U+2069) : sinon, en arabe, « 1 900 » s'affiche « 900 1 »
-  function fmt(n) { return "\u2066" + Math.round(n).toLocaleString(lang() === "en" ? "en-US" : "fr-FR").replace(/\u202f|\u00a0/g, " ") + "\u2069"; }
+  function fmt(n) { return "\u2066" + Math.round(n).toLocaleString(lang() === "en" ? "en-US" : "fr-FR").replace(/[\u202f\u00a0 ]/g, "\u00a0") + "\u2069"; }
+  // espace insécable entre les milliers : en arabe, une espace normale coupe « 5 900 » en deux et l'affiche « 900 5 »
   function cur() { return (SITE.currency && SITE.currency[lang()]) || "DA"; }
   function wa(text) { return "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text); }
   function tryUrl() { return "#essai"; }
@@ -638,14 +714,38 @@
     "</div></section>";
   }
 
-  // Offre spéciale : 1 an de Pro au prix de l'Essentiel, affichée jusqu'au 31 janvier 2027 inclus
-  var OFFER = { price: 12000, regular: 20000, until: new Date(2027, 1, 1) };
+  // Formules commandables (mêmes clés que l'admin, config/orders.php ; le prix réel est recalculé par l'admin).
+  // until = premier instant où l'offre n'est plus valable (heure du visiteur).
+  var ORDER_PLANS = [
+    { key: "essentiel_promo", plan: 1, period: "year", price: 5900, regular: 12000, until: new Date(2027, 0, 2), tag: "tag_promo" },
+    { key: "pro_offre", plan: 2, period: "year", price: 12000, regular: 20000, from: new Date(2027, 0, 2), until: new Date(2027, 1, 1), tag: "tag_offer" },
+    { key: "essentiel_mois", plan: 1, period: "month", price: 1500 },
+    { key: "essentiel_an", plan: 1, period: "year", price: 12000 },
+    { key: "pro_mois", plan: 2, period: "month", price: 2500 },
+    { key: "pro_an", plan: 2, period: "year", price: 20000 }
+  ];
+  function orderPlans() {
+    var now = new Date();
+    return ORDER_PLANS.filter(function (p) { return (!p.from || now >= p.from) && (!p.until || now < p.until); });
+  }
+  function planName(p) { var pl = (SOL.plans || [])[p.plan]; return pl ? tr(pl.name) : ""; }
+  function planLabel(T, p) {
+    return planName(p) + " · " + (p.period === "year" ? T.yearly : T.monthly) + (p.tag ? " (" + T[p.tag] + ")" : "");
+  }
+  var orderState = { plan: "", shop: "", activity: "", name: "", phone: "", city: "", message: "", done: null };
+
+  // Encadré : la promo Essentiel jusqu'au 1er janvier inclus, puis l'offre Pro jusqu'au 31 janvier
   function offer(T) {
-    if (new Date() >= OFFER.until) return "";
-    var fill = function (t) { return t.replace("{price}", fmt(OFFER.price)).replace("{regular}", fmt(OFFER.regular)); };
-    return '<div class="fx-offer"><span class="fx-plan-tag">' + esc(T.offer_tag) + "</span>" +
-      "<p>" + esc(fill(T.offer_text)) + "</p>" +
-      '<a class="btn fx-btn-gold" target="_blank" rel="noopener" href="' + esc(wa(fill(T.wa_offer))) + '">' + esc(T.offer_cta) + "</a></div>";
+    var p = orderPlans().filter(function (x) { return x.regular; })[0];
+    if (!p) return "";
+    var promo = p.key === "essentiel_promo";
+    var fill = function (t) { return t.replace("{price}", fmt(p.price)).replace("{regular}", fmt(p.regular)); };
+    var days = Math.ceil((p.until - new Date()) / 864e5);
+    var left = promo ? (days <= 1 ? T.promo_last : T.promo_left.replace("{n}", "\u2066" + days + "\u2069")) : "";
+    return '<div class="fx-offer"><span class="fx-plan-tag">' + esc(promo ? T.promo_tag : T.offer_tag) + "</span>" +
+      "<p>" + esc(fill(promo ? T.promo_text : T.offer_text)) + "</p>" +
+      (left ? '<p class="fx-offer-left">' + esc(left) + "</p>" : "") +
+      '<a class="btn fx-btn-gold" href="#fx-commande" data-order="' + p.key + '">' + esc(promo ? fill(T.promo_cta) : T.offer_cta) + "</a></div>";
   }
 
   function pricing(T) {
@@ -657,13 +757,14 @@
       if (free) { amount = "0"; per = T.forever; }
       else if (billing === "year" && p.yearly) { amount = fmt(p.yearly); per = T.per_year; equiv = T.equiv.replace("{n}", fmt(p.yearly / 12)); }
       else { amount = fmt(p.price); per = T.per_month; }
-      var href = free ? "#essai" : wa(T.wa_plan.replace("{plan}", name) + (billing === "year" ? " (" + T.yearly + ")" : ""));
+      var idx = plans.indexOf(p), okey = (idx === 1 ? "essentiel" : "pro") + (billing === "year" ? "_an" : "_mois");
+      var href = free ? "#essai" : "#fx-commande";
       return '<article class="fx-plan' + (p.featured ? " fx-plan-hl" : "") + '">' +
         (p.featured ? '<span class="fx-plan-tag">' + esc(T.popular) + "</span>" : "") +
         "<h3>" + esc(name) + '</h3><p class="fx-plan-tl">' + esc(tr(p.tagline)) + "</p>" +
         '<p class="fx-price"><b>' + esc(amount) + "</b> <span>" + esc(cur()) + " " + esc(per) + "</span></p>" +
         '<p class="fx-equiv">' + esc(equiv) + "&nbsp;</p>" +
-        '<a class="btn ' + (p.featured ? "fx-btn-gold" : free ? "btn-line" : "") + '" href="' + esc(href) + '"' + (free ? "" : ' target="_blank" rel="noopener"') + ">" + esc(free ? T.start_free : T.choose.replace("{plan}", name)) + "</a>" +
+        '<a class="btn ' + (p.featured ? "fx-btn-gold" : free ? "btn-line" : "") + '" href="' + esc(href) + '"' + (free ? "" : ' data-order="' + okey + '"') + ">" + esc(free ? T.start_free : T.choose.replace("{plan}", name)) + "</a>" +
         '<ul class="fx-plan-items">' + (p.items || []).map(function (it) {
           return '<li class="' + (it.no ? "no" : "") + '">' + ico(it.no ? "cross" : "check", "fx-ico-sm") + esc(tr(it)) + "</li>";
         }).join("") + "</ul>" +
@@ -680,6 +781,123 @@
       '<div class="fx-plans">' + cards + "</div>" +
       '<p class="fx-trial">' + ico("star", "fx-ico-sm") + esc(T.trial) + "</p>" +
     "</div></section>";
+  }
+
+  function order(T) {
+    var plans = orderPlans();
+    if (!plans.some(function (p) { return p.key === orderState.plan; })) orderState.plan = plans[0].key;
+    var st = orderState;
+    var acts = '<option value="">—</option>' + Object.keys(T.acts).map(function (k) { return '<option value="' + k + '"' + (k === st.activity ? " selected" : "") + ">" + esc(T.acts[k]) + "</option>"; }).join("");
+    var body;
+    if (st.done) {
+      var wa_ = st.done === "wa";
+      body = '<div class="fx-order-done">' + ico("check", "fx-ico-lg") +
+        "<h3>" + esc(wa_ ? T.o_wa_title : T.o_ok_title) + "</h3><p>" + esc(wa_ ? T.o_wa_text : T.o_ok_text.replace("{phone}", "\u2066" + st.phone + "\u2069")) + "</p>" +
+        '<button type="button" class="btn btn-line" data-order-again>' + esc(T.o_again) + "</button></div>";
+    } else {
+      var field = function (name, label, ph, attrs) {
+        return '<label><span>' + esc(label) + '</span><input name="' + name + '" value="' + esc(st[name]) + '" placeholder="' + esc(ph) + '" ' + attrs + "></label>";
+      };
+      body = '<form class="fx-demo-form fx-order-form" id="fx-order-form" novalidate>' +
+        '<label><span>' + esc(T.o_plan) + '</span><select name="plan">' + plans.map(function (p) {
+          return '<option value="' + p.key + '"' + (p.key === st.plan ? " selected" : "") + ">" + esc(planLabel(T, p) + " — " + fmt(p.price).replace(/[\u2066\u2069]/g, "") + " " + cur()) + "</option>";
+        }).join("") + "</select></label>" +
+        field("shop", T.f_shop, T.f_shop_ph, 'maxlength="120" autocomplete="organization" required') +
+        '<label><span>' + esc(T.f_activity) + '</span><select name="activity">' + acts + "</select></label>" +
+        '<div class="fx-order-row">' + field("name", T.o_name, T.o_name_ph, 'maxlength="120" autocomplete="name" required') +
+        field("phone", T.o_phone, T.o_phone_ph, 'maxlength="20" inputmode="tel" autocomplete="tel" dir="ltr" required') + "</div>" +
+        field("city", T.o_city, T.o_city_ph, 'maxlength="80" autocomplete="address-level2" required') +
+        '<label><span>' + esc(T.o_msg) + '</span><textarea name="message" rows="2" maxlength="2000" placeholder="' + esc(T.o_msg_ph) + '">' + esc(st.message) + "</textarea></label>" +
+        '<input class="fx-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+        '<p class="fx-order-msg" role="alert" hidden></p>' +
+        '<button class="btn fx-btn-gold fx-demo-cta" type="submit">' + esc(T.o_submit) + "</button>" +
+      "</form>";
+    }
+    var cur_ = plans.filter(function (p) { return p.key === st.plan; })[0];
+    return '<section class="band soft" id="fx-commande"><div class="wrap">' +
+      '<div class="fx-head"><p class="fx-kicker">' + esc(T.ord_kicker) + "</p><h2>" + esc(T.ord_title) + "</h2><p>" + esc(T.ord_sub) + "</p></div>" +
+      '<div class="fx-order-in">' +
+        '<aside class="fx-order-sum"><small>' + esc(T.ord_total) + '</small><p class="fx-order-plan" data-order-plan>' + esc(planLabel(T, cur_)) + "</p>" +
+          '<p class="fx-price"><b data-order-price>' + fmt(cur_.price) + "</b> <span>" + esc(cur()) + ' <span data-order-per>' + esc(cur_.period === "year" ? T.per_year_s : T.per_month_s) + "</span></span></p>" +
+          '<p class="fx-order-was" data-order-was>' + (cur_.regular ? "<s>" + fmt(cur_.regular) + " " + esc(cur()) + "</s>" : "") + "</p>" +
+          '<ol class="fx-order-steps">' + T.ord_steps.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol>" +
+        "</aside>" + body +
+      "</div>" +
+    "</div></section>";
+  }
+
+  function bindOrder(T) {
+    document.querySelectorAll("[data-order]").forEach(function (a) {
+      a.addEventListener("click", function () {
+        orderState.plan = a.getAttribute("data-order");
+        orderState.done = null;
+        var sec = document.getElementById("fx-commande");
+        if (sec) sec.outerHTML = order(T);
+        bindOrderForm(T);
+      });
+    });
+    bindOrderForm(T);
+  }
+
+  function bindOrderForm(T) {
+    var again = document.querySelector("[data-order-again]");
+    if (again) again.addEventListener("click", function () {
+      orderState.done = null;
+      document.getElementById("fx-commande").outerHTML = order(T);
+      bindOrderForm(T);
+    });
+    var form = document.getElementById("fx-order-form");
+    if (!form) return;
+    var msg = form.querySelector(".fx-order-msg");
+    function read() {
+      ["plan", "shop", "activity", "name", "phone", "city", "message"].forEach(function (k) { orderState[k] = form.elements[k].value; });
+      var p = orderPlans().filter(function (x) { return x.key === orderState.plan; })[0];
+      if (!p) return;
+      document.querySelector("[data-order-plan]").textContent = planLabel(T, p);
+      document.querySelector("[data-order-price]").textContent = fmt(p.price);
+      document.querySelector("[data-order-per]").textContent = p.period === "year" ? T.per_year_s : T.per_month_s;
+      document.querySelector("[data-order-was]").innerHTML = p.regular ? "<s>" + fmt(p.regular) + " " + esc(cur()) + "</s>" : "";
+    }
+    function show(text) { msg.textContent = text; msg.hidden = !text; }
+    function waText() {
+      var st = orderState, p = orderPlans().filter(function (x) { return x.key === st.plan; })[0];
+      return T.wa_order.replace("{plan}", planLabel(T, p)).replace("{price}", fmt(p.price).replace(/[\u2066\u2069]/g, ""))
+        .replace("{shop}", st.shop.trim()).replace("{activity}", T.acts[st.activity] || "—").replace("{name}", st.name.trim())
+        .replace("{phone}", st.phone.trim()).replace("{city}", st.city.trim()).replace("{msg}", st.message.trim() ? "\n" + st.message.trim() : "");
+    }
+    function finish(kind) { orderState.done = kind; document.getElementById("fx-commande").outerHTML = order(T); bindOrderForm(T); document.getElementById("fx-commande").scrollIntoView({ block: "start" }); }
+    form.addEventListener("input", function (e) { read(); if (e.target.value.trim()) e.target.classList.remove("fx-err"); });
+    form.addEventListener("change", read);
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      read();
+      var bad = ["shop", "name", "phone", "city"].filter(function (k) {
+        var v = orderState[k].trim(), ok = k === "phone" ? /^[\d\s+().-]{8,20}$/.test(v) : !!v;
+        form.elements[k].classList.toggle("fx-err", !ok);
+        return !ok;
+      });
+      if (bad.length) { show(T.o_err); form.elements[bad[0]].focus(); return; }
+      show("");
+      var url = (SITE.orders || "").trim();
+      if (!url) { window.open(wa(waText()), "_blank", "noopener"); finish("wa"); return; }
+      var btn = form.querySelector("button[type=submit]");
+      btn.disabled = true; btn.textContent = T.o_sending;
+      var fd = new FormData(form);
+      fd.set("lang", lang());
+      fd.set("activity", orderState.activity ? (L.fr.acts[orderState.activity] || orderState.activity) : "");
+      fetch(url, { method: "POST", body: fd, headers: { Accept: "application/json" } })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, j: j }; }); })
+        .then(function (res) {
+          if (res.ok) return finish("ok");
+          if (res.status === 422 && res.j && res.j.message) { btn.disabled = false; btn.textContent = T.o_submit; return show(res.j.message); }
+          throw new Error("http " + res.status);
+        })
+        .catch(function () {
+          btn.disabled = false; btn.textContent = T.o_submit;
+          msg.innerHTML = esc(T.o_fail) + ' <a target="_blank" rel="noopener" href="' + esc(wa(waText())) + '">WhatsApp</a>';
+          msg.hidden = false;
+        });
+    });
   }
 
   function roi(T) {
@@ -855,10 +1073,11 @@
     var T = L[lang()];
     document.title = T.title;
     var y = window.scrollY;
-    root.innerHTML = hero(T) + demo(T) + pains(T) + how(T) + referral(T) + features(T) + spotlight(T) + compare(T) + pricing(T) + roi(T) + sectors(T) + faq(T) + ending(T);
+    root.innerHTML = hero(T) + demo(T) + pains(T) + how(T) + referral(T) + features(T) + spotlight(T) + compare(T) + pricing(T) + order(T) + roi(T) + sectors(T) + faq(T) + ending(T);
     bindRoi(T);
     bindDemo(T);
     bindBilling();
+    bindOrder(T);
     reveal();
     if (keepScroll) window.scrollTo(0, y);
   }
