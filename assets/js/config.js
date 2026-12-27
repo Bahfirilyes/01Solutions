@@ -15,7 +15,7 @@ window.SITE = {
     fidelite: ""                    // ex. https://fidelite.01consulting.eu/register
   },
   // Adresse où le formulaire « Commander » envoie les commandes (admin01) ; vide : la commande part sur WhatsApp
-  orders: "",                       // ex. https://admin.01consulting.eu/api/commandes
+  orders: "https://01consulting.eu/dz/admin01/api/commandes",                       // ex. https://admin.01consulting.eu/api/commandes
   social: {
     facebook: "",                   // URL complète, laisser vide pour masquer
     instagram: "",
