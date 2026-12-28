@@ -152,8 +152,8 @@ window.SOLUTIONS = [
           { fr: "4 thèmes de carte", ar: "4 تصاميم للبطاقة", en: "4 card themes" },
           { fr: "Statistiques détaillées", ar: "إحصائيات مفصّلة", en: "Detailed statistics" },
           { fr: "Avis Google et réseaux sociaux sur la carte", ar: "تقييمات Google وشبكات التواصل على البطاقة", en: "Google reviews and social links on the card" },
-          { fr: "Sans mention de marque sur votre carte", ar: "دون أي علامة تجارية على بطاقتك", en: "No branding on your card" },
-          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true }
+          { fr: "Clients à relancer", ar: "زبائن للتذكير", en: "Customers to win back", no: true },
+          { fr: "Sans mention « 01Fidélité » sur la carte", ar: "دون علامة « 01Fidélité » على البطاقة", en: "No \"01Fidélité\" mention on the card", no: true }
         ] },
       { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: 5900, period: "year", featured: true,
         tagline: { fr: "Des clients qui reviennent.", ar: "زبائن يعودون.", en: "Customers who come back." },
@@ -162,6 +162,7 @@ window.SOLUTIONS = [
           { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
           { fr: "Les 7 thèmes de carte", ar: "التصاميم السبعة للبطاقة", en: "All 7 card themes" },
           { fr: "Clients absents ou au cadeau oublié, à relancer sur WhatsApp en un clic", ar: "ذكّر الزبائن الغائبين ومن نسوا هديتهم عبر واتساب بنقرة واحدة", en: "Absent customers or forgotten gifts, won back on WhatsApp in one click" },
+          { fr: "Sans mention « 01Fidélité » : votre carte, à votre seul nom", ar: "دون علامة « 01Fidélité »: بطاقتك باسمك فقط", en: "No \"01Fidélité\" mention: your card, under your name only" },
           { fr: "Idéal pour les commerces très fréquentés", ar: "مثالية للمحلات كثيرة الإقبال", en: "Ideal for busy shops" }
         ] }
     ],
@@ -183,7 +184,7 @@ window.SOLUTIONS = [
       { label: { fr: "Rappels automatiques (cadeau prêt, dernier tampon, client absent)", ar: "تذكيرات تلقائية (هدية جاهزة، آخر طابع، زبون غائب)", en: "Automatic reminders (gift ready, last stamp, absent customer)" }, values: [true, true] },
       { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, true] },
       { label: { fr: "Mention « 01Fidélité » sur la carte", ar: "علامة « 01Fidélité » على البطاقة", en: "\"01Fidélité\" mention on the card" },
-        values: [{ fr: "Retirée", ar: "محذوفة", en: "Removed" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
+        values: [{ fr: "Affichée", ar: "ظاهرة", en: "Shown" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
     ]
   },
 
