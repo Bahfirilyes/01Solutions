@@ -137,7 +137,7 @@
   function priceLabel(p) {
     if (p.price == null) return '<span class="price">' + t("d_quote") + "</span>";
     if (Number(p.price) === 0) return '<span class="price">0 ' + esc(tr(SITE.currency)) + '</span><span class="period">' + t("per_" + (p.period || "forever")) + "</span>";
-    var amount = Number(p.price).toLocaleString(lang === "ar" ? "ar-DZ" : "fr-DZ");
+    var amount = Number(p.price).toLocaleString("fr-FR").replace(/[\s\u202f]/g, "\u00a0"); // espace insécable : le nombre reste entier en arabe
     return '<span class="price">' + amount + " " + esc(tr(SITE.currency)) + '</span><span class="period">' + t("per_" + (p.period || "month")) + "</span>";
   }
 
