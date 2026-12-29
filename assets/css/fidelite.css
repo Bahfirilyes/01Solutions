@@ -355,3 +355,8 @@ html[dir="rtl"] .fx-demo-cta span { transform: scaleX(-1); }
   .fx-order-sum { position: static; }
 }
 @media (max-width: 520px) { .fx-order-row { grid-template-columns: 1fr; } }
+
+/* Packs 01Salon + 01Fidélité */
+.fx-bundles { margin-top: 64px; }
+.fx-price s { opacity: .6; margin-inline-start: 6px; }
+.fx-save { display: inline-block; margin: 0 0 12px; padding: 3px 10px; border-radius: 999px; background: #e7f7ee; color: #157347; font-weight: 700; font-size: .85rem; }

@@ -135,6 +135,8 @@
   }
 
   /* ---------- Détail ---------- */
+  function fmtPrice(n) { return Number(n).toLocaleString("fr-FR").replace(/[\s\u202f]/g, "\u00a0") + " " + tr(SITE.currency); }
+
   function priceLabel(p) {
     if (p.price == null) return '<span class="price">' + t("d_quote") + "</span>";
     if (Number(p.price) === 0) return '<span class="price">0 ' + esc(tr(SITE.currency)) + '</span><span class="period">' + t("per_" + (p.period || "forever")) + "</span>";
@@ -214,10 +216,27 @@
           }).join("") + "</div>" +
           (s.trial ? '<p class="trial">' + esc(tr(s.trial)) + ' <a class="link" href="' + demo + '">' + t("d_trial_cta") + ' <span class="arr" aria-hidden="true">→</span></a></p>' : "") +
           compareTable(s) +
+          bundles(s) +
         "</div></section>" : "") +
 
       '<section class="band cta"><div class="wrap cta-in"><div><h2>' + t("d_cta_title") + "</h2><p>" + t("d_cta_text") + "</p></div>" +
         '<a class="btn btn-light" href="' + demo + '">' + t("cta_demo") + "</a></div></section>";
+  }
+
+  /* Packs 01Salon + 01Fidélité (window.BUNDLES, solutions.js) */
+  function bundles(s) {
+    var B = window.BUNDLES;
+    if (!s.bundles || !B) return "";
+    return '<div class="bundles"><div class="head"><h2>' + esc(tr(B.title)) + '</h2><p class="muted">' + esc(tr(B.sub)) + "</p></div>" +
+      '<div class="plans">' + B.packs.map(function (p) {
+        return '<div class="plan' + (p.featured ? " top" : "") + '">' +
+          "<h3>" + esc(tr(p.name)) + "</h3>" +
+          '<div class="plan-price">' + priceLabel(p) + ' <s class="was">' + fmtPrice(p.was) + "</s></div>" +
+          '<p class="save">' + esc(tr(B.save).replace("{n}", fmtPrice(p.was - p.price).replace(/\s*\S+$/, ""))) + "</p>" +
+          '<ul class="feat">' + p.items.map(function (i) { return "<li>" + esc(tr(i)) + "</li>"; }).join("") + "</ul>" +
+          '<a class="btn' + (p.featured ? "" : " btn-line") + '" href="fidelite.html?commande=' + p.key + '#fx-commande">' + t("d_choose") + "</a>" +
+        "</div>";
+      }).join("") + "</div></div>";
   }
 
   /* ---------- Formulaire ---------- */

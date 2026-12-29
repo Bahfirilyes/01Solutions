@@ -681,17 +681,25 @@
   // until = premier instant où l'offre n'est plus valable (heure du visiteur).
   var ORDER_PLANS = [
     { key: "essentiel_an", plan: 0, period: "year", price: 3500 },
-    { key: "pro_an", plan: 1, period: "year", price: 5900 }
+    { key: "pro_an", plan: 1, period: "year", price: 5900 },
+    // packs 01Salon + 01Fidélité (window.BUNDLES, solutions.js)
+    { key: "pack_essentiel_an", pack: 0, period: "year", price: 7500, regular: 9400 },
+    { key: "pack_pro_an", pack: 1, period: "year", price: 9900, regular: 13400 }
   ];
   function orderPlans() {
     var now = new Date();
     return ORDER_PLANS.filter(function (p) { return (!p.from || now >= p.from) && (!p.until || now < p.until); });
   }
-  function planName(p) { var pl = (SOL.plans || [])[p.plan]; return pl ? tr(pl.name) : ""; }
+  function planName(p) {
+    if (p.pack != null) { var b = window.BUNDLES && window.BUNDLES.packs[p.pack]; return b ? tr(b.name) + " 01Salon + 01Fidélité" : ""; }
+    var pl = (SOL.plans || [])[p.plan]; return pl ? tr(pl.name) : "";
+  }
   function planLabel(T, p) {
     return planName(p) + " · " + (p.period === "year" ? T.yearly : T.monthly) + (p.tag ? " (" + T[p.tag] + ")" : "");
   }
-  var orderState = { plan: "", shop: "", activity: "", name: "", phone: "", city: "", message: "", done: null };
+  // ?commande=pack_pro_an (lien depuis la page 01Salon) : formule présélectionnée
+  var wanted = new URLSearchParams(location.search).get("commande");
+  var orderState = { plan: wanted || "", shop: "", activity: "", name: "", phone: "", city: "", message: "", done: null };
 
   function pricing(T) {
     var plans = SOL.plans || [];
@@ -716,7 +724,23 @@
       '<div class="fx-head"><p class="fx-kicker">' + esc(T.price_kicker) + "</p><h2>" + esc(T.price_title) + "</h2><p>" + esc(T.price_sub) + "</p></div>" +
       '<div class="fx-plans">' + cards + "</div>" +
       '<p class="fx-trial">' + ico("star", "fx-ico-sm") + esc(T.trial) + "</p>" +
+      bundles() +
     "</div></section>";
+  }
+
+  function bundles() {
+    var B = window.BUNDLES;
+    if (!B) return "";
+    return '<div class="fx-bundles"><div class="fx-head"><h2>' + esc(tr(B.title)) + "</h2><p>" + esc(tr(B.sub)) + "</p></div>" +
+      '<div class="fx-plans">' + B.packs.map(function (p) {
+        return '<article class="fx-plan' + (p.featured ? " fx-plan-hl" : "") + '">' +
+          "<h3>" + esc(tr(p.name)) + "</h3>" +
+          '<p class="fx-price"><b>' + esc(fmt(p.price)) + "</b> <span>" + esc(cur()) + " <s>" + esc(fmt(p.was)) + "</s></span></p>" +
+          '<p class="fx-save">' + esc(tr(B.save).replace("{n}", fmt(p.was - p.price).replace(/[\u2066\u2069]/g, ""))) + "</p>" +
+          '<a class="btn ' + (p.featured ? "fx-btn-gold" : "") + '" href="#fx-commande" data-order="' + p.key + '">' + esc(tr(p.name)) + "</a>" +
+          '<ul class="fx-plan-items">' + p.items.map(function (it) { return "<li>" + ico("check", "fx-ico-sm") + esc(tr(it)) + "</li>"; }).join("") + "</ul>" +
+        "</article>";
+      }).join("") + "</div></div>";
   }
 
   function order(T) {

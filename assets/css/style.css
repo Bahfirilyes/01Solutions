@@ -364,3 +364,9 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translateX(3px); }
 .q-ahead b { font-size: 1.1em; color: #0b1f3a; }
 .vis-queue { background: #eef2f8; }
 .d-vis.vis-queue { background: transparent; }
+
+/* Packs 01Salon + 01Fidélité */
+.bundles { margin-top: 56px; }
+.bundles .plans { max-width: 760px; margin-inline: auto; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.plan-price .was { color: var(--muted, #6b7280); font-size: .95rem; font-weight: 500; margin-inline-start: 8px; }
+.plan .save { display: inline-block; margin: 6px 0 0; padding: 3px 10px; border-radius: 999px; background: #e7f7ee; color: #157347; font-weight: 700; font-size: .85rem; }

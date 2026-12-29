@@ -137,6 +137,7 @@ window.SOLUTIONS = [
       { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" },
       { fr: "Coiffeurs : liée à 01Salon (file d'attente et rendez-vous), un seul QR code pour tout", ar: "للحلاقين: مرتبطة بـ 01Salon (طابور ومواعيد)، رمز QR واحد لكل شيء", en: "Hairdressers: linked to 01Salon (queue and appointments), one QR code for everything" }
     ],
+    bundles: true,
     trial: {
       fr: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire. Ensuite, l'Essentiel ou le Pro pour continuer : vos clients et leurs tampons sont conservés.",
       ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل، دون بطاقة بنكية. بعدها الأساسية أو الاحترافية للمواصلة: زبائنك وطوابعهم محفوظة.",
@@ -224,27 +225,29 @@ window.SOLUTIONS = [
       { fr: "Pages clients en arabe et en français", ar: "صفحات الزبائن بالعربية والفرنسية", en: "Customer pages in Arabic and French" },
       { fr: "Liée à 01Fidélité : un seul QR code, un tampon automatique à chaque client servi", ar: "مرتبط بـ 01Fidélité: رمز QR واحد، وختم تلقائي لكل زبون تمّت خدمته", en: "Linked to 01Fidélité: one QR code, an automatic stamp for every customer served" }
     ],
+    bundles: true,
     trial: {
       fr: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire.",
       ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل، دون بطاقة بنكية.",
       en: "14 days of the Pro plan free at sign-up, no credit card."
     },
     plans: [
-      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "year",
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: 5900, period: "year",
         tagline: { fr: "Votre salon, sans la foule.", ar: "صالونك، بدون ازدحام.", en: "Your salon, without the crowd." },
         items: [
           { fr: "File d'attente et rendez-vous en ligne", ar: "طابور ومواعيد عبر الإنترنت", en: "Online queue and appointments" },
           { fr: "Jusqu'à 2 coiffeurs", ar: "حتى حلاقَين", en: "Up to 2 stylists" },
           { fr: "Alertes et rappels sur le téléphone des clients", ar: "تنبيهات وتذكيرات على هاتف الزبائن", en: "Alerts and reminders on customers' phones" },
           { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
-          { fr: "Liaison avec 01Fidélité", ar: "الربط مع 01Fidélité", en: "Link with 01Fidélité", no: true }
+          { fr: "Avec 01Fidélité : un seul QR code, tampon automatique", ar: "مع 01Fidélité: رمز QR واحد وختم تلقائي", en: "With 01Fidélité: one QR code, automatic stamp" },
+          { fr: "Sans mention « 01Salon » sur vos pages", ar: "دون علامة « 01Salon » على صفحاتك", en: "No \"01Salon\" mention on your pages", no: true }
         ] },
-      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: null, period: "year", featured: true,
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: 7500, period: "year", featured: true,
         tagline: { fr: "Toute l'équipe, et des clients qui reviennent.", ar: "كل الفريق، وزبائن يعودون.", en: "The whole team, and customers who come back." },
         items: [
           { fr: "Coiffeurs illimités", ar: "حلاقون بلا حدود", en: "Unlimited stylists" },
           { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
-          { fr: "Liaison avec 01Fidélité : un seul QR code, tampon automatique", ar: "الربط مع 01Fidélité: رمز QR واحد وختم تلقائي", en: "Link with 01Fidélité: one QR code, automatic stamp" },
+          { fr: "Avec 01Fidélité : un seul QR code, tampon automatique", ar: "مع 01Fidélité: رمز QR واحد وختم تلقائي", en: "With 01Fidélité: one QR code, automatic stamp" },
           { fr: "Sans mention « 01Salon » sur vos pages", ar: "دون علامة « 01Salon » على صفحاتك", en: "No \"01Salon\" mention on your pages" }
         ] }
     ]
@@ -360,3 +363,35 @@ window.SOLUTIONS = [
   }
   */
 ];
+
+/* =========================================================
+ * PACKS : 01Salon + 01Fidélité ensemble (prix par an, décision du 29/12/2026)
+ * Affichés sur les pages des deux solutions (bundles: true) et proposés dans « Commander ».
+ * key = clé de commande (admin01 config/orders.php) ; was = prix des deux formules séparées.
+ * ========================================================= */
+window.BUNDLES = {
+  title: { fr: "01Salon + 01Fidélité ensemble", ar: "01Salon + 01Fidélité معاً", en: "01Salon + 01Fidélité together" },
+  sub: {
+    fr: "File d'attente, rendez-vous et carte de fidélité avec un seul QR code. Chaque client servi gagne son tampon automatiquement.",
+    ar: "طابور الانتظار والمواعيد وبطاقة الوفاء برمز QR واحد. كل زبون تمّت خدمته يربح طابعه تلقائياً.",
+    en: "Queue, appointments and loyalty card with a single QR code. Every customer served earns their stamp automatically."
+  },
+  save: { fr: "Économisez {n} DA", ar: "وفّر {n} دج", en: "Save {n} DZD" },
+  packs: [
+    { key: "pack_essentiel_an", price: 7500, was: 9400, period: "year",
+      name: { fr: "Pack Essentiel", ar: "الباقة الأساسية", en: "Essential pack" },
+      items: [
+        { fr: "01Salon Essentiel : file d'attente et rendez-vous, 2 coiffeurs", ar: "01Salon الأساسية: طابور ومواعيد، حلاقان", en: "01Salon Essential: queue and appointments, 2 stylists" },
+        { fr: "01Fidélité Essentiel : carte à tampons, jusqu'à 300 clients", ar: "01Fidélité الأساسية: بطاقة طوابع، حتى 300 زبون", en: "01Fidélité Essential: stamp card, up to 300 customers" },
+        { fr: "Un seul QR code, tampon automatique à chaque client servi", ar: "رمز QR واحد، وختم تلقائي لكل زبون تمّت خدمته", en: "One QR code, automatic stamp for every customer served" }
+      ] },
+    { key: "pack_pro_an", price: 9900, was: 13400, period: "year", featured: true,
+      name: { fr: "Pack Pro", ar: "الباقة الاحترافية", en: "Pro pack" },
+      items: [
+        { fr: "01Salon Pro : coiffeurs illimités", ar: "01Salon الاحترافية: حلاقون بلا حدود", en: "01Salon Pro: unlimited stylists" },
+        { fr: "01Fidélité Pro : clients illimités, relances WhatsApp", ar: "01Fidélité الاحترافية: زبائن بلا حدود، تذكير عبر واتساب", en: "01Fidélité Pro: unlimited customers, WhatsApp win-back" },
+        { fr: "Un seul QR code, tampon automatique à chaque client servi", ar: "رمز QR واحد، وختم تلقائي لكل زبون تمّت خدمته", en: "One QR code, automatic stamp for every customer served" },
+        { fr: "Sans mention de marque, à votre seul nom", ar: "دون أي علامة، باسمك فقط", en: "No branding, under your name only" }
+      ] }
+  ]
+};
