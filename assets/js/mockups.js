@@ -123,9 +123,21 @@
     "</div></div>";
   }
 
+  /* Ticket de file d'attente sur téléphone (01Salon) */
+  function queue() {
+    return '<div class="mk phone"><div class="scr loyal qx">' +
+      '<div class="l-top"><b>B</b><span>Barber Yacine</span></div>' +
+      '<div class="l-card q-ticket"><small>Votre ticket</small><strong>14</strong><span>Amine</span></div>' +
+      '<div class="q-ahead"><div><small>Personnes avant vous</small><b>2</b></div><div><small>Attente estimée</small><b>≈ 40 min</b></div></div>' +
+      '<p class="l-left">On vous prévient sur ce téléphone quand c\'est bientôt à vous.</p>' +
+      '<div class="l-btn">Réserver un rendez-vous</div>' +
+      '<p class="l-note">Sans application · ع · FR</p>' +
+    "</div></div>";
+  }
+
   function tent(label) {
     return '<div class="mk tent">' + qr() + "<span>Scannez pour voir le menu</span></div>";
   }
 
-  window.MOCKS = { menu: menu, erp: erp, pos: pos, card: card, qr: qr, tent: tent };
+  window.MOCKS = { menu: menu, erp: erp, pos: pos, card: card, queue: queue, qr: qr, tent: tent };
 })();

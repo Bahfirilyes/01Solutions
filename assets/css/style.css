@@ -114,6 +114,7 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translateX(3px); }
 .vis-menu .tent { width: 25%; align-self: flex-end; margin-bottom: 4%; }
 .vis-card .phone { width: 40%; }
 .vis-card .tent { width: 25%; align-self: flex-end; margin-bottom: 4%; }
+.vis-queue .phone { width: 40%; }
 .vis-erp .browser { width: 100%; }
 .vis-pos .tablet { width: 94%; }
 .soon { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: 24px; padding: 28px 32px; border: 1.5px dashed #c5d0de; border-radius: 16px; }
@@ -172,6 +173,7 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translateX(3px); }
 .d-vis.vis-menu .tent { width: 27%; }
 .d-vis.vis-card .phone { width: 44%; }
 .d-vis.vis-card .tent { width: 27%; }
+.d-vis.vis-queue .phone { width: 44%; }
 .d-cols { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); }
 .d-cols h2 { font-size: clamp(24px, 2.4vw, 32px); margin-bottom: 20px; }
 .audience { font-size: 20px; line-height: 1.5; color: var(--navy); }
@@ -349,3 +351,16 @@ html[dir="rtl"] .link:hover .arr { transform: scaleX(-1) translateX(3px); }
   .lead { font-size: 17px; }
   .soon { padding: 22px; }
 }
+
+/* Maquette 01Salon : ticket de file d'attente */
+.qx .l-top b, .qx .l-btn { background: #0b1f3a; }
+.q-ticket { background: #fff; color: #0b1f3a; box-shadow: none; display: flex; flex-direction: column; align-items: center; gap: .15em; padding: 1em .8em; }
+.q-ticket small { font-size: .7em; color: #8a7a6c; }
+.q-ticket strong { font-size: 3.2em; line-height: 1; font-weight: 800; color: #0b1f3a; }
+.q-ticket span { font-size: .8em; font-weight: 700; }
+.q-ahead { display: grid; grid-template-columns: 1fr 1fr; gap: .5em; }
+.q-ahead div { background: #fff; border-radius: .7em; padding: .6em; text-align: center; }
+.q-ahead small { display: block; font-size: .58em; color: #8a7a6c; }
+.q-ahead b { font-size: 1.1em; color: #0b1f3a; }
+.vis-queue { background: #eef2f8; }
+.d-vis.vis-queue { background: transparent; }

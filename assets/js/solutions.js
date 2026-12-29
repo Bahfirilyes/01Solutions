@@ -134,7 +134,8 @@ window.SOLUTIONS = [
       { fr: "Premier tampon offert à la création de la carte (option)", ar: "أول طابع هدية عند إنشاء البطاقة (اختياري)", en: "First stamp free when the card is created (optional)" },
       { fr: "Carte à tampons, ou à points selon le montant dépensé (bons d'achat)", ar: "بطاقة طوابع، أو نقاط حسب مبلغ المشتريات (قسائم شراء)", en: "Stamp card, or points based on amount spent (vouchers)" },
       { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" },
-      { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" }
+      { fr: "Statistiques : visites, clients actifs, cadeaux remis", ar: "إحصائيات: الزيارات، الزبائن النشطون، الهدايا", en: "Statistics: visits, active customers, gifts given" },
+      { fr: "Coiffeurs : liée à 01Salon (file d'attente et rendez-vous), un seul QR code pour tout", ar: "للحلاقين: مرتبطة بـ 01Salon (طابور ومواعيد)، رمز QR واحد لكل شيء", en: "Hairdressers: linked to 01Salon (queue and appointments), one QR code for everything" }
     ],
     trial: {
       fr: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire. Ensuite, l'Essentiel ou le Pro pour continuer : vos clients et leurs tampons sont conservés.",
@@ -185,6 +186,67 @@ window.SOLUTIONS = [
       { label: { fr: "Clients à relancer sur WhatsApp", ar: "زبائن للتذكير عبر واتساب", en: "Customers to win back on WhatsApp" }, values: [false, true] },
       { label: { fr: "Mention « 01Fidélité » sur la carte", ar: "علامة « 01Fidélité » على البطاقة", en: "\"01Fidélité\" mention on the card" },
         values: [{ fr: "Affichée", ar: "ظاهرة", en: "Shown" }, { fr: "Retirée", ar: "محذوفة", en: "Removed" }] }
+    ]
+  },
+
+  {
+    id: "salon",
+    status: "available",
+    icon: "scissors",
+    mock: "queue",
+    color: "#0b1f3a",
+    name: { fr: "01Salon", ar: "01Salon", en: "01Salon" },
+    tagline: {
+      fr: "File d'attente et rendez-vous en ligne pour salons de coiffure",
+      ar: "طابور الانتظار والمواعيد عبر الإنترنت لصالونات الحلاقة",
+      en: "Online queue and appointments for hair salons"
+    },
+    description: {
+      fr: "Fini la foule qui attend dans votre salon. Vos clients scannent le QR code ou ouvrent votre lien : ils prennent leur tour à distance ou réservent un créneau, sans application. Ils voient en direct combien de personnes sont devant eux et sont prévenus sur leur téléphone quand c'est bientôt à eux. Vous appelez le suivant en un clic.",
+      ar: "وداعاً للازدحام داخل صالونك. يمسح زبائنك رمز QR أو يفتحون رابطك: يأخذون دورهم عن بعد أو يحجزون موعداً، دون تطبيق. يرون مباشرة عدد الأشخاص قبلهم ويصلهم تنبيه على هاتفهم عندما يقترب دورهم. وأنت تنادي التالي بنقرة واحدة.",
+      en: "No more crowds waiting in your salon. Customers scan the QR code or open your link: they join the queue remotely or book a slot, no app needed. They see live how many people are ahead and get a phone alert when their turn is near. You call the next one in one click."
+    },
+    audience: {
+      fr: "Barbiers, salons de coiffure hommes et femmes, instituts de beauté, onglerie, hammams",
+      ar: "الحلاقون، صالونات الحلاقة للرجال والنساء، مراكز التجميل، العناية بالأظافر، الحمّامات",
+      en: "Barbers, men's and women's hair salons, beauty institutes, nail bars, hammams"
+    },
+    features: [
+      { fr: "File d'attente en ligne : le client prend son tour depuis chez lui", ar: "طابور عبر الإنترنت: الزبون يأخذ دوره من بيته", en: "Online queue: customers join from home" },
+      { fr: "Position et attente estimée en direct, sans application", ar: "الترتيب ومدة الانتظار مباشرة، دون تطبيق", en: "Live position and estimated wait, no app" },
+      { fr: "Alerte sur le téléphone quand c'est bientôt son tour", ar: "تنبيه على الهاتف عندما يقترب الدور", en: "Phone alert when their turn is near" },
+      { fr: "Réservation en ligne : prestation, coiffeur et créneau au choix", ar: "حجز عبر الإنترنت: الخدمة والحلاق والوقت حسب الاختيار", en: "Online booking: choose the service, stylist and time" },
+      { fr: "Rappel automatique avant le rendez-vous", ar: "تذكير تلقائي قبل الموعد", en: "Automatic reminder before the appointment" },
+      { fr: "Un agenda par coiffeur, rendez-vous pris par téléphone ajoutés en un clic", ar: "أجندة لكل حلاق، وإضافة المواعيد الهاتفية بنقرة", en: "One diary per stylist, phone bookings added in one click" },
+      { fr: "Clients présents au salon ajoutés à la file", ar: "إضافة الزبائن الحاضرين في الصالون إلى الطابور", en: "Walk-in customers added to the queue" },
+      { fr: "Horaires, pauses et jours de fermeture", ar: "أوقات العمل والاستراحات وأيام الغلق", en: "Opening hours, breaks and closing days" },
+      { fr: "Affiche QR prête à imprimer et lien à partager sur Facebook et Instagram", ar: "ملصق QR جاهز للطباعة ورابط للمشاركة على فيسبوك وإنستغرام", en: "Print-ready QR poster and a link to share on Facebook and Instagram" },
+      { fr: "Pages clients en arabe et en français", ar: "صفحات الزبائن بالعربية والفرنسية", en: "Customer pages in Arabic and French" },
+      { fr: "Liée à 01Fidélité : un seul QR code, un tampon automatique à chaque client servi", ar: "مرتبط بـ 01Fidélité: رمز QR واحد، وختم تلقائي لكل زبون تمّت خدمته", en: "Linked to 01Fidélité: one QR code, an automatic stamp for every customer served" }
+    ],
+    trial: {
+      fr: "14 jours de formule Pro offerts à l'inscription, sans carte bancaire.",
+      ar: "14 يوماً من الصيغة الاحترافية مجاناً عند التسجيل، دون بطاقة بنكية.",
+      en: "14 days of the Pro plan free at sign-up, no credit card."
+    },
+    plans: [
+      { name: { fr: "Essentiel", ar: "أساسي", en: "Essential" }, price: null, period: "year",
+        tagline: { fr: "Votre salon, sans la foule.", ar: "صالونك، بدون ازدحام.", en: "Your salon, without the crowd." },
+        items: [
+          { fr: "File d'attente et rendez-vous en ligne", ar: "طابور ومواعيد عبر الإنترنت", en: "Online queue and appointments" },
+          { fr: "Jusqu'à 2 coiffeurs", ar: "حتى حلاقَين", en: "Up to 2 stylists" },
+          { fr: "Alertes et rappels sur le téléphone des clients", ar: "تنبيهات وتذكيرات على هاتف الزبائن", en: "Alerts and reminders on customers' phones" },
+          { fr: "Affiche QR à imprimer", ar: "ملصق QR للطباعة", en: "Printable QR poster" },
+          { fr: "Liaison avec 01Fidélité", ar: "الربط مع 01Fidélité", en: "Link with 01Fidélité", no: true }
+        ] },
+      { name: { fr: "Pro", ar: "احترافي", en: "Pro" }, price: null, period: "year", featured: true,
+        tagline: { fr: "Toute l'équipe, et des clients qui reviennent.", ar: "كل الفريق، وزبائن يعودون.", en: "The whole team, and customers who come back." },
+        items: [
+          { fr: "Coiffeurs illimités", ar: "حلاقون بلا حدود", en: "Unlimited stylists" },
+          { fr: "Tout l'Essentiel", ar: "كل مزايا الصيغة الأساسية", en: "Everything in Essential" },
+          { fr: "Liaison avec 01Fidélité : un seul QR code, tampon automatique", ar: "الربط مع 01Fidélité: رمز QR واحد وختم تلقائي", en: "Link with 01Fidélité: one QR code, automatic stamp" },
+          { fr: "Sans mention « 01Salon » sur vos pages", ar: "دون علامة « 01Salon » على صفحاتك", en: "No \"01Salon\" mention on your pages" }
+        ] }
     ]
   },
 
